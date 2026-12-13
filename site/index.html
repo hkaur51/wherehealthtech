@@ -571,6 +571,15 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 #picks.picks{background:radial-gradient(ellipse 75% 70% at 50% 50%,#bfe0ff 0%,#d9ecff 38%,#eef6ff 65%,#ffffff 100%) fixed!important}
 #picks .phtxt h1{margin:0 0 14px!important}
 #picks .facegif{width:clamp(110px,12vw,170px)!important}
+
+/* ---- v31: a star that gets noticed ---- */
+.calstar{width:42px!important;height:42px!important;top:-12px!important;right:-14px!important;filter:drop-shadow(0 0 6px rgba(229,72,46,.55)) drop-shadow(0 2px 3px rgba(19,21,23,.25))!important;animation:twinkle 2.8s ease-in-out infinite;transform-origin:center}
+.calimg::after{content:"";position:absolute;top:-14px;right:-16px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,rgba(229,72,46,.35) 0%,rgba(229,72,46,0) 70%);animation:halo 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes twinkle{0%,100%{transform:rotate(12deg) scale(1)}45%{transform:rotate(-6deg) scale(1.18)}55%{transform:rotate(-6deg) scale(1.18)}}
+@keyframes halo{0%,100%{transform:scale(.6);opacity:0}50%{transform:scale(1.5);opacity:1}}
+.calbtn:hover .calstar{animation-duration:1s}
+@media(prefers-reduced-motion:reduce){.calstar,.calimg::after{animation:none}}
+.rstar{width:1.15em!important;height:1.15em!important;filter:drop-shadow(0 0 3px rgba(229,72,46,.45))}
 </style>
 </head>
 <body>
