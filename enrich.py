@@ -74,7 +74,7 @@ def llm(messages, max_tokens=500):
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         print("  !! no GEMINI_API_KEY secret - the 'why go' step is skipped"); return None
-    if calls["llm"] >= MAX_LLM_CALLS:
+    if calls["llm"] >= MAX_LLM_CALLS or calls.get("llm_off"):
         return None
     system = "\n".join(m["content"] for m in messages if m["role"] == "system")
     user = "\n\n".join(m["content"] for m in messages if m["role"] != "system")
@@ -89,6 +89,8 @@ def llm(messages, max_tokens=500):
             r = requests.post(LLM_URL.format(model=model), params={"key": key}, timeout=60, json=body)
             if r.status_code == 429:
                 print("  llm quota hit on", model); continue   # this model's free quota is used: try the next
+            if r.status_code in (402, 403) and "billing" in r.text.lower():
+                print("  !! Gemini mentions billing - stopping, we only ever use the free tier"); calls["llm_off"] = True; return None
             if r.status_code >= 400:
                 print("  llm HTTP", r.status_code, model, r.text[:200]); continue
             data = r.json()
@@ -98,6 +100,10 @@ def llm(messages, max_tokens=500):
             return text
         except Exception as e:  # noqa: BLE001
             print("  llm error", model, str(e)[:160])
+    # Every free model refused (daily free quota used up): stop asking for the rest of this run.
+    # The key has no billing account, so Google can never charge for extra calls; we just wait for tomorrow.
+    calls["llm_off"] = True
+    print("  free Gemini quota used up for today; remaining events wait for tomorrow's run")
     return None
 
 
