@@ -6,7 +6,7 @@
 <title>wherehealthtech.com</title>
 <meta name="claude:search" content="The home page of wherehealthtech.com: a big crayon-yellow sun on cream paper. Small flat retro landmark icons, one per city, ride slowly around it on yellow ray-seats like a Ferris wheel; each card is a US city, and tapping one opens that city's upcoming healthtech events, where people can say they're going and review events that just happened. A person on the ground holding a laptop holds the online events, and a New York street-sign pole opens a form to submit an event. A second page, Simrat's picks, is a scrapbook-style monthly calendar of hand-picked events.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE playful and warm, almost wordless: one picture, nothing else
    IDEA a picture-book spread: people painting the sun together; the sun turns like a Ferris wheel and each rider is a city
@@ -216,6 +216,60 @@ body,button,input,select,textarea,.ev,.ev .d,.ev .v,.ev .y,.go2,.cnt,.chip,#sf,#
 .title{max-width:min(1100px,80vw)}
 @media(max-width:700px){.calbtn{position:absolute;top:12px;right:14px;flex-direction:column;gap:0;padding:0}.calbtn img{width:58px}.calbtn span{font-size:15px}.homepage>.hero{padding-top:120px}}
 @media(max-width:700px){.title{font-size:9.4vw!important;max-width:none}}
+
+/* ---- v11: Luma-style lists, details and type (Simrat's fonts only) ---- */
+:root{--serif:"Arial Narrow","Archivo Narrow",Arial,sans-serif;--narrow:"Arial Narrow","Archivo Narrow",Arial,sans-serif;--muted:#7d7566}
+body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg li .n,#q,.sbox .ph,.addlink{font-family:var(--narrow)}
+#panel .ph h2,#picks .side h1{font-family:"Lagistha",Georgia,serif!important;font-weight:400;font-size:38px;color:var(--ink)}
+.title{font-family:"Sispectly",Georgia,serif!important}
+.panel{background:#f7f3e8;width:min(520px,100vw)}
+.ph{padding:20px 22px 8px}.ph p{font-size:14px;color:var(--muted)}
+.list{padding:0 18px 40px}
+.ltool{display:flex;justify-content:flex-end;gap:8px;padding:4px 4px 8px;position:sticky;top:0;z-index:2}
+.addsm{font:600 14px var(--narrow);border:0;background:rgba(27,27,27,.06);color:var(--ink);border-radius:8px;padding:7px 12px;cursor:pointer}.addsm:hover{background:rgba(27,27,27,.11)}
+.tl{position:relative;margin-left:6px;border-left:1.5px dashed rgba(27,27,27,.16);padding-left:16px}
+.dgrp{margin:0 0 8px}
+.dhead{position:relative;margin:14px 0 8px;font:400 16px var(--narrow);color:var(--ink)}
+.dhead::before{content:"";position:absolute;left:-21.5px;top:6px;width:9px;height:9px;border-radius:50%;background:#c9c0ab;box-shadow:0 0 0 3px #f7f3e8}
+.dhead b{font-weight:700}.dhead span{color:var(--muted)}
+.evc{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:14px 14px 12px 16px;margin:0 0 10px;border:1px solid rgba(27,27,27,.05);box-shadow:0 1px 2px rgba(60,45,10,.04);cursor:pointer;transition:box-shadow .2s,transform .2s}
+.evc:hover{box-shadow:0 6px 18px rgba(60,45,10,.10);transform:translateY(-1px)}
+.evc:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.evc.past{opacity:.85}
+.cbody{flex:1;min-width:0}
+.ctime{margin:0 0 4px;font-size:14px;color:var(--muted)}
+.live{color:#e5482e;font-weight:700;margin-right:6px;letter-spacing:.04em}.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#e5482e;margin-right:5px;vertical-align:2px}
+.evc h3{margin:0 0 6px;font:700 19px/1.22 var(--narrow)!important;color:var(--ink)}
+.cline{display:flex;gap:6px;align-items:flex-start;margin:0 0 4px;font-size:14.5px;color:var(--muted)}
+.ic{width:16px;height:16px;flex:none;margin-top:1px}
+.cwhy{margin:6px 0 0;font-size:14.5px;line-height:1.45;color:#4d473c;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.evc .soc{margin-top:10px}
+.dchip{flex:none;display:flex;flex-direction:column;align-items:center;width:48px;border:1px solid rgba(27,27,27,.12);border-radius:10px;overflow:hidden;background:#fff}
+.dchip b{display:block;width:100%;text-align:center;font:700 10.5px/1 var(--narrow);letter-spacing:.08em;color:#fff;background:#e5482e;padding:4px 0 3px}
+.dchip i{font:700 21px/1 var(--narrow);font-style:normal;padding:5px 0 6px;color:var(--ink)}
+.go2{font:600 14px var(--narrow)!important;border-radius:8px!important;padding:6px 12px!important;min-height:34px!important;border:1px solid rgba(27,27,27,.18)!important;color:var(--ink)!important;background:#fff!important}
+.go2[aria-pressed=true]{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+.cnt{font-size:13.5px!important;color:var(--muted)!important}
+.sec{font:400 22px "Lagistha",Georgia,serif!important;margin:28px 0 4px!important;color:var(--ink)!important}
+.detail{padding:4px 4px 20px}
+.back2{font:600 14px var(--narrow);border:0;background:none;color:var(--muted);padding:6px 0;cursor:pointer}.back2:hover{color:var(--ink)}
+.dt{font:400 30px/1.12 "Lagistha",Georgia,serif;margin:10px 0 16px;color:var(--ink)}
+.drow{display:flex;gap:14px;align-items:center;margin:0 0 14px}
+.dicon{width:48px;height:48px;flex:none;display:grid;place-items:center;border:1px solid rgba(27,27,27,.12);border-radius:10px;background:#fff;color:var(--ink)}.dicon .ic{width:20px;height:20px}
+.dmain{margin:0;font:700 17px var(--narrow)}.dsub{margin:2px 0 0;font-size:14.5px;color:var(--muted)}
+.dwhy{background:#fff;border-radius:14px;padding:14px 16px;margin:6px 0 16px;border:1px solid rgba(27,27,27,.05)}
+.dlabel{margin:0 0 6px;font:700 12px var(--narrow);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.dwhy p:last-child{margin:0;font-size:16px;line-height:1.5}
+.primary{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font:700 16px var(--narrow);border-radius:10px;padding:13px 16px;margin:0 0 12px}.primary:hover{background:#000}
+.copy{font:600 14px var(--narrow);border:0;background:none;color:var(--muted);padding:10px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#sf input,#sf textarea{border:1px solid rgba(27,27,27,.18)!important;border-radius:10px!important;background:#fff!important}
+#sf .go{background:var(--ink)!important;border-radius:10px!important}
+.sugg{border:1px solid rgba(27,27,27,.12)!important;border-radius:14px!important;padding:6px!important;box-shadow:0 12px 30px rgba(60,45,10,.14)!important}
+.sugg li{border-radius:10px!important;font-size:18px!important}.sugg li[aria-selected=true],.sugg li:hover{background:#f7f3e8!important}
+/* picks list cards match the city lists */
+#picks .pcard{background:#fff;border-radius:14px;border:1px solid rgba(27,27,27,.05);box-shadow:0 1px 2px rgba(60,45,10,.04);padding:14px 16px}
+#picks .pcard h3{font:700 19px/1.22 var(--narrow)!important}
+#panel .dt{font-family:"Lagistha",Georgia,serif!important;font-weight:400}
 </style>
 </head>
 <body>
@@ -598,15 +652,45 @@ function social(e,past){
 }
 function evHTML(e,virt,past){const tm=virt?(vt(e)||wtext(e)):wtext(e);return `<article class="ev${past?" past":""}"><p class="d"><span class="nw">${esc(fd(e))}</span>${tm&&!past?` · <span class="nw">${esc(tm)}</span>`:""}${e.r&&!past?`<span class="flag">check date</span>`:""}</p><h3>${/^https:\/\//.test(e.u)?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>`:esc(e.t)}${picks[evId(e)]?`<span class="badge">&#9733; Simrat's pick</span>`:""}</h3>${!virt&&e.v?`<p class="v">${esc(e.v)}${e.p&&!past?` · ${esc(e.p)}`:""}</p>`:e.p&&!past?`<p class="v">${esc(e.p)}</p>`:""}<p class="y">${esc(e.y)}</p>${social(e,past)}${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(evId(e))}" aria-pressed="${!!picks[evId(e)]}">${picks[evId(e)]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</article>`}
 const hintEl=document.querySelector(".hint");const hideHint=()=>hintEl&&(hintEl.style.opacity="0");setTimeout(hideHint,9000);
+const PIN=`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+const CLOCK=`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+const MON3=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const chip=e=>{const d=ymd(e.s);return `<span class="dchip" aria-hidden="true"><b>${MON3[d.getMonth()]}</b><i>${d.getDate()}</i></span>`};
+const dayKey=e=>e.s.slice(0,10);
+function dayLabel(k){const d=ymd(k),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate()),diff=Math.round((d-t0)/864e5);
+  const wd=d.toLocaleDateString("en-US",{weekday:"long"});
+  if(diff===0)return `<b>Today</b> <span>${wd}</span>`;if(diff===1)return `<b>Tomorrow</b> <span>${wd}</span>`;if(diff===-1)return `<b>Yesterday</b> <span>${wd}</span>`;
+  return `<b>${d.toLocaleDateString("en-US",{month:"short",day:"numeric"})}</b> <span>${wd}</span>`}
+const isLive=e=>start(e)<=now&&now<end(e);
+function cardHTML(e,virt,past){const id=evId(e),tm=virt?(vt(e)||wtext(e)):wtext(e);
+  return `<article class="evc${past?" past":""}" data-ev="${esc(id)}" tabindex="0" role="button" aria-label="${esc(e.t)}">
+   <div class="cbody"><p class="ctime">${isLive(e)?`<span class="live">LIVE</span>`:""}${esc(tm||fd(e))}${e.r&&!past?` <span class="flag">check date</span>`:""}</p>
+   <h3>${esc(e.t)}${picks[id]?` <span class="badge">&#9733; Simrat's pick</span>`:""}</h3>
+   ${!virt&&e.v?`<p class="cline">${PIN}<span>${esc(e.v)}</span></p>`:virt?`<p class="cline">${CLOCK}<span>Online</span></p>`:""}
+   ${e.y?`<p class="cwhy">${esc(e.y)}</p>`:""}
+   ${social(e,past)}</div>${chip(e)}</article>`}
+function listHTML(Ls,virt,past){const groups={};for(const e of Ls)(groups[dayKey(e)]=groups[dayKey(e)]||[]).push(e);
+  return Object.keys(groups).map(k=>`<section class="dgrp"><h4 class="dhead">${dayLabel(k)}</h4>${groups[k].map(e=>cardHTML(e,virt,past)).join("")}</section>`).join("")}
+function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wtext(e)):wtext(e),d=ymd(e.s);
+  return `<div class="detail"><button type="button" class="back2" data-back>&larr; All events</button>
+   <h3 class="dt">${esc(e.t)}</h3>${picks[id]?`<p><span class="badge">&#9733; Simrat's pick</span></p>`:""}
+   <div class="drow">${chip(e)}<div><p class="dmain">${esc(d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}))}</p><p class="dsub">${esc(tm||"Time on event page")}${e.r?" · check date on event page":""}</p></div></div>
+   <div class="drow"><span class="dicon">${virt?CLOCK:PIN}</span><div><p class="dmain">${virt?"Online":esc(e.v||"Venue on event page")}</p>${e.p?`<p class="dsub">${esc(e.p)}</p>`:""}</div></div>
+   ${e.y?`<div class="dwhy"><p class="dlabel">Why go</p><p>${esc(e.y)}</p></div>`:""}
+   ${/^https:\/\//.test(e.u)&&!past?`<a class="primary" href="${esc(e.u)}" target="_blank" rel="noopener">Register on the event page &nearr;</a>`:""}
+   ${social(e,past)}
+   <button type="button" class="copy" data-copy="${esc(e.u||"")}">Copy link</button>
+   ${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(id)}" aria-pressed="${!!picks[id]}">${picks[id]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</div>`}
+let curList=[];
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
   pl.hidden=false;sf.hidden=true;
   const Ls=by[c];if(!Ls)return;curCity=c;
-  const virt=c==="Virtual",P=pastBy[c]||[];
+  const virt=c==="Virtual",P=pastBy[c]||[];curList=[...Ls,...P];
   document.getElementById("pt").textContent=NAMES[c]||c;document.getElementById("pic").innerHTML=miniIcon(c);document.getElementById("pic").hidden=false;
-  document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${P.length?`, ${P.length} recent`:""}${virt?", times in your time zone":""}`;
+  document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${virt?" · times in your time zone":""}`;
   const st=keep?pl.scrollTop:0;
-  pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+Ls.map(e=>evHTML(e,virt,false)).join("")+(P.length?`<h4 class="sec">Recently happened</h4>`+P.map(e=>evHTML(e,virt,true)).join(""):"");
+  pl.innerHTML=`<div class="ltool"><button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div><div class="tl">`+listHTML(Ls,virt,false)+`</div>`+(P.length?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
   pl.scrollTop=st;
   if(keep)return;
   panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;
@@ -614,6 +698,15 @@ function open(c,keep){hideHint();
   if(location.hash!=="#"+slug(c))history.replaceState(null,"","#"+slug(c));
   document.getElementById("close").focus({preventScroll:true});
 }
+function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;const virt=curCity==="Virtual";
+  pl.dataset.st=pl.scrollTop;pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+detailHTML(e,virt);pl.scrollTop=0;pl.querySelector(".back2").focus({preventScroll:true})}
+pl.addEventListener("click",ev=>{
+  if(ev.target.closest("[data-back]")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}
+  if(ev.target.closest("[data-add]")){openSubmit();return}
+  const cp=ev.target.closest("[data-copy]");if(cp){navigator.clipboard?.writeText(cp.dataset.copy).then(()=>{cp.textContent="Link copied"}).catch(()=>{});return}
+  if(ev.target.closest("button,a,form,details,input,textarea,label"))return;
+  const c=ev.target.closest(".evc[data-ev]");if(c)showDetail(c.dataset.ev)});
+pl.addEventListener("keydown",ev=>{if((ev.key==="Enter"||ev.key===" ")&&ev.target.matches(".evc[data-ev]")){ev.preventDefault();showDetail(ev.target.dataset.ev)}});
 /* going + reviews: need a first name and role once */
 function askWho(then){
   pending=then;const w=document.getElementById("who");w.hidden=false;
