@@ -610,6 +610,7 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .labout p:last-child{margin:0;font:400 15px/1.55 var(--luma);color:#131517}
 .detail .copy,.detail>.soc{display:none}
 .cgo{display:flex;align-items:center;gap:8px;margin:10px 0 0;font:400 13px var(--luma);color:#737577}
+.labout{margin:10px 0 0!important}.linfo{margin:18px 0 0}.linfo .lhead{background:none;border:0;padding:0 0 8px;border-bottom:1px solid rgba(19,21,23,.08);margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -1028,10 +1029,12 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
      ${link?`<button type="button" class="pill" data-copy="${esc(link)}">Copy link</button><a class="pill" href="${esc(link)}" target="_blank" rel="noopener">Event page &nearr;</a>`:""}</span></div>
    <h3 class="dt">${picks[id]?STARSVG:""}${esc(e.t)}</h3>
    ${picks[id]?`<p class="pickline">${STARSVG}One of Simrat's picks</p>`:""}
+   ${e.y?`<section class="labout"><p class="lhead">Why go</p><p>${esc(e.y)}</p></section>`:""}
+   ${reg}
+   <section class="linfo"><p class="lhead">Details</p>
    <div class="drow">${chip(e)}<div><p class="dmain">${esc(d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}))}</p><p class="dsub">${esc(tm||"Time on event page")}${e.r?" · check date on event page":""}</p></div></div>
    <div class="drow"><span class="dicon">${virt?CLOCK:PIN}</span><div><p class="dmain">${virt?"Online":esc(e.v||"Venue on event page")}</p>${e.p?`<p class="dsub">${esc(e.p)}</p>`:""}</div></div>
-   ${reg}
-   ${e.y?`<section class="labout"><p class="lhead">About this event</p><p>${esc(e.y)}</p></section>`:""}
+   </section>
    ${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(id)}" aria-pressed="${!!picks[id]}">${picks[id]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</div>`}
 const STARSVG='<svg class="rstar" viewBox="0 0 24 24" aria-label="Simrat&#39;s pick" role="img"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a6b"/><stop offset=".5" stop-color="#e5482e"/><stop offset="1" stop-color="#b8261a"/></linearGradient></defs><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="url(#sg)"/><path d="M8.5 7.2l1.6-.2" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".85"/></svg>';
 let curList=[];
