@@ -675,6 +675,11 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .lip{padding:10px 0 10px 12px;font:400 15px var(--luma);color:#737577;white-space:nowrap}
 .gform .lipre input{border:0!important;border-radius:0!important;padding-left:2px!important;outline:none}
 .gform .lipre input{flex:1 1 auto!important;width:auto!important;min-width:0!important;padding:10px 12px 10px 1px!important;background:transparent!important}.lip{flex:none}
+
+.lirow{display:flex;align-items:center;gap:6px}
+.lip2{flex:none;font:500 14px var(--luma);color:#3a3c3f}
+.gform .lirow input{flex:1 1 auto!important;width:auto!important;min-width:0!important}
+.lihint{font:400 12px var(--luma);color:#737577}
 </style>
 </head>
 <body>
@@ -1088,7 +1093,7 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
      ${mineS?`<p class="gdone">&#10003; You're going</p>`:`<button type="button" class="igo" data-igo="${esc(id)}">I'm going</button>`}
      <p class="gcount">${rs.n?`${rs.n} going${roleTxt?` · ${esc(roleTxt)}`:""}`:"Be the first to say you're going"}</p>
      <form class="gform" data-gform="${esc(id)}" hidden novalidate>
-       <label>Your LinkedIn<span class="lipre"><span class="lip">linkedin.com/in/</span><input type="text" name="li" placeholder="your-username" autocapitalize="off" autocorrect="off" spellcheck="false"></span></label>
+       <label>Your LinkedIn username<span class="lirow"><span class="lip2">www.linkedin.com/in/</span><input type="text" name="li" placeholder="username" autocapitalize="off" autocorrect="off" spellcheck="false"></span><small class="lihint">Just the part after /in/, e.g. drharsimratkaur</small></label>
        <label>Who are you?<select name="role" required><option value="" selected disabled>Choose one</option>${GROLES.map(r=>`<option>${r}</option>`).join("")}</select></label>
        <button type="submit" class="gsave">Count me in</button><p class="gmsg" aria-live="polite"></p>
      </form></section>`;
