@@ -6,7 +6,7 @@
 <title>wherehealthtech.com</title>
 <meta name="claude:search" content="The home page of wherehealthtech.com: a big crayon-yellow sun on cream paper. Small flat retro landmark icons, one per city, ride slowly around it on yellow ray-seats like a Ferris wheel; each card is a US city, and tapping one opens that city's upcoming healthtech events, where people can say they're going and review events that just happened. A person on the ground holding a laptop holds the online events, and a New York street-sign pole opens a form to submit an event. A second page, Simrat's picks, is a scrapbook-style monthly calendar of hand-picked events.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE playful and warm, almost wordless: one picture, nothing else
    IDEA a picture-book spread: people painting the sun together; the sun turns like a Ferris wheel and each rider is a city
@@ -200,6 +200,13 @@ body,button,input,select,textarea,.ev,.ev .d,.ev .v,.ev .y,.go2,.cnt,.chip,#sf,#
 @media(max-width:700px){.fig.crowd{display:block}.prow{--k:.5}.fig.doc{display:none}}
 @media(max-width:700px){.fig.doc{display:none}.prow img[style*="--h:184"]{display:block}}
 .homepage>.hero{flex:1 0 auto;justify-content:center}
+
+/* ---- v9: narrow sans for labels (visitor's own Arial Narrow, else free Archivo Narrow) ---- */
+:root{--narrow:"Arial Narrow","Archivo Narrow","Helvetica Neue Condensed",Arial,sans-serif}
+#panel .ph h2{font-family:var(--narrow)!important;font-weight:600;font-size:40px;letter-spacing:.005em;line-height:1}
+.addlink{font-family:var(--narrow)!important;font-size:18px;font-weight:500;letter-spacing:.02em}
+.calbtn span{font-family:var(--narrow)!important;font-size:clamp(17px,1.5vw,21px);font-weight:500;letter-spacing:.02em}
+.sugg li span:first-child{font-family:var(--narrow)!important;font-size:20px}
 </style>
 </head>
 <body>
