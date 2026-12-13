@@ -1,9 +1,41 @@
 {
- "ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true},
- "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"},
- "healthcare-shares-vc-conference-2027-01-28": {"starter": true},
- "healthtech-summit-2027-2027-01-13": {"starter": true},
- "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true},
- "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true},
- "vive-2027-2027-03-14": {"starter": true}
+ "ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {
+  "starter": true
+ },
+ "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {
+  "at": "2026-12-13"
+ },
+ "healthcare-shares-vc-conference-2027-01-28": {
+  "starter": true
+ },
+ "healthtech-summit-2027-2027-01-13": {
+  "starter": true
+ },
+ "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {
+  "starter": true
+ },
+ "the-next-phase-of-ai-adoption-governance-2026-12-16": {
+  "starter": true
+ },
+ "vive-2027-2027-03-14": {
+  "starter": true
+ },
+ "the-deployment-room-seed-series-b-founde-2026-12-13": {
+  "at": "2026-12-13"
+ },
+ "beyond-the-check-the-evolving-role-of-an-2026-12-15": {
+  "at": "2026-12-13"
+ },
+ "ai-paper-club-2026-12-15": {
+  "at": "2026-12-13"
+ },
+ "healthcare-and-business-networking-multi-2026-12-16": {
+  "at": "2026-12-13"
+ },
+ "agents-after-hours-a-healthtech-holiday-2026-12-16": {
+  "at": "2026-12-13"
+ },
+ "hc-operating-room-bring-your-right-hand-2026-12-15": {
+  "at": "2026-12-13"
+ }
 }
