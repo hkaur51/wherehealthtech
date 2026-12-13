@@ -611,7 +611,11 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .detail .copy,.detail>.soc{display:none}
 .cgo{display:flex;align-items:center;gap:8px;margin:10px 0 0;font:400 13px var(--luma);color:#737577}
 .labout{margin:10px 0 0!important}.linfo{margin:18px 0 0}.linfo .lhead{background:none;border:0;padding:0 0 8px;border-bottom:1px solid rgba(19,21,23,.08);margin-bottom:12px}
-</style>
+
+/* ---- static hosting (no shared database): hide going/reviews; picks come from data/picks.json ---- */
+.nodb .lgo,.nodb .cgo,.nodb .soc,.nodb .rvform,.nodb .rvs{display:none!important}
+.nodb .lsub{margin-bottom:14px}
+.nodb .dbonly{display:none}</style>
 </head>
 <body>
 
@@ -1020,7 +1024,7 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
   const av=g.slice(0,5).map((p,i)=>`<span class="av" style="--i:${i}">${esc(((p.name||"?").trim()[0]||"?").toUpperCase())}</span>`).join("");
   const reg=past?`<section class="lcard"><p class="lhead">This event has ended</p>${social(e,true)}</section>`:
    `<section class="lcard"><p class="lhead">Registration</p>
-     <p class="lsub">${link?"Registration happens on the organiser's page. Save your spot there, then let others here know you're going.":"Details are on the organiser's page."}</p>
+     <p class="lsub">${link?"Registration happens on the organiser's page.<span class="dbonly"> Save your spot there, then let others here know you're going.</span>":"Details are on the organiser's page."}</p>
      ${link?`<a class="lbtn" href="${esc(link)}" target="_blank" rel="noopener">Register &nearr;</a>`:""}
      <div class="lgo"><div class="lgol">${g.length?`<span class="avs">${av}</span><span>${g.length} going${esc(roleMix(g))}</span>`:`<span>Be the first to say you're going</span>`}</div>
      <button type="button" class="lgobtn" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"&#10003; Going":"I'm going"}</button></div></section>`;
@@ -1094,7 +1098,8 @@ addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
 const allById={};for(const e of EV)allById[evId(e)]=e;
-let picks={},isAdmin=false;
+const PICKS0={"ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true}, "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"}, "healthcare-shares-vc-conference-2027-01-28": {"starter": true}, "healthtech-summit-2027-2027-01-13": {"starter": true}, "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true}, "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true}, "vive-2027-2027-03-14": {"starter": true}};
+let picks={...PICKS0},isAdmin=false;
 const SHP=[
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="${blob(32,29,25,10,.12,c.length*7)}" fill="${c}"/></svg>`,
@@ -1148,7 +1153,7 @@ pl.addEventListener("click",async ev=>{const b=ev.target.closest(".pk");if(!b||!
 let fmt="in";
 sf.querySelectorAll("[data-fmt]").forEach(b=>b.onclick=()=>{fmt=b.dataset.fmt;sf.querySelectorAll("[data-fmt]").forEach(x=>x.setAttribute("aria-pressed",x===b));document.getElementById("f-cl").hidden=fmt!=="in"});
 let db=null,me=null;
-(async()=>{try{db=await claude.use("db");const u=await claude.use("user");if(u)me=await u.id();if(!db)return;
+(async()=>{const noDb=()=>document.body.classList.add("nodb");if(typeof claude==="undefined"){noDb();return}try{db=await claude.use("db");if(!db)noDb();const u=await claude.use("user");if(u)me=await u.id();if(!db)return;
   db.collection("picks").onSnapshot(s=>{picks={};s.docs.forEach(d=>picks[d.id]=d.data());if(!picksEl.hidden)renderPicks();const c=document.querySelector(".who.on")?.dataset.city;if(c&&c!=="__submit"&&panel.classList.contains("open"))open(c,true)},()=>{});
   const rr=()=>{if(curCity&&panel.classList.contains("open")&&!pl.hidden&&!pl.querySelector("form[data-form]:not([hidden]),#who:not([hidden])"))open(curCity,true)};
   db.collection("going").onSnapshot(s=>{goingAll={};s.docs.forEach(d=>goingAll[d.id]=d.data());rr()},()=>{});

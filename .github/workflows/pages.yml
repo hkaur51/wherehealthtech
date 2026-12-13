@@ -1,0 +1,31 @@
+name: publish website
+
+# Publishes the site right away when the design (site/template.html) or picks change,
+# without waiting for the daily scrape. Uses the same switch as the daily job.
+on:
+  push:
+    branches: [main]
+    paths: ["site/template.html", "data/picks.json", "data/curated.json", "build_site.py"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency: { group: pages, cancel-in-progress: true }
+
+jobs:
+  publish:
+    if: vars.DEPLOY_PAGES == 'true'
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python fetch_fonts.py || true
+      - run: python build_site.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4

@@ -36,6 +36,11 @@ def main():
     merged.sort(key=lambda e: e["s"])
 
     out = tpl.replace("__EV__", json.dumps(merged, ensure_ascii=False))
+    try:
+        picks = json.load(open("data/picks.json"))
+    except Exception:
+        picks = {}
+    out = out.replace("__PICKS__", json.dumps(picks))
     # Embed fonts so the page is one self-contained file (no external font host needed).
     import base64, os
     face = ""

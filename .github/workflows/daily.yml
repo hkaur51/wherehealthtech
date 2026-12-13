@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}         # adds a "Run workflow" button in the Actions tab
   push:                         # also runs when code or config changes
     branches: [main]
-    paths-ignore: ["data/**", "site/index.html", "README.md"]
+    paths-ignore: ["data/**", "site/**", "README.md"]
 
 permissions:
   contents: write
@@ -18,6 +18,7 @@ concurrency: { group: daily, cancel-in-progress: true }
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    environment: { name: github-pages }
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -52,7 +53,7 @@ jobs:
           git pull --rebase -X ours origin main || true
           git push
 
-      # Website publishing is off until hosting is set up.
+      # Publishes site/ to GitHub Pages (wherehealthtech.com via site/CNAME).
       # Turn on: Settings > Secrets and variables > Actions > Variables > DEPLOY_PAGES = true
       - uses: actions/upload-pages-artifact@v3
         if: vars.DEPLOY_PAGES == 'true'
