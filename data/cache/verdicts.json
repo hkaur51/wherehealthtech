@@ -5453,14 +5453,18 @@
   "triage": "no"
  },
  "luma:evt-B05Pw4WT0sbQC9N": {
-  "fp": "8bf012c2bc94",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event is a children's storytime at a bookshop with no healthcare, health tech, or life sciences content or connections."
   ],
-  "triage": "no"
+  "fp": "2bccb77828bc",
+  "triage": "maybe",
+  "researched": [
+   "Chanthal H"
+  ]
  },
  "luma:evt-Qw5LO3cnje5spAs": {
   "fp": "8bf012c2bc94",
@@ -7836,8 +7840,10 @@
   "relevant": false,
   "category": "none",
   "confidence": 0.1,
-  "why_go": "",
-  "evidence": [],
+  "why_go": "This event is a general fitness run club for founders and operators. It does not focus on healthcare or health tech topics.",
+  "evidence": [
+   "Event description: 'Equinox x Corgi: Founders Run Club', a fitness and wellness community event for founders and operators."
+  ],
   "fp": "04b52e1427dc",
   "triage": "maybe",
   "researched": [
@@ -8092,12 +8098,16 @@
  "luma:evt-LV6g46Ep8V2XgB9": {
   "relevant": false,
   "category": "none",
-  "confidence": 1.0,
+  "confidence": 0.0,
   "why_go": "",
   "evidence": [],
   "fp": "706b337012fb",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Natalya Shelburne",
+   "Doug DeMarco",
+   "Datadog"
+  ]
  },
  "luma:evt-jH5svnXlLQvIg5k": {
   "relevant": true,
@@ -8256,11 +8266,17 @@
   "relevant": false,
   "category": "none",
   "confidence": 1.0,
-  "why_go": "",
-  "evidence": [],
+  "why_go": "This is a general software engineering and sales networking event for Miter, a construction tech startup. It does not feature healthcare, health tech, or life sciences topics or hosts.",
+  "evidence": [
+   "Event is an Eng x Sales happy hour hosted by Miter, an operating system for construction",
+   "Host Nick Carroll works in Product at Miter, which builds software for the construction industry"
+  ],
   "fp": "b7534a230097",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Tiffany Hendel",
+   "Nick Carroll"
+  ]
  },
  "luma:evt-ePNd4Wuevndy5Ur": {
   "relevant": true,
@@ -8278,12 +8294,16 @@
  "luma:evt-ewKW89mU94VEHaR": {
   "relevant": false,
   "category": "none",
-  "confidence": 1.0,
-  "why_go": "",
-  "evidence": [],
+  "confidence": 0.9,
+  "why_go": "This event focuses on building AI agents in Ruby with general software engineer Drew. It suits software developers and Ruby programmers interested in AI implementation rather than healthcare or health tech.",
+  "evidence": [
+   "Organizer speaker Drew does not have confirmed health tech industry or research connections in the provided evidence"
+  ],
   "fp": "1637578163be",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Drew"
+  ]
  },
  "luma:evt-iejY8mFEKprTGt2": {
   "relevant": true,
@@ -8330,12 +8350,17 @@
  "luma:evt-qlCMRRaewiMZGdf": {
   "relevant": false,
   "category": "none",
-  "confidence": 1.0,
+  "confidence": 0.0,
   "why_go": "",
   "evidence": [],
   "fp": "abc24d553307",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Bella Jung",
+   "Colin McDonnell",
+   "Colin McDonnell",
+   "Grace Clarke"
+  ]
  },
  "luma:evt-vNldYniIKKVBQfF": {
   "relevant": false,
