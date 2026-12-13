@@ -831,6 +831,9 @@ html,body{overflow-x:clip}
 .msg{border-radius:10px;padding:12px;background:#fff6c9;font-size:15px}.msg pre{white-space:pre-wrap;font:13px/1.4 ui-monospace,Menlo,monospace;background:#fffbef;padding:8px;border-radius:8px;overflow-wrap:anywhere}
 .qi{border-top:1.5px solid var(--line);padding:10px 0;font-size:14px}
 @media(max-width:560px){.panel{border-left:0}}
+
+/* v39: phones zoom in on any text box under 16px and don't zoom back; keep every field at 16px+ */
+input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select,textarea{font-size:16px!important}
 </style>
 <aside class="panel" id="panel" aria-hidden="true" aria-labelledby="pt">
 <div class="ph"><div class="phl"><span class="pic" id="pic" aria-hidden="true"></span><div><h2 id="pt"></h2><p id="pc"></p></div></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
