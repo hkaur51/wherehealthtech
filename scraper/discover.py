@@ -12,6 +12,19 @@ SKIP = re.compile(r"(linkedin\.com|twitter\.com|x\.com|facebook\.com|instagram\.
                   r"unsubscribe|mailchi\.mp/.*/preferences|list-manage\.com/(un)?subscribe|/privacy|/terms)", re.I)
 
 
+EVENTISH = re.compile(r"(lu\.ma/|luma\.com/(?!discover|signin|home|calendar$)|eventbrite\.com/e/|meetup\.com/[^/]+/events/\d|"
+                      r"partiful\.com/e/|/events?/[^/?]{4,}|/e/[^/?]{4,})", re.I)
+
+
+def resolve(url):
+    """Follow a newsletter's click-tracking redirect to the real page (HEAD only, no body)."""
+    try:
+        r = requests.head(url, allow_redirects=True, timeout=12, headers={"User-Agent": "Mozilla/5.0"})
+        return r.url
+    except Exception:  # noqa: BLE001
+        return url
+
+
 def _usage():
     try:
         u = json.load(open(f"{CACHE}/usage.json"))
@@ -63,6 +76,10 @@ def scrape(cfg):
     for url, how in links:
         if over_time("discover"):
             print("  discover: time budget used"); break
+        if how.startswith("newsletter:"):
+            url = resolve(url)
+            if not EVENTISH.search(url):
+                continue
         url = url.split("#")[0]
         if not url.startswith("https://") or SKIP.search(url) or url in seen:
             continue
