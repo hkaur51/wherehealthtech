@@ -1,0 +1,36 @@
+{
+  "_note": "Edit this file to change what gets scraped. Cities: 'site_city' must match a city on the sun ring (or 'Virtual').",
+  "days_ahead": 60,
+  "cities": [
+    {"site_city": "New York City",          "luma": "nyc",        "eventbrite": "ny--new-york"},
+    {"site_city": "San Francisco Bay Area", "luma": "sf",         "eventbrite": "ca--san-francisco"},
+    {"site_city": "Boston",                 "luma": "boston",     "eventbrite": "ma--boston"},
+    {"site_city": "Los Angeles",            "luma": "la",         "eventbrite": "ca--los-angeles"},
+    {"site_city": "San Diego",              "luma": "sd",         "eventbrite": "ca--san-diego"},
+    {"site_city": "Chicago",                "luma": "chicago",    "eventbrite": "il--chicago"},
+    {"site_city": "Austin",                 "luma": "austin",     "eventbrite": "tx--austin"},
+    {"site_city": "Atlanta",                "luma": "atlanta",    "eventbrite": "ga--atlanta"},
+    {"site_city": "Nashville",              "luma": null,         "eventbrite": "tn--nashville"},
+    {"site_city": "Las Vegas",              "luma": "las-vegas",  "eventbrite": "nv--las-vegas"},
+    {"site_city": "Washington DC",          "luma": "dc",         "eventbrite": "dc--washington"},
+    {"site_city": "Philadelphia",           "luma": "philadelphia","eventbrite": "pa--philadelphia"},
+    {"site_city": "Seattle",                "luma": "seattle",    "eventbrite": "wa--seattle"},
+    {"site_city": "Miami",                  "luma": "miami",      "eventbrite": "fl--miami"},
+    {"site_city": "Denver",                 "luma": "denver",     "eventbrite": "co--denver"},
+    {"site_city": "Houston",                "luma": "houston",    "eventbrite": "tx--houston"},
+    {"site_city": "Virtual",                "luma": null,         "eventbrite": "online"}
+  ],
+  "luma_queries": ["health", "healthtech", "healthcare", "digital health", "medtech", "biotech", "clinical", "medicine", "patient", "hospital"],
+  "luma_city_feed_too": true,
+  "luma_calendars": [],
+  "eventbrite_queries": ["healthcare", "health-tech", "digital-health", "medtech", "biotech", "health-ai"],
+  "eventbrite_max_pages": 3,
+
+  "relevance": {
+    "threshold": 4,
+    "strong": ["healthtech", "health tech", "digital health", "healthcare", "health care", "medtech", "medical device", "biotech", "life sciences", "clinical", "clinician", "physician", "nurse", "hospital", "patient", "payer", "provider", "ehr", "fhir", "telehealth", "health ai", "ai in health", "pharma", "drug discovery", "precision medicine", "mental health", "dental", "public health", "health equity", "hipaa", "fda", "cms", "value-based care", "health system"],
+    "medium": ["health", "medical", "medicine", "bio", "wellness", "care", "therapeutics", "genomics", "diagnostics", "longevity"],
+    "people": ["md", "m.d.", "dds", "rn", "phd", "chief medical", "cmo", "cmio", "health", "medical", "clinical", "bio", "pharma", "hospital"],
+    "exclude": ["yoga class", "meditation class", "fitness bootcamp", "skincare", "beauty", "pet health", "spa day", "zumba", "crystal", "sound bath", "reiki", "tarot", "dating"]
+  }
+}

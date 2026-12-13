@@ -1,0 +1,41 @@
+# wherehealthtech.com: daily events pipeline
+
+Every morning, GitHub runs three steps for free, whether or not your laptop is on:
+
+1. `scrape_raw.py` pulls every health-related event from **Luma** (16 US city pages) and **Eventbrite** (city search pages plus online). It keeps the full wording: title, description, hosts and their bios, venue, price and guest count. Nothing is filtered out at this step.
+2. `model.py` scores each event for healthtech relevance and explains why.
+3. `build_site.py` merges your hand-picked events (`data/curated.json`, which always take priority) with the ones that passed, then rebuilds `site/index.html`.
+
+## What you get to look at
+
+| File | What it is |
+|---|---|
+| `data/raw/latest.csv` | Every scraped event with its full text. Open it in Excel or Google Sheets. |
+| `data/raw/2026-12-13.jsonl` ... | One dated copy per day. This history is what you'd train your own model on. |
+| `data/model/scored.csv` | Every event with a score, keep true/false, and the reason. Sort by score to tune the filter. |
+| `site/index.html` | The live site. |
+
+## One-time setup (about 10 minutes)
+
+1. Create a new **private** GitHub repo, e.g. `wherehealthtech`, and upload everything in this folder. Keep the `.github` folder, which is hidden on Mac (press Cmd+Shift+. to see it).
+2. In the repo, go to **Settings > Pages > Source** and choose **GitHub Actions**.
+3. Go to **Actions > daily events refresh > Run workflow** to run it once now. After that it runs daily at 6:17 AM New York time.
+4. For your domain, go to **Settings > Pages > Custom domain** and enter `wherehealthtech.com`. Then add the DNS records GitHub shows you at your domain registrar.
+
+## Tuning without code
+
+Everything lives in `config.json`:
+- `cities`: add a city by giving its Luma slug (from luma.com/<slug>) and its Eventbrite slug (from eventbrite.com/d/<slug>/).
+- `luma_queries`, `eventbrite_queries`: the search words used on each site.
+- `luma_calendars`: slugs of healthtech community calendars to follow, e.g. `"sosv-events"`.
+- `relevance`: the word lists and the `threshold` score an event needs to appear on the site.
+
+## Swapping in your own model
+
+`model.py` only has to give each event a `score` and a `why`. Replace the `score()` function with anything you like, such as a classifier trained on `data/raw/*.jsonl` labelled with your own keep/skip decisions, or an LLM call. The rest of the pipeline stays the same.
+
+## Things to know
+
+- Neither site offers a free public search API, so this reads the same public data their pages show logged-out visitors. It's slow and polite (about one request a second). Their terms may not allow this, and their page structure can change. If a source breaks, the run still finishes using the other source.
+- Cities with no icon on the sun yet (DC, Philadelphia, Seattle, Miami, Denver, Houston) are scraped and saved in the CSVs but not shown on the site until they get an icon.
+- "I'm going", reviews and picks use Claude's built-in storage, so on the GitHub-hosted site they'll need a small login and database (for example Supabase) before they work.

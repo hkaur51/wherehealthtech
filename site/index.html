@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wherehealthtech.com</title>
+<meta name="claude:search" content="The home page of wherehealthtech.com: a big crayon-yellow sun on cream paper. Small flat retro landmark icons, one per city, ride slowly around it on yellow ray-seats like a Ferris wheel; each card is a US city, and tapping one opens that city's upcoming healthtech events, where people can say they're going and review events that just happened. A person on the ground holding a laptop holds the online events, and a New York street-sign pole opens a form to submit an event. A second page, Simrat's picks, is a scrapbook-style monthly calendar of hand-picked events.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
+<style>
+/* VOICE playful and warm, almost wordless: one picture, nothing else
+   IDEA a picture-book spread: people painting the sun together; the sun turns like a Ferris wheel and each rider is a city
+   PICTURE crayon sun centre, riders on yellow ray-seats, a blue horizon with a tree, a dog, clouds, and one painter on the ground (online)
+   COLOUR cream paper #f7f0dc, sun yellow #f7c52b with orange flecks, cobalt #2f3cb5, ink #1b1b1b; one palette in both themes
+   LAYOUT the scene fills the screen; a city's list slides over from the right (full screen on phones) */
+:root{color-scheme:light;--bg:#f7f0dc;--ink:#1b1b1b;--soft:#6d6656;--blue:#2f3cb5;--sun:#f7c52b;--line:#e4dac0;--hand:"Reenie Beanie","Bradley Hand",cursive}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 50% 40%,#fbf5e4 0%,#f7f0dc 55%,#efe5cb 100%);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(rgba(120,100,60,.07) 1px,transparent 1.2px) 0 0/5px 5px;z-index:0}
+.stage,.brand,.nav,.hint,.tagline{z-index:1}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.stage{position:fixed;inset:0;display:grid;place-items:center}
+#sky{display:block;touch-action:manipulation}
+.who{cursor:pointer;outline:none}
+.who .fl{transition:transform .25s}.who:hover .fl,.who:focus-visible .fl{transform:translateY(-4px)}
+.tag{font-family:var(--hand);font-size:34px;fill:var(--blue);opacity:0;transition:opacity .2s;paint-order:stroke;stroke:var(--bg);stroke-width:8px}
+#riders .tag{display:none}.who:hover .tag,.who:focus-visible .tag{opacity:1}
+.who:focus-visible .hit{stroke:var(--blue);stroke-dasharray:4 5;stroke-width:2}
+.nav{position:fixed;top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));z-index:1;font-family:var(--hand);font-size:clamp(24px,4.6vw,32px);line-height:1;color:var(--ink);text-decoration:none;background:#fff8e1;padding:6px 14px 4px;transform:rotate(2deg);box-shadow:0 2px 0 rgba(0,0,0,.08);border-top:8px solid rgba(47,60,181,.35)}
+.picks{position:fixed;inset:0;z-index:3;overflow-y:auto;background:#efe6d2 radial-gradient(rgba(120,100,60,.08) 1px,transparent 1px) 0 0/6px 6px}
+.picks[hidden]{display:none}
+.pwrap{max-width:1180px;margin:0 auto;padding:18px max(16px,3vw) 48px}
+.back{font-family:var(--hand);font-size:26px;color:var(--blue);text-decoration:none}
+.pgrid{display:grid;grid-template-columns:236px minmax(0,1fr);gap:24px;margin-top:8px}
+.side h1{font:400 44px/1 var(--hand);color:var(--blue);margin:6px 0 4px}
+.lede{margin:0 0 18px;font-size:14px;line-height:1.45;color:var(--soft)}
+.mhead{display:flex;align-items:flex-end;gap:12px;border-top:2px solid #3a3326;padding-top:12px}
+.mnum{font:800 clamp(56px,6vw,76px)/.82 system-ui,Arial,sans-serif;margin:0;letter-spacing:-.05em}
+.mname{margin:0;font-weight:700;font-size:16px;line-height:1.2;white-space:nowrap}
+.mcount{margin:2px 0 0;font-size:13px;color:var(--soft)}
+.mnav{display:flex;align-items:center;gap:8px;margin:14px 0 20px}
+.mnav button{flex:none;display:grid;place-items:center;height:40px;min-width:40px;padding:0 12px;border:1.5px solid #3a3326;background:transparent;border-radius:99px;cursor:pointer;font:600 14px system-ui,Arial,sans-serif;color:var(--ink)}
+.mnav button:hover{background:#fff8e1}.mnav button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.minibox{background:#fffaf0;padding:12px 12px 10px;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.mlabel{margin:0 0 6px;font-size:12px;font-weight:700;color:var(--soft)}
+.mini{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font:500 12px/1.9 system-ui,Arial,sans-serif;text-align:center}
+.mini .h{font-weight:700;color:var(--soft)}.mini .on{background:var(--sun);border-radius:99px;font-weight:700}
+.starter,.howto{font-size:13px;line-height:1.45;color:var(--soft);margin:16px 0 0}
+.howto{border:1.5px dashed #c9bda0;padding:8px 10px;border-radius:8px}
+.dow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));font:700 13px system-ui,Arial,sans-serif;color:var(--soft);margin-bottom:6px;padding-left:6px}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1.5px solid #3a3326;border-left:1px solid rgba(58,51,38,.35);background:#f7f0dc}
+.day{border-right:1px solid rgba(58,51,38,.35);border-bottom:1px solid rgba(58,51,38,.35);min-height:124px;padding:4px;position:relative;font:700 13px system-ui,Arial,sans-serif;overflow:hidden}
+.day.blank{background:rgba(239,230,210,.6)}.day.past .n{color:#a99f88}.day.today .n{background:var(--sun);border-radius:99px;min-width:24px;height:24px;display:grid;place-items:center;top:2px;left:2px}.day.pick{background:#fffaf0}
+.day a{position:absolute;inset:0;color:inherit;text-decoration:none;display:flex;flex-direction:column;align-items:center;padding:18px 4px 4px}
+.day .n{position:absolute;top:4px;left:6px;z-index:1}
+.shape{width:70px;height:62px;display:grid;place-items:center;flex:none;position:relative}
+.shape>svg{position:absolute;inset:0;width:100%;height:100%}
+.shape .ic{position:relative;display:block;width:40px;height:40px}.shape .ic svg{width:100%;height:100%}
+.day .note{font:400 18px/1 var(--hand);text-align:center;margin-top:2px;max-height:2.1em;overflow:hidden}
+.tape{position:absolute;top:-4px;right:8px;width:34px;height:12px;background:rgba(47,60,181,.25);transform:rotate(8deg)}
+.plist{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.pcard{background:#fffaf0;padding:14px 16px;box-shadow:0 2px 0 rgba(0,0,0,.06);position:relative}
+.pcard:nth-child(3n+1){transform:rotate(-1deg)}.pcard:nth-child(3n+2){transform:rotate(.8deg)}
+.pcard .d{font-size:13px;color:var(--soft);margin:0}.pcard h3{margin:2px 0 4px;font-size:17px;line-height:1.3}.pcard h3 a{color:var(--ink)}
+.pcard .w{font:400 22px/1.05 var(--hand);color:var(--blue);margin:6px 0 0}
+.pk{font:inherit;font-size:12.5px;font-weight:600;border:1px dashed rgba(47,60,181,.45);color:var(--blue);background:transparent;border-radius:99px;padding:4px 12px;min-height:34px;cursor:pointer;margin-top:6px}.pk[aria-pressed=true]{background:var(--sun);border-color:#d39a0f;color:var(--ink)}
+.badge{display:inline-block;font:400 20px/1 var(--hand);color:#b0521f;background:#fde3d4;padding:2px 8px 0;margin-left:6px;transform:rotate(-2deg);vertical-align:2px}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}.side{display:block}.side h1{font-size:36px}.minibox,.lede{display:none}.mnav{margin:10px 0 12px}.starter,.howto{max-width:none;margin-top:0;margin-bottom:12px}.shape{width:40px;height:36px}.shape .ic{width:26px;height:26px}.day{min-height:64px;padding:2px}.day a{padding:16px 2px 2px}.day .note{display:none}.dow{font-size:11px}.day .n{font-size:11px;left:3px;top:2px}.tape{display:none}}
+@media(max-width:560px){.nav{top:calc(max(14px,env(safe-area-inset-top)) + 84px);font-size:22px}}
+.cloud{animation:drift 60s ease-in-out infinite alternate}
+.cloud.b{animation-duration:80s;animation-direction:alternate-reverse}
+@keyframes drift{to{transform:translateX(70px)}}
+.tagline{position:fixed;top:calc(max(14px,env(safe-area-inset-top)) + 44px);left:max(20px,env(safe-area-inset-left));margin:0;font-size:14px;color:var(--soft);pointer-events:none}
+@media(max-width:560px){.tagline{top:calc(max(14px,env(safe-area-inset-top)) + 38px);font-size:12.5px}}
+.brand{position:fixed;top:max(14px,env(safe-area-inset-top));left:max(18px,env(safe-area-inset-left));z-index:1;font-family:var(--hand);font-size:clamp(30px,6vw,40px);line-height:1;color:var(--blue);text-decoration:none}.brand span{color:#e6a90f}
+@media (max-height:520px){.brand{font-size:26px}.hint{font-size:20px!important;bottom:6px!important}}
+.hint{transition:opacity .8s;position:fixed;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));text-align:center;font-family:var(--hand);font-size:28px;color:var(--blue);pointer-events:none}
+</style>
+<a class="brand" href="#" aria-label="wherehealthtech.com home">wherehealthtech<span>.com</span></a>
+<p class="tagline">Healthtech events across the US, and online. Find your people.</p>
+<a class="nav" href="#picks">Simrat's picks</a>
+<section id="picks" class="picks" hidden aria-labelledby="pkh">
+<div class="pwrap">
+<a class="back" href="#">&larr; back to the sun</a>
+<div class="pgrid">
+<aside class="side">
+<h1 id="pkh">Simrat's picks</h1>
+<p class="lede">Healthtech events I'd go to, one month at a time.</p>
+<div class="mhead"><p class="mnum" id="mnum">12</p><div><p class="mname" id="mname"></p><p class="mcount" id="mcount"></p></div></div>
+<div class="mnav"><button type="button" id="mprev" aria-label="Previous month">&larr;</button><button type="button" id="mtoday">This month</button><button type="button" id="mnext" aria-label="Next month">&rarr;</button></div>
+<div class="minibox"><p class="mlabel" id="mlabel"></p><div class="mini" id="mini"></div></div>
+<p class="starter" id="starter" hidden>These are starter picks while Simrat chooses her own.</p>
+<p class="howto" id="howto" hidden>Only you see this: open any city on the sun and tap &#9734; to add a pick.</p>
+</aside>
+<div class="cal"><div class="dow"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="days" id="days"></div></div>
+</div>
+<div class="plist" id="plist"></div>
+</div>
+</section>
+<main class="stage"><svg id="sky" viewBox="-540 -440 1080 940" role="group" aria-label="A crayon sun turning slowly, with city cards riding around it."></svg></main>
+<p class="hint">tap a city riding the sun</p>
+
+<style>
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(470px,100vw);background:#fbf6e8;box-shadow:-18px 0 40px rgba(60,45,10,.12);transform:translateX(102%);transition:transform .35s ease;display:flex;flex-direction:column;z-index:2}
+.panel.open{transform:none}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px 14px;}
+.phl{display:flex;align-items:center;gap:12px}.pic{width:56px;height:56px;flex:none;display:grid;place-items:center;background:#fff3cf;border-radius:50%}.pic svg{width:40px;height:40px}
+.ph h2{margin:0;font:400 50px/.9 var(--hand);color:var(--blue)}
+.ph p{margin:6px 0 0;color:var(--soft);font-size:14px}
+.x{border:1.5px solid var(--ink);color:var(--ink);background:#fff;border-radius:99px;width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer;flex:none}
+.list{overflow-y:auto;padding:4px 22px 32px;flex:1}
+.ev{padding:18px 0}.ev+.ev{margin-top:4px}
+.ev .d{font-size:12.5px;font-weight:700;letter-spacing:.01em;color:#8a5a0a;margin:0 0 4px}.ev .d .nw:first-child{background:#fff0b8;padding:1px 7px;border-radius:4px}
+.ev h3{margin:0 0 3px;font-size:17px;line-height:1.3}
+.ev h3 a{color:var(--ink);text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:3px}
+.ev .v{font-size:14px;margin:0 0 4px}
+.ev .y{font-size:14px;line-height:1.5;color:#8a8170;margin:0}
+.nw{white-space:nowrap}
+.flag{font-size:12px;border:1px solid var(--blue);color:var(--blue);border-radius:99px;padding:0 6px;margin-left:4px;white-space:nowrap}
+.soc{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin-top:10px}
+.go2{font:600 13px system-ui,Arial,sans-serif;border:1px solid rgba(47,60,181,.45);color:var(--blue);background:transparent;border-radius:99px;padding:6px 13px;min-height:36px;cursor:pointer}.go2:hover{background:rgba(47,60,181,.07)}
+.go2[aria-pressed=true]{background:var(--blue);color:#fff}.go2.save{background:var(--blue);color:#fff}
+.cnt{font-size:12.5px;color:#a99f88}.st{color:#d39a0f;letter-spacing:1px}
+.sec{margin:34px 0 0;font:400 30px/1 var(--hand);color:var(--blue)}
+.ev.past h3 a{text-decoration-color:var(--line)}
+.rvform{display:grid;gap:10px;margin-top:10px;padding:12px;background:#fffbef;border-radius:10px}.rvform[hidden]{display:none}
+.stars{border:0;padding:0;margin:0;display:flex;gap:2px}.stars legend{font-size:14px;font-weight:600;margin-bottom:4px}
+.stars label{cursor:pointer;font-size:28px;line-height:1;color:#d8ccb0}.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label:has(~ label:hover),.stars label:hover{color:#f1b522}.stars:not(:hover) label:has(~ label input:checked),.stars:not(:hover) label:has(input:checked){color:#f1b522}
+.stars input:focus-visible+span{outline:2px solid var(--blue);border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rvt{display:grid;gap:4px;font-size:14px;font-weight:600}.rvt small{font-weight:400;color:var(--soft)}
+.rvt textarea,.whof input,.whof select{font:inherit;font-size:16px;border:1.5px solid var(--blue);border-radius:10px;padding:9px 11px;background:#fff;width:100%}
+.rvt textarea{min-height:80px;resize:vertical}
+.rvs{margin-top:8px;font-size:14px}.rvs summary{cursor:pointer;color:var(--blue);font-weight:600;min-height:32px;display:flex;align-items:center}
+.rv{border-top:1px solid var(--line);padding:8px 0}.rv p{margin:0 0 2px}
+#who{margin:6px 0 10px}.whof{display:grid;gap:10px;padding:12px;background:#fff6c9;border-radius:10px;font-size:14px}.whof p{margin:0}.whof label{display:grid;gap:4px;font-weight:600}
+#socmsg .msg{margin:6px 0 10px}
+#sf{display:grid;gap:14px;align-content:start}#sf[hidden]{display:none}
+#sf label{display:grid;gap:5px;font-weight:600;font-size:15px}#sf label small{font-weight:400;color:var(--soft)}
+#sf input,#sf textarea{font:inherit;font-size:16px;border:1.5px solid var(--blue);border-radius:10px;padding:10px 12px;background:#fffbef;width:100%}
+#sf textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:flex;gap:8px}.chip{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--blue);color:var(--blue);background:transparent;border-radius:99px;padding:8px 16px;min-height:40px;cursor:pointer}.chip[aria-pressed=true]{background:var(--blue);color:#fff}
+.go{font:inherit;font-weight:700;background:#1f7a4c;color:#fff;border:0;border-radius:6px;padding:13px 20px;min-height:48px;cursor:pointer;justify-self:start}
+.msg{border-radius:10px;padding:12px;background:#fff6c9;font-size:15px}.msg pre{white-space:pre-wrap;font:13px/1.4 ui-monospace,Menlo,monospace;background:#fffbef;padding:8px;border-radius:8px;overflow-wrap:anywhere}
+.qi{border-top:1.5px solid var(--line);padding:10px 0;font-size:14px}
+@media(max-width:560px){.panel{border-left:0}}
+</style>
+<aside class="panel" id="panel" aria-hidden="true" aria-labelledby="pt">
+<div class="ph"><div class="phl"><span class="pic" id="pic" aria-hidden="true"></span><div><h2 id="pt"></h2><p id="pc"></p></div></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
+<div class="list" id="pl"></div>
+<form class="list" id="sf" hidden novalidate>
+<label>Event name<input id="f-t" required maxlength="140"></label>
+<label>Event link <small>Luma, Partiful, Eventbrite or your own page</small><input id="f-u" type="url" required placeholder="https://"></label>
+<div class="seg" role="group" aria-label="Format"><button type="button" class="chip" data-fmt="in" aria-pressed="true">In person</button><button type="button" class="chip" data-fmt="virtual" aria-pressed="false">Online</button></div>
+<div class="two"><label>Date<input id="f-d" type="date" required></label><label>Start time<input id="f-h" type="time"></label></div>
+<label id="f-cl">US city<input id="f-c" maxlength="80" placeholder="e.g. New York"></label>
+<label>Why is it healthtech? <small>Speakers, investors or who it's for</small><textarea id="f-y" required maxlength="800"></textarea></label>
+<label>Your email <small>only for questions about this listing</small><input id="f-e" type="email" required></label>
+<button class="go" type="submit">Send for review</button>
+<div id="fm" aria-live="polite"></div>
+<div id="fq"></div>
+</form>
+</aside>
+
+<script>
+{
+const EV=[{"t": "Boston Health Innovation Night: how AI is revolutionizing mental healthcare", "s": "2026-12-10T17:30-05:00", "e": "2026-12-10T20:30-05:00", "w": "5:30 to 8:30 PM", "m": "Boston", "v": "Liberty Lobby Bar, 215 Charles St", "p": "$16.78 to $22.11", "y": "The topic is AI in mental health, and the invite names practitioners and healthcare investors.", "u": "https://www.bostonaievents.com/", "r": 0}, {"t": "Health2Tech Chicago", "s": "2026-12-10T17:30-06:00", "e": "2026-12-10T20:30-06:00", "w": "5:30 to 8:30 PM", "m": "Chicago", "v": "Venue not listed yet", "p": "", "y": "A recurring networking series built around digital health.", "u": "https://health2tech.com/health2tech-chicago-december-10-2026/", "r": 0}, {"t": "IEEE Metropolitan AI Applications Symposium", "s": "2026-12-11T10:00-05:00", "e": "2026-12-11T12:30-05:00", "w": "", "m": "Virtual", "v": "", "p": "Free", "y": "A general AI symposium with a presentation on language models in epilepsy.", "u": "https://www.newyorkcityaievents.com/events/2026-fall-ieee-metropolitan-ai-applications-symposium-nyc-vir-002", "r": 0}, {"t": "Oversight: the use of AI in public health and healthcare (City Council hearing)", "s": "2026-12-11T10:00-05:00", "e": "2026-12-11T11:00-05:00", "w": "10:00 to 11:00 AM", "m": "New York City", "v": "NYC City Council, location on event page", "p": "Free", "y": "The Council's Health and Hospitals committees hold a public hearing on how the city uses AI in health care.", "u": "https://allai.events/event/oversight---the-use-of-artificial-intelligence-in-public-health-and-healthcare", "r": 0}, {"t": "Boston AI Impact Summit 2026", "s": "2026-12-11T13:00-05:00", "e": "2026-12-11T18:00-05:00", "w": "1:00 to 6:00 PM", "m": "Boston", "v": "BU Center for Computing & Data Sciences, 665 Commonwealth Ave", "p": "Free, waitlist only", "y": "A general AI event, but the 3:20 PM health panel has data and chemistry directors from Pfizer and Takeda, and a WHOOP VP speaks at 1:55.", "u": "https://luma.com/dd29yl9o", "r": 0}, {"t": "AI x Venture: NYC Founders & Investors Mixer", "s": "2026-12-14", "e": "", "w": "Dec 14, time on event page", "m": "New York City", "v": "New York, address on event page", "p": "", "y": "A general AI and venture mixer, but speaker Yiye Zhang is an assistant professor at Weill Cornell Medicine.", "u": "https://luma.com/NYC1214", "r": 0}, {"t": "Health Founders 2.0 accelerator: ask me anything", "s": "2026-12-14T12:00+02:00", "e": "2026-12-14T12:45+02:00", "w": "", "m": "Virtual", "v": "", "p": "Approval required", "y": "A health tech accelerator in the Nordics takes questions before its Dec 28 deadline.", "u": "https://luma.com/6a2rlp52", "r": 0}, {"t": "Biomedical and Health Data Sciences Collaborative Winter Symposium", "s": "2026-12-16T09:00-05:00", "e": "2026-12-16T11:00-05:00", "w": "9:00 to 11:00 AM", "m": "Boston", "v": "Boston, venue on event page", "p": "", "y": "A hybrid symposium on the benefits and risks of AI in health.", "u": "https://allai.events/event/biomedical-and-health-data-sciences-collaborative-winter-symposium", "r": 0}, {"t": "The Next Phase of AI Adoption: governance, ethics and accountability", "s": "2026-12-16T11:00-05:00", "e": "", "w": "", "m": "Virtual", "v": "", "p": "", "y": "How health systems are governing AI as it scales.", "u": "https://www.hcinnovationgroup.com/webinars", "r": 0}, {"t": "Beyond Efficiency: can AI actually change patient outcomes?", "s": "2026-12-17T18:00Z", "e": "", "w": "", "m": "Virtual", "v": "", "p": "Full", "y": "Led by Anjali Bhagra, who runs intelligent automation at Mayo Clinic.", "u": "https://hlth.com/virtual-roundtables/beyond-efficiency-can-ai-actually-change-patient-outcomes", "r": 0}, {"t": "CES 2027 Digital Health Summit", "s": "2027-01-06", "e": "2027-01-09", "w": "Jan 6 to 9", "m": "Las Vegas", "v": "CES, Las Vegas", "p": "", "y": "The digital health program inside CES, for device makers, startups and clinicians.", "u": "https://openloophealth.com/blog/top-16-digital-health-conferences-to-attend-in-2027/", "r": 1}, {"t": "Healthcare Cybersecurity Lunch", "s": "2027-01-11T12:30-08:00", "e": "2027-01-11T17:00-08:00", "w": "12:30 to 5:00 PM", "m": "San Francisco Bay Area", "v": "W San Francisco, 181 3rd St", "p": "", "y": "Security for healthcare systems, during JPM Week.", "u": "https://luma.com/the-iwj9", "r": 0}, {"t": "Global Innovation in Women's Health Pitch Showcase", "s": "2027-01-11T15:00-08:00", "e": "2027-01-11T17:30-08:00", "w": "3:00 to 5:30 PM", "m": "San Francisco Bay Area", "v": "The Women's Building, 3543 18th St", "p": "", "y": "Women's health startups pitching.", "u": "https://www.eventbrite.com/e/global-innovation-in-womens-health-pitch-showcase-tickets-2001270869042", "r": 0}, {"t": "JPM HealthTech Week VIP reception", "s": "2027-01-11T17:00-08:00", "e": "2027-01-11T21:00-08:00", "w": "5:00 to 9:00 PM", "m": "San Francisco Bay Area", "v": "Equinox Sports Club SF", "p": "", "y": "Part of the official HealthTech Week program.", "u": "https://luma.com/HT27VIP", "r": 0}, {"t": "Virtual-First Care: is same-day care really possible?", "s": "2027-01-12", "e": "", "w": "Jan 12, time not listed", "m": "Virtual", "v": "", "p": "Free", "y": "A live podcast on virtual care delivery.", "u": "https://www.medbridge.com/educate/free-webinars", "r": 0}, {"t": "InnovatorMD Global Summit: AI Is Rewriting the Health Code", "s": "2027-01-12T08:00-08:00", "e": "", "w": "From 8:00 AM", "m": "San Francisco Bay Area", "v": "1633 Old Bayshore Hwy #280, Burlingame", "p": "", "y": "AI in health, from a group for physician innovators.", "u": "https://www.innovatormd.com/event-details/innovatormd-global-summit-2027", "r": 0}, {"t": "The CEO of Your Own Health: building for the consumer who doesn't wait", "s": "2027-01-12T12:00-08:00", "e": "2027-01-12T15:00-08:00", "w": "12:00 to 3:00 PM", "m": "San Francisco Bay Area", "v": "Bay Club, 150 Greenwich St", "p": "", "y": "Consumer health products, for people building them.", "u": "https://luma.com/womentech-xth9", "r": 0}, {"t": "Healthcare VC Mixer, JPM Week", "s": "2027-01-12T16:00-08:00", "e": "2027-01-12T18:30-08:00", "w": "4:00 to 6:30 PM", "m": "San Francisco Bay Area", "v": "RSM, 44 Montgomery St, Suite 3900", "p": "Free", "y": "The room is healthcare investors and founders. Listed on both Luma and Eventbrite, shown once here.", "u": "https://luma.com/yq0t13de", "r": 0}, {"t": "Apollo House 2027 by StartUp Health", "s": "2027-01-12T17:00-08:00", "e": "2027-01-12T21:00-08:00", "w": "5:00 to 9:00 PM", "m": "San Francisco Bay Area", "v": "532 Market St", "p": "Invite only", "y": "Hosted by a health startup investor, with health tech founders and funders.", "u": "https://luma.com/apollohouse2027", "r": 0}, {"t": "Autonomous Healthcare Operations Summit", "s": "2027-01-12T17:00-08:00", "e": "2027-01-12T20:00-08:00", "w": "5:00 to 8:00 PM", "m": "San Francisco Bay Area", "v": "The Green Room", "p": "", "y": "Co-hosted by Innovaccer, a healthcare data company.", "u": "https://luma.com/gusaz6kl", "r": 0}, {"t": "HealthTech Week Startup Pitch Competition", "s": "2027-01-12T17:00-08:00", "e": "2027-01-12T20:00-08:00", "w": "From 5:00 PM", "m": "San Francisco Bay Area", "v": "The Foundry SF", "p": "", "y": "Healthtech startups pitching, run with MedStartr.", "u": "https://luma.com/HT27Pitch", "r": 0}, {"t": "HealthTech Summit 2027", "s": "2027-01-13T09:00-08:00", "e": "2027-01-15T19:00-08:00", "w": "Jan 13 to 15, 9:00 AM to 7:00 PM", "m": "San Francisco Bay Area", "v": "War Memorial Veterans Building, 401 Van Ness Ave", "p": "$298 to $600", "y": "Digital health, diagnostics and women's health tracks. Daniel Kraft of NextMed Health is a listed speaker.", "u": "https://luma.com/HTSummit27", "r": 0}, {"t": "Silicon Valley Healthtech Summit", "s": "2027-01-13T12:00-08:00", "e": "2027-01-13T17:00-08:00", "w": "12:00 to 5:00 PM", "m": "San Francisco Bay Area", "v": "San Francisco, address not listed", "p": "", "y": "Healthtech by name. No speakers checked yet.", "u": "https://luma.com/angellaunchjan13", "r": 0}, {"t": "AI x Health Pitch Night by Treehub and Reach Capital", "s": "2027-01-13T17:30-08:00", "e": "2027-01-13T19:30-08:00", "w": "5:30 to 7:30 PM", "m": "San Francisco Bay Area", "v": "SoMa, address after approval", "p": "Approval required", "y": "Reach invests in learning, health and work, and host Jomayra Herrera backs healthcare companies there. Apply to pitch by Jan 3.", "u": "https://luma.com/prwzdibc", "r": 0}, {"t": "State of Clinical AI 2027 launch, JPM HAILS x ARISE Network", "s": "2027-01-13T18:00-08:00", "e": "2027-01-13T22:00-08:00", "w": "6:00 to 10:00 PM", "m": "San Francisco Bay Area", "v": "San Francisco, address not listed", "p": "", "y": "A report launch on how AI is doing in clinical care.", "u": "https://luma.com/68whrbaf", "r": 0}, {"t": "Healthcare and Business Networking", "s": "2027-01-13T18:00-08:00", "e": "2027-01-13T20:00-08:00", "w": "6:00 to 8:00 PM", "m": "San Diego", "v": "GARAGE Kitchen + Bar", "p": "", "y": "A networking night for people working in healthcare.", "u": "https://www.eventbrite.com/e/healthcare-and-business-networking-elevating-your-potential-san-diego-tickets-2003306361254", "r": 0}, {"t": "AI Insiders: Healthcare & Biotech", "s": "2027-01-14T15:30-08:00", "e": "2027-01-14T19:00-08:00", "w": "3:30 to 7:00 PM", "m": "San Francisco Bay Area", "v": "Verizon Innovation Lab, 360 Spear St", "p": "", "y": "An AI community night set aside for healthcare and biotech.", "u": "https://lu.ma/aihealth", "r": 0}, {"t": "HealthTech Week pitch finals and reception", "s": "2027-01-14T17:00-08:00", "e": "2027-01-14T20:00-08:00", "w": "5:00 to 8:00 PM", "m": "San Francisco Bay Area", "v": "War Memorial Veterans Building, 401 Van Ness Ave", "p": "", "y": "The finalists from Tuesday's healthtech pitch night.", "u": "https://luma.com/pitchfinals27", "r": 0}, {"t": "Is AI actually adding value, or just moving costs around?", "s": "2027-01-20T16:00Z", "e": "", "w": "", "m": "Virtual", "v": "", "p": "", "y": "An HLTH roundtable on AI costs in healthcare.", "u": "https://hlth.com/virtual-roundtables/is-ai-actually-adding-value-or-just-moving-costs-around", "r": 0}, {"t": "Bureaucracy Busters: AI, paperwork and preserving SNAP and Medicaid", "s": "2027-01-20T18:00-05:00", "e": "2027-01-20T19:30-05:00", "w": "", "m": "Virtual", "v": "", "p": "", "y": "Run by a public library, not a health group, but AI in Medicaid paperwork is a patient access question.", "u": "https://www.newyorkcityaievents.com/events/bureaucracy-busters-ai-paperwork-and-the-challenge-of-preserving-snap-and-medicaid-nyc-vir-005", "r": 0}, {"t": "Climate & Health Meetup", "s": "2027-01-21", "e": "", "w": "Jan 21, time on event page", "m": "New York City", "v": "Fabrik NYC, Tribeca", "p": "", "y": "New York Climate Tech and the MarkOne Health community, for people working where climate meets healthcare.", "u": "https://luma.com/k1vz7vcl", "r": 1}, {"t": "NYC MedTech, HealthTech & Healthcare Industry Networking", "s": "2027-01-25T19:00-05:00", "e": "2027-01-25T21:30-05:00", "w": "From 7:00 PM", "m": "New York City", "v": "The Laurels, 231 2nd Ave", "p": "From $9.85", "y": "Clinicians, healthtech founders and investors. Found under three names for one night at one bar, merged here.", "u": "https://oazis.app/en/event/nyc-medtech-healthtech-healthcare-industry-networking", "r": 0}, {"t": "Atlanta MedTech, HealthTech & Healthcare Industry Networking", "s": "2027-01-25T19:00-05:00", "e": "", "w": "From 7:00 PM", "m": "Atlanta", "v": "Whitehall Tavern, 2391 Peachtree Rd", "p": "From $10.73", "y": "Live pitches with healthtech and medtech founders, clinicians and investors.", "u": "https://oazis.app/en/event/atlanta-medtech-healthtech-healthcare-industry-networking", "r": 0}, {"t": "Austin HealthTech, MedTech Networking & Pitch Event", "s": "2027-01-25T19:00-06:00", "e": "2027-01-25T22:00-06:00", "w": "7:00 to 10:00 PM", "m": "Austin", "v": "Corner Bar, 1901 S Lamar Blvd", "p": "From $10.66", "y": "Healthtech founders, medtech innovators and investors, with pitches.", "u": "https://oazis.app/en/event/austin-healthtech-medtech-networking-pitch-event-austin-2027-01-25", "r": 0}, {"t": "Healthcare Industry Networking & Pitch Event", "s": "2027-01-25T19:00-08:00", "e": "2027-01-25T21:30-08:00", "w": "7:00 to 9:30 PM", "m": "San Diego", "v": "Waterfront Bar & Grill, 2044 Kettner Blvd", "p": "From $9.85", "y": "Clinicians, health tech founders and investors, with live pitches.", "u": "https://oazis.app/en/event/healthcare-industry-networking-pitch-event-san-diego", "r": 0}, {"t": "HealthTech, AI & Medical Innovation Networking LA", "s": "2027-01-25T19:00-08:00", "e": "2027-01-25T22:00-08:00", "w": "7:00 to 10:00 PM", "m": "Los Angeles", "v": "Seven Grand, 515 W 7th St", "p": "From $9.85", "y": "Health and medtech startups, investors and professionals.", "u": "https://oazis.app/en/event/healthtech-ai-medical-innovation-networking-la", "r": 0}, {"t": "Precision Medicine World Conference 2027", "s": "2027-01-27", "e": "2027-01-29", "w": "Jan 27 to 29", "m": "San Francisco Bay Area", "v": "Santa Clara", "p": "", "y": "A large precision medicine conference with clinical and AI tracks.", "u": "https://dealroom.co/events/", "r": 1}, {"t": "Healthcare Shares VC Conference", "s": "2027-01-28T09:00-05:00", "e": "2027-01-28T20:00-05:00", "w": "9:00 AM to 8:00 PM", "m": "New York City", "v": "Civic Hall, 124 E 14th St", "p": "", "y": "Health tech founders, investors and clinicians, with a pitch showcase.", "u": "https://www.femaleswitch.com/startup-events/tpost/must-attend-startup-events-new-york", "r": 1}, {"t": "The Last Mile of Digital Therapeutics", "s": "2027-02-03T16:00Z", "e": "", "w": "", "m": "Virtual", "v": "", "p": "", "y": "An HLTH roundtable on getting digital therapeutics to patients.", "u": "https://hlth.com/virtual-roundtables/the-last-mile-of-digital-therapeutics", "r": 0}, {"t": "Healthcare & Life Sciences AI Summit", "s": "2027-02-23", "e": "2027-02-24", "w": "Feb 23 to 24", "m": "New York City", "v": "New York City Bar", "p": "", "y": "Oversight of clinical AI and AI agents.", "u": "https://www.newyorkcityaievents.com/events/healthcare-life-sciences-ai-summit-nyc-ai-038", "r": 0}, {"t": "Digital Health Summit 2027", "s": "2027-02-23", "e": "2027-02-24", "w": "Feb 23 to 24", "m": "Nashville", "v": "Venue not listed yet", "p": "", "y": "Four regional telehealth resource centers on connected care.", "u": "https://openloophealth.com/blog/top-16-digital-health-conferences-to-attend-in-2027/", "r": 1}, {"t": "ViVE 2027", "s": "2027-03-14", "e": "2027-03-17", "w": "Mar 14 to 17", "m": "Nashville", "v": "Music City Center", "p": "", "y": "Digital health for health system leaders, startups and investors.", "u": "https://hlth.com/events/vive", "r": 0}, {"t": "Behavioral Health AI Summit 2027", "s": "2027-03-30", "e": "2027-03-31", "w": "Mar 30 to 31", "m": "Nashville", "v": "Venue not listed yet", "p": "", "y": "AI in behavioral health care and operations.", "u": "https://mentalhealthinvestors.com/events/", "r": 1}, {"t": "HIMSS Global Health Conference 2027", "s": "2027-04-05", "e": "2027-04-08", "w": "Apr 5 to 8", "m": "Chicago", "v": "Venue not listed yet", "p": "", "y": "One of the largest health IT events.", "u": "https://nextbusinessmedia.com/top-health-tech-conferences-to-attend-in-2027/", "r": 1}];
+const NAMES={"San Francisco Bay Area":"SF Bay Area","New York City":"New York","Virtual":"Online"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const now=new Date();
+const ymd=s=>{const m=String(s).match(/^(\d{4})-(\d\d)-(\d\d)/);return new Date(+m[1],m[2]-1,+m[3])};
+const start=e=>/T/.test(e.s)?new Date(e.s):ymd(e.s);
+const end=e=>e.e?(/T/.test(e.e)?new Date(e.e):new Date(e.e+"T23:59:00")):(/T/.test(e.s)?new Date(start(e).getTime()+3*36e5):new Date(e.s+"T23:59:00"));
+const live=EV.filter(e=>end(e)>now).sort((a,b)=>start(a)-start(b));
+const by={};for(const e of live)(by[e.m]=by[e.m]||[]).push(e);
+const ring=Object.keys(by).filter(c=>c!=="Virtual").sort((a,b)=>by[b].length-by[a].length);
+const slug=c=>c.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const label=c=>`${NAMES[c]||c} · ${by[c].length}`;
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+
+/* crayon strokes without filters (they move): a few jittered parallel lines */
+const crayon=(x1,y1,x2,y2,w,c,n=4)=>{let s="";for(let i=0;i<n;i++){const o=(i-(n-1)/2)*(w/n),j=()=>(rnd()-.5)*w*.25;const dx=y2-y1,dy=x1-x2,L=Math.hypot(dx,dy)||1;s+=`<path d="M${(x1+dx/L*o+j()).toFixed(1)} ${(y1+dy/L*o+j()).toFixed(1)} L${(x2+dx/L*o+j()).toFixed(1)} ${(y2+dy/L*o+j()).toFixed(1)}" stroke="${c}" stroke-width="${(w/n*1.5).toFixed(1)}" stroke-linecap="round" opacity=".9"/>`}return s};
+
+/* ink people, feet at 0,0, facing left */
+const INK="#1b1b1b",SKIN="#f7f0dc",Y="#f7c52b",B="#2f3cb5";
+const head=(x,y,h)=>`<circle cx="${x}" cy="${y}" r="7.5" fill="#fff8e8" stroke="${INK}" stroke-width="1.8"/>${h}<circle cx="${x-3.5}" cy="${y+1}" r="1.1" fill="${INK}"/>`;
+const hairs=[(x,y)=>`<path d="M${x-8} ${y} C${x-9} ${y-12} ${x+8} ${y-12} ${x+8} ${y-2} C${x+4} ${y-6} ${x-2} ${y-6} ${x-8} ${y}Z" fill="${INK}"/>`,
+ (x,y)=>`<path d="M${x-7} ${y-1} C${x-14} ${y-16} ${x+14} ${y-16} ${x+8} ${y-1} C${x+12} ${y+6} ${x+10} ${y+12} ${x+7} ${y+14} L${x+5} ${y-2} C${x+1} ${y-6} ${x-4} ${y-5} ${x-7} ${y-1}Z" fill="${INK}"/>`,
+ (x,y)=>`<path d="M${x-8} ${y+1} C${x-12} ${y-14} ${x+10} ${y-16} ${x+8} ${y} C${x+10} ${y+8} ${x+8} ${y+20} ${x+3} ${y+26} L${x+3} ${y} C${x} ${y-5} ${x-5} ${y-4} ${x-8} ${y+1}Z" fill="${INK}"/>`,
+ (x,y)=>`<g fill="${INK}"><circle cx="${x-6}" cy="${y-5}" r="4"/><circle cx="${x}" cy="${y-8}" r="4.5"/><circle cx="${x+6}" cy="${y-5}" r="4"/><circle cx="${x+8}" cy="${y+1}" r="3.5"/></g>`];
+const shirt=(t,x1,y1,x2,y2)=>t==="stripe"?`<rect x="${x1}" y="${y1}" width="${x2-x1}" height="${y2-y1}" fill="${SKIN}"/>${[0,1,2,3,4].map(i=>`<path d="M${x1} ${y1+3+i*(y2-y1)/5} H${x2}" stroke="${INK}" stroke-width="2.4"/>`).join("")}`:`<rect x="${x1}" y="${y1}" width="${x2-x1}" height="${y2-y1}" rx="2" fill="${t}"/>`;
+const L=`fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"`;
+const POSES=[
+ /* roller */ (h,t,p)=>`<path d="M-6 -30 L-6 0 M5 -30 L7 0" stroke="${p}" stroke-width="8" stroke-linecap="round"/>${shirt(t,-10,-56,10,-28)}<path d="M8 -50 L-4 -78 M-8 -52 L-12 -40" ${L}/><path d="M-4 -78 L-20 -104" stroke="${INK}" stroke-width="2.4"/><rect x="-34" y="-114" width="28" height="11" rx="5" fill="${Y}" stroke="${INK}" stroke-width="1.5" transform="rotate(-30 -20 -108)"/>${head(0,-64,h(0,-66))}<path d="M-12 1 H-2 M3 1 H12" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`,
+ /* brush */ (h,t,p)=>`<path d="M-5 -30 L-7 0 M5 -30 L6 0" stroke="${p}" stroke-width="8" stroke-linecap="round"/>${shirt(t,-10,-56,10,-28)}<path d="M-8 -50 L-22 -62 L-30 -74 M8 -50 L10 -34" ${L}/><path d="M-30 -74 L-36 -84" stroke="${INK}" stroke-width="3"/><path d="M-36 -84 L-40 -92" stroke="${Y}" stroke-width="6" stroke-linecap="round"/>${head(0,-64,h(0,-66))}<path d="M-12 1 H-2 M3 1 H12" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`,
+ /* sketching, sitting */ (h,t,p)=>`<path d="M-4 -8 L22 -8 L26 0" stroke="${p}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>${shirt(t,-12,-34,6,-6)}<rect x="-20" y="-26" width="14" height="10" fill="#fff" stroke="${INK}" stroke-width="1.8" transform="rotate(-15 -13 -21)"/><path d="M4 -28 L-8 -18 M-10 -28 L-16 -22" ${L}/>${head(-3,-42,h(-3,-44))}<ellipse cx="0" cy="2" rx="26" ry="4" fill="${INK}" opacity=".15"/>`,
+ /* lounging, lying back */ (h,t,p)=>`${shirt(t,-24,-14,2,-2)}<path d="M-24 -14 H2 V-2 H-24Z" fill="none" stroke="${INK}" stroke-width="1.5"/><path d="M2 -8 L20 -8 L28 -30 M2 -6 L22 -4 L34 -20" stroke="${p}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-22 -12 L-34 -22 M-6 -12 L-4 -24" ${L}/>${head(-32,-10,h(-32,-12))}`,
+ /* reaching forward */ (h,t,p)=>`<path d="M-2 -30 L-6 0 M6 -30 L10 0" stroke="${p}" stroke-width="8" stroke-linecap="round"/><g transform="rotate(-28 0 -30)">${shirt(t,-10,-56,10,-28)}<path d="M-8 -50 L-34 -48 M-6 -46 L-32 -42" ${L}/>${head(0,-64,h(0,-66))}</g><path d="M-12 1 H-2 M6 1 H16" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`,
+ /* waving */ (h,t,p)=>`<path d="M-5 -30 L-6 0 M5 -30 L6 0" stroke="${p}" stroke-width="8" stroke-linecap="round"/>${shirt(t,-10,-56,10,-28)}<path d="M-8 -52 L-18 -72 L-14 -86 M8 -50 L12 -32" ${L}/>${head(0,-64,h(0,-66))}<path d="M-12 1 H-2 M3 1 H12" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`
+];
+const TOPS=[Y,"stripe",B,"#fff",Y,"stripe","#e9e1cb",B,Y,"stripe"];
+const PANTS=[INK,B,INK,B,B,INK,B,INK,INK,B];
+const figure=i=>POSES[i%POSES.length](hairs[i%hairs.length],TOPS[i%TOPS.length],PANTS[i%PANTS.length]);
+
+
+/* retro city cards: card sits on its seat, bottom at y=-4 */
+const CARD={
+ "San Francisco Bay Area":["#6b4428","SF BAY AREA",`<path d="M-36 -42 H36" stroke="#e0592a" stroke-width="3"/><path d="M-36 -66 Q-27 -44 -18 -80 Q0 -48 18 -80 Q27 -44 36 -66" fill="none" stroke="#e0592a" stroke-width="1.6"/><rect x="-21" y="-84" width="6" height="60" fill="#e0592a"/><rect x="15" y="-84" width="6" height="60" fill="#e0592a"/><path d="M-21 -70 H-15 M-21 -56 H-15 M15 -70 H21 M15 -56 H21" stroke="#6b4428" stroke-width="2"/><path d="M-36 -28 H36" stroke="#8a6040" stroke-width="2"/>`],
+ "New York City":["#1f3d36","NEW YORK",`<path d="M-16 -22 H16 L12 -34 H-12Z" fill="#7fa58e"/><rect x="-8" y="-46" width="16" height="12" fill="#7fa58e"/><path d="M-6 -46 C-8 -58 -6 -68 -2 -74 L4 -74 C7 -66 8 -56 6 -46Z" fill="#a9cbb5"/><circle cx="1" cy="-77" r="4" fill="#a9cbb5"/><path d="M-4 -81 L-6 -86 M0 -82 L0 -88 M4 -81 L6 -86" stroke="#a9cbb5" stroke-width="1.5"/><path d="M5 -70 L10 -88" stroke="#a9cbb5" stroke-width="3" stroke-linecap="round"/><path d="M10 -88 l-3 -5 h6z" fill="#f7c52b"/>`],
+ "Boston":["#e8dcc0","BOSTON",`<path d="M-24 -22 H24 V-26 H-24Z M-18 -26 H18 V-30 H-18Z" fill="#4f5d63"/><path d="M-6 -30 L-4 -80 L0 -88 L4 -80 L6 -30Z" fill="#4f5d63"/><path d="M-36 -40 H-20 M20 -40 H36" stroke="#b9a988" stroke-width="2"/>`],
+ "Los Angeles":["#c58a2b","LOS ANGELES",`<circle cx="10" cy="-58" r="16" fill="#e9b850"/><path d="M-36 -36 H36" stroke="#f3d79a" stroke-width="2"/><path d="M-12 -22 C-12 -44 -10 -62 -6 -76 M8 -22 C8 -40 12 -54 18 -66" fill="none" stroke="#4a2e14" stroke-width="3" stroke-linecap="round"/><path d="M-6 -76 q-12 -4 -18 4 M-6 -76 q-4 -10 -14 -10 M-6 -76 q8 -8 16 -4 M-6 -76 q12 0 14 8 M18 -66 q-10 -6 -16 0 M18 -66 q4 -10 14 -8 M18 -66 q10 2 12 10" fill="none" stroke="#4a2e14" stroke-width="2.4" stroke-linecap="round"/>`],
+ "San Diego":["#1f4f6b","SAN DIEGO",`<path d="M0 -86 L0 -38 M2 -84 L22 -42 H2Z" fill="#efe4c8" stroke="#efe4c8" stroke-width="1.5" stroke-linejoin="round"/><path d="M-2 -80 L-20 -44 H-2Z" fill="#e7a94a"/><path d="M-22 -36 H24 L16 -28 H-16Z" fill="#efe4c8"/><path d="M-36 -24 q6 -4 12 0 t12 0 t12 0 t12 0 t12 0 t12 0" fill="none" stroke="#7fb4c9" stroke-width="2"/>`],
+ "Austin":["#a64a2a","AUSTIN",`<rect x="-30" y="-34" width="60" height="12" fill="#f0dcc0"/><rect x="-14" y="-48" width="28" height="14" fill="#f0dcc0"/><path d="M-12 -48 C-12 -66 12 -66 12 -48Z" fill="#f0dcc0"/><rect x="-2" y="-74" width="4" height="12" fill="#f0dcc0"/><circle cx="0" cy="-77" r="3" fill="#f0dcc0"/><path d="M-24 -34 V-24 M-16 -34 V-24 M-8 -34 V-24 M8 -34 V-24 M16 -34 V-24 M24 -34 V-24" stroke="#a64a2a" stroke-width="2"/>`],
+ "Atlanta":["#e9d7b8","ATLANTA",`<circle cx="0" cy="-48" r="20" fill="#ee8a5a"/><path d="M0 -66 C-4 -54 -4 -40 0 -30" fill="none" stroke="#d46a3e" stroke-width="2"/><path d="M0 -68 C8 -80 20 -76 22 -70 C14 -66 6 -66 0 -68Z" fill="#5c7a3a"/><path d="M0 -68 L-2 -76" stroke="#5a3a1a" stroke-width="2.4" stroke-linecap="round"/>`],
+ "Nashville":["#22325e","NASHVILLE",`<g transform="rotate(-20 0 -50)"><circle cx="0" cy="-34" r="13" fill="#d9a441"/><circle cx="0" cy="-52" r="10" fill="#d9a441"/><circle cx="0" cy="-36" r="4" fill="#22325e"/><rect x="-2.5" y="-88" width="5" height="34" fill="#7a4a22"/><rect x="-4" y="-94" width="8" height="8" rx="1" fill="#7a4a22"/></g>`],
+ "Chicago":["#4f5763","CHICAGO",`<rect x="-14" y="-62" width="10" height="40" fill="#1d2228"/><rect x="-4" y="-76" width="10" height="54" fill="#1d2228"/><rect x="6" y="-56" width="9" height="34" fill="#1d2228"/><path d="M-1 -76 V-90 M4 -76 V-88" stroke="#1d2228" stroke-width="1.6"/><path d="M-30 -22 H30" stroke="#c9ced4" stroke-width="2"/><path d="M-34 -40 H-18 M18 -48 H34" stroke="#79818d" stroke-width="6"/>`],
+ "Las Vegas":["#a8352b","LAS VEGAS",`<path d="M-2 -22 V-46 M2 -22 V-46" stroke="#f1e2c4" stroke-width="2"/><path d="M-24 -58 C-24 -74 -12 -74 0 -70 C12 -74 24 -74 24 -58 C24 -46 12 -44 0 -48 C-12 -44 -24 -46 -24 -58Z" fill="#f1e2c4"/><path d="M-16 -60 H16" stroke="#a8352b" stroke-width="3"/><path d="M0 -84 l2 5 5 0 -4 3 2 5 -5 -3 -5 3 2 -5 -4 -3 5 0z" fill="#f7c52b"/>`]
+};
+const LIGHT={"San Francisco Bay Area": [], "New York City": ["#7fa58e", "#a9cbb5"], "Boston": [], "Los Angeles": ["#f3d79a"], "San Diego": ["#efe4c8"], "Austin": ["#f0dcc0"], "Atlanta": [], "Nashville": [], "Chicago": ["#c9ced4"], "Las Vegas": ["#f1e2c4"]};
+const cityCard=c=>{const nE=(by[c]||[]).length;const d=CARD[c]||["#59606b",(NAMES[c]||c).toUpperCase(),`<path d="M-24 -22 V-50 H-12 V-64 H2 V-42 H14 V-56 H24 V-22Z" fill="#59606b"/>`];
+ let s=d[2].split(d[0]).join("@@BG@@");for(const l of (LIGHT[c]||[]))s=s.split(l).join(d[0]);s=s.split("@@BG@@").join("#f7f0dc");
+ return `<g filter="url(#rough2)"><g transform="translate(0 -6) scale(.78) translate(0 6)">${s}</g></g><text y="-4" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="7.5" font-weight="700" letter-spacing="1" fill="${d[0]==="#e8dcc0"||d[0]==="#e9d7b8"?"#5a5040":d[0]}">${esc(d[1])}</text><text y="7" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="7" fill="#a99f88">${nE} event${nE===1?"":"s"}</text>`};
+
+
+/* submit: a street-sign pole */
+const signTxt=(x,y,s,anchor="middle")=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="${s}" fill="#fff">`;
+const subPole=`<g class="who" id="sub" data-city="__submit" tabindex="0" role="button" aria-label="Submit an event" transform="translate(-430 392) scale(1.25)"><g filter="url(#rough2)"><ellipse cx="0" cy="2" rx="22" ry="4" fill="${INK}" opacity=".12"/><rect x="-6" y="-104" width="12" height="106" rx="4" fill="url(#steel)" stroke="#5d666b" stroke-width="1.2"/><g transform="translate(0 -96)">
+<rect class="hit" x="-80" y="-320" width="160" height="324" fill="transparent"/>
+<defs><linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#8f9aa0"/><stop offset=".45" stop-color="#dfe5e8"/><stop offset="1" stop-color="#7d878d"/></linearGradient></defs>
+<rect x="-6" y="-214" width="12" height="216" rx="4" fill="url(#steel)" stroke="#5d666b" stroke-width="1.2"/>
+<path d="M-6 -214 C-6 -226 6 -226 6 -214Z" fill="#cdd4d8" stroke="#5d666b" stroke-width="1.2"/>
+<g transform="rotate(-8 -32 -196)"><rect x="-78" y="-206" width="74" height="20" rx="3" fill="#1f7a4c" stroke="#fff" stroke-width="1.5"/>${signTxt(-41,-191,11)}SUBMIT<tspan font-size="7" dy="-3">ST</tspan></text></g>
+<g transform="rotate(10 34 -206)"><rect x="4" y="-216" width="78" height="20" rx="3" fill="#1f7a4c" stroke="#fff" stroke-width="1.5"/>${signTxt(43,-201,10)}YOUR EVENT<tspan font-size="7" dy="-3">AV</tspan></text></g>
+<path d="M-34 -92 H34" stroke="#e0b21c" stroke-width="4"/>
+<g><rect x="-50" y="-108" width="30" height="34" rx="3" fill="#f2c21b" stroke="#b8890d" stroke-width="1.5"/><rect x="-46" y="-104" width="22" height="26" rx="2" fill="#e6a90f"/><circle cx="-35" cy="-91" r="5" fill="#fff6c9"/></g>
+<g><rect x="20" y="-108" width="30" height="34" rx="3" fill="#f2c21b" stroke="#b8890d" stroke-width="1.5"/><rect x="24" y="-104" width="22" height="26" rx="2" fill="#e6a90f"/><circle cx="35" cy="-91" r="5" fill="#fff6c9"/></g>
+<rect x="-22" y="-172" width="16" height="20" rx="2" fill="#f2c21b" stroke="#b8890d" stroke-width="1.2"/>
+</g></g><text class="tag" y="40" text-anchor="middle" opacity="1" font-size="26">submit an event</text></g>`;
+
+
+/* wobbly closed shape, like a hand-drawn circle */
+const blob=(cx,cy,r,n,j,sd)=>{let s2=sd;const rr=()=>(s2=s2*16807%2147483647)/2147483647;const p=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,q=r*(1+(rr()-.5)*j);p.push([cx+Math.cos(a)*q,cy+Math.sin(a)*q])}
+ let d=`M${((p[0][0]+p[1][0])/2).toFixed(1)} ${((p[0][1]+p[1][1])/2).toFixed(1)}`;for(let i=1;i<=n;i++){const a=p[i%n],b=p[(i+1)%n];d+=` Q${a[0].toFixed(1)} ${a[1].toFixed(1)} ${((a[0]+b[0])/2).toFixed(1)} ${((a[1]+b[1])/2).toFixed(1)}`}return d+"Z"};
+
+const laptopGuy=`<path d="M-5 -30 L-6 0 M5 -30 L6 0" stroke="${B}" stroke-width="8" stroke-linecap="round"/>${shirt("stripe",-10,-56,10,-28)}<path d="M-30 -34 L-2 -34 L-4 -29 L-28 -29Z" fill="#9aa3a8" stroke="${INK}" stroke-width="1.5" stroke-linejoin="round"/><path d="M-28 -34 L-24 -60 L0 -60 L-2 -34Z" fill="#dfe4e7" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/><path d="M-25 -37 L-22 -57 L-3 -57 L-5 -37Z" fill="${B}"/><path d="M-20 -50 h9 M-20 -45 h12 M-21 -41 h7" stroke="${Y}" stroke-width="1.6" stroke-linecap="round"/><path d="M-8 -52 L-12 -40 L-22 -33 M8 -50 L6 -39 L-4 -33" ${L}/>${head(0,-64,hairs[3](0,-66))}<path d="M-12 1 H-2 M3 1 H12" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
+
+/* static scene */
+const svg=document.getElementById("sky");
+const N=ring.length,R=335;
+let sunFlecks="";for(let i=0;i<70;i++){const a=rnd()*Math.PI*2,r=Math.sqrt(rnd())*92,x=Math.cos(a)*r,y=Math.sin(a)*r;sunFlecks+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(rnd()*3-1.5).toFixed(1)} ${(6+rnd()*8).toFixed(1)}" stroke="#ee9a1f" stroke-width="2.6" stroke-linecap="round" opacity=".7"/>`}
+let rays="";for(let i=0;i<N*2;i++){const a=i/(N*2)*Math.PI*2+Math.PI/(N*2);if(i%2===0)continue;rays+=crayon(Math.cos(a)*142,Math.sin(a)*142,Math.cos(a)*182,Math.sin(a)*182,6,Y,2)}
+for(let i=0;i<N;i++){const a=i/N*Math.PI*2-Math.PI/2;rays+=crayon(Math.cos(a)*144,Math.sin(a)*144,Math.cos(a)*198,Math.sin(a)*198,7,Y,2)}
+const cloud=(x,y,s,cls)=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="cloud ${cls}"><path d="M-60 10 C-62 -10 -40 -14 -30 -6 C-26 -26 4 -30 10 -10 C22 -22 46 -14 44 4 C58 4 64 14 60 18 C30 22 -20 15 -60 19Z" fill="${B}"/>${[0,1,2,3,4,5].map(i=>`<path d="M${-56+i*20} 16 l${10} -${8+i%3*4}" stroke="#4a57c8" stroke-width="2"/>`).join("")}</g></g>`;
+const ground=`<path d="M-760 392 C-400 386 -120 396 60 390 S460 386 760 392" stroke="${B}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-740 412 C-260 405 -100 414 80 408 S330 405 740 413" stroke="${B}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".55"/>`;
+const tree=`<g transform="translate(-420 392)"><path d="M-1 2 C1 -20 -3 -44 1 -72" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="${blob(0,-104,46,9,.18,13)}" fill="${B}"/><g fill="none" stroke="${Y}" stroke-width="5" stroke-linecap="round"><path d="M-18 -116 a8 8 0 1 1 8 10"/><path d="M8 -124 a7 7 0 1 1 7 8"/><path d="M-6 -92 a9 9 0 1 1 9 10"/><path d="M18 -98 a6 6 0 1 1 6 7"/></g><ellipse cx="0" cy="4" rx="34" ry="5" fill="${INK}" opacity=".12"/></g>`;
+const dog=`<g transform="translate(-300 392) scale(1.5)"><path d="M-18 0 L-16 -16 C-14 -24 6 -24 10 -18 L16 -30 L22 -28 L20 -20 L14 -14 L14 0" fill="${SKIN}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 -28 L18 -36 L22 -28" fill="${INK}"/><path d="M-6 -20 C-6 -10 2 -8 6 -14" fill="${INK}"/><path d="M-18 -14 C-26 -22 -24 -30 -20 -34" ${L}/></g>`;
+const bush=`<g transform="translate(470 392)"><path d="M-30 0 C-34 -20 -16 -30 -6 -22 C0 -36 22 -32 22 -18 C34 -20 38 -4 32 0Z" fill="${B}"/></g>`;
+/* online painter on the ground */
+const online=`<g class="who" id="won" data-city="Virtual" tabindex="0" role="button" aria-label="Online, ${(by.Virtual||[]).length} events" transform="translate(400 392) scale(1.5)"><rect class="hit" x="-40" y="-84" width="60" height="90" fill="transparent"/><g filter="url(#rough2)">${laptopGuy}</g><text class="tag" y="-84" text-anchor="middle" font-size="24">${by.Virtual?label("Virtual"):"Online"}</text></g>`;
+
+svg.innerHTML=`<defs><radialGradient id="glow"><stop offset=".35" stop-color="#ffd85a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd85a" stop-opacity="0"/></radialGradient><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter><filter id="rough2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="1" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.5"/></filter><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter></defs>
+<g id="clouds">${cloud(-600,-330,1.2,"")}</g>
+<g id="gnd"><g filter="url(#rough)">${ground}</g></g>${subPole}
+<g id="rays">${rays}</g>
+<circle r="260" fill="url(#glow)"/><g filter="url(#rough)"><g filter="url(#crayon)"><path d="${blob(0,0,122,13,.09,5)}" fill="${Y}"/></g><path d="${blob(3,-2,120,11,.1,9)}" fill="none" stroke="#efab1c" stroke-width="3" opacity=".7"/><path d="${blob(-4,3,126,9,.08,21)}" fill="none" stroke="#f5b91f" stroke-width="2" opacity=".6"/><g>${sunFlecks}</g></g>
+<g id="riders">${ring.map((c,i)=>`<g class="who" id="w${i}" data-city="${esc(c)}" tabindex="0" role="button" aria-label="${esc(NAMES[c]||c)}, ${by[c].length} event${by[c].length===1?"":"s"}"><g class="sc"><rect class="hit" x="-36" y="-80" width="72" height="92" fill="transparent"/><g class="fl">${cityCard(c)}</g><text class="tag" y="40" text-anchor="middle">${esc(label(c))}</text></g></g>`).join("")}</g>
+${online}`;
+
+
+/* layout: wide screens keep the side-by-side scene; tall phones get a tighter, taller one */
+const gnd=document.getElementById("gnd"),subG=document.getElementById("sub"),wonG=document.getElementById("won");
+function layout(){
+  const vw=innerWidth,vh=innerHeight,tall=vw/vh<.85;
+  const vb=tall?[-400,-440,800,1140]:[-760,-450,1520,960];
+  svg.setAttribute("viewBox",vb.join(" "));
+  const short=vh<520,top=tall?64:short?46:8,bottom=tall?56:short?36:44,aw=vw,ah=vh-top-bottom,ar=vb[2]/vb[3];
+  const w=Math.min(aw,ah*ar),h=w/ar;svg.style.width=w+"px";svg.style.height=h+"px";svg.style.marginTop=(top-bottom)+"px";
+  gnd.setAttribute("transform",tall?"translate(0 220)":"");document.getElementById("clouds").style.display=tall?"none":"";
+  subG.setAttribute("transform",tall?"translate(-300 612) scale(.9)":"translate(-620 392) scale(1.25)");
+  wonG.setAttribute("transform",tall?"translate(290 612) scale(1.3)":"translate(600 392) scale(1.5)");
+  K=tall?1.12:1.4;
+}
+addEventListener("resize",layout);
+
+/* motion: rays turn, riders ride the wheel and stay upright, facing the sun */
+const raysG=document.getElementById("rays");
+const whos=ring.map((c,i)=>document.getElementById("w"+i));
+let K=1.05;layout();
+let ang=0,last=performance.now(),paused=false,hover=-1;
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function frame(t){
+  const dt=Math.min(64,t-last);last=t;
+  if(!paused&&!still)ang+=dt*0.00003*(hover>=0?0.25:1);
+  raysG.setAttribute("transform",`rotate(${(ang*180/Math.PI).toFixed(2)})`);
+  whos.forEach((w,i)=>{const a=i/N*Math.PI*2-Math.PI/2+ang,x=Math.cos(a)*R,y=Math.sin(a)*R+8;
+    const bob=still?0:Math.sin(t/1100+i*1.9)*1.8;
+    w.setAttribute("transform",`translate(${x.toFixed(1)} ${(y+bob).toFixed(1)})`);
+    w.firstElementChild.setAttribute("transform",`scale(${K})`);
+    0});
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+/* panel */
+const panel=document.getElementById("panel"),pl=document.getElementById("pl");
+const allWho=[...whos,document.getElementById("won"),document.getElementById("sub")];
+const fd=e=>{const d=ymd(e.s);let t=d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});if(e.e&&e.e.slice(0,10)!==e.s.slice(0,10))t+=" to "+ymd(e.e).toLocaleDateString("en-US",{month:"short",day:"numeric"});return t};
+const vt=e=>/T/.test(e.s)?new Date(e.s).toLocaleTimeString([], {hour:"numeric",minute:"2-digit",timeZoneName:"short"}):"";
+const wtext=e=>e.w&&!/^[A-Z][a-z]{2} \d/.test(e.w)?e.w:"";
+const sf=document.getElementById("sf");
+function openSubmit(){
+  document.getElementById("pt").textContent="Submit an event";document.getElementById("pic").hidden=true;
+  document.getElementById("pc").textContent="In-person events in the US, or online from anywhere. Approved ones join the sun.";
+  pl.hidden=true;sf.hidden=false;sf.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;
+  allWho.forEach(w=>w.classList.toggle("on",w.id==="sub"));
+  if(location.hash!=="#submit")history.replaceState(null,"","#submit");
+  document.getElementById("close").focus({preventScroll:true});loadQueue();
+}
+const pastBy={};for(const e of EV){const en=end(e);if(en<=now&&now-en<60*864e5)(pastBy[e.m]=pastBy[e.m]||[]).push(e)}
+for(const k in pastBy)pastBy[k].sort((x,y)=>start(y)-start(x));
+let goingAll={},reviewsAll={},pending=null,curCity=null;
+const ROLES=["Clinician","Founder","Investor","Researcher","Student","Operator","Other"];
+const goingFor=id=>Object.entries(goingAll).filter(([u,d])=>(d.ids||[]).includes(id)).map(([u,d])=>d);
+const revsFor=id=>Object.entries(reviewsAll).map(([u,d])=>d.items&&d.items[id]?{u,name:d.name,role:d.role,...d.items[id]}:null).filter(Boolean).sort((x,y)=>(y.at||"").localeCompare(x.at||""));
+const starStr=n=>"★".repeat(n)+"☆".repeat(5-n);
+const myProfile=()=>(me&&(goingAll[me]||reviewsAll[me]))||null;
+function roleMix(list){const c={};for(const d of list)if(d.role)c[d.role]=(c[d.role]||0)+1;const top=Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,2);return top.length?" · "+top.map(([r,n])=>`${n} ${r.toLowerCase()}${n>1?"s":""}`).join(", "):""}
+function social(e,past){
+  const id=evId(e),g=goingFor(id),mine=!!(me&&goingAll[me]&&(goingAll[me].ids||[]).includes(id));
+  if(!past)return `<div class="soc"><button type="button" class="go2" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"✓ I'm going":"I'm going"}</button><span class="cnt">${g.length?`${g.length} going${esc(roleMix(g))}`:"Be the first to say you're going"}</span></div>`;
+  const R=revsFor(id),avg=R.length?R.reduce((s,r)=>s+(+r.s||0),0)/R.length:0,mineR=R.find(r=>r.u===me);
+  return `<div class="soc"><span class="cnt">${R.length?`<span class="st" aria-label="${avg.toFixed(1)} out of 5">${starStr(Math.round(avg))}</span> ${avg.toFixed(1)} from ${R.length} review${R.length===1?"":"s"}`:"No reviews yet"}${g.length?` · ${g.length} went`:""}</span><button type="button" class="go2" data-rv="${esc(id)}">${mineR?"Edit your review":"Review it"}</button></div>
+  <form class="rvform" data-form="${esc(id)}" hidden><fieldset class="stars"><legend>How was it?</legend>${[1,2,3,4,5].map(n=>`<label><input type="radio" name="s-${esc(id)}" value="${n}" ${mineR&&+mineR.s===n?"checked":""}><span aria-hidden="true">★</span><span class="sr">${n} star${n>1?"s":""}</span></label>`).join("")}</fieldset><label class="rvt">What was it like? <small>Who was there, what you learned, would you go again</small><textarea maxlength="600">${mineR?esc(mineR.t||""):""}</textarea></label><button type="submit" class="go2 save">Post review</button></form>
+  ${R.length?`<details class="rvs"><summary>Read reviews</summary>${R.map(r=>`<div class="rv"><p><span class="st">${starStr(+r.s||0)}</span> <b>${esc(r.name||"Someone")}</b>${r.role?`, ${esc(r.role.toLowerCase())}`:""}</p>${r.t?`<p>${esc(r.t)}</p>`:""}</div>`).join("")}</details>`:""}`;
+}
+function evHTML(e,virt,past){const tm=virt?(vt(e)||wtext(e)):wtext(e);return `<article class="ev${past?" past":""}"><p class="d"><span class="nw">${esc(fd(e))}</span>${tm&&!past?` · <span class="nw">${esc(tm)}</span>`:""}${e.r&&!past?`<span class="flag">check date</span>`:""}</p><h3>${/^https:\/\//.test(e.u)?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>`:esc(e.t)}${picks[evId(e)]?`<span class="badge">&#9733; Simrat's pick</span>`:""}</h3>${!virt&&e.v?`<p class="v">${esc(e.v)}${e.p&&!past?` · ${esc(e.p)}`:""}</p>`:e.p&&!past?`<p class="v">${esc(e.p)}</p>`:""}<p class="y">${esc(e.y)}</p>${social(e,past)}${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(evId(e))}" aria-pressed="${!!picks[evId(e)]}">${picks[evId(e)]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</article>`}
+const hintEl=document.querySelector(".hint");const hideHint=()=>hintEl&&(hintEl.style.opacity="0");setTimeout(hideHint,9000);
+function open(c,keep){hideHint();
+  if(c==="__submit")return openSubmit();
+  pl.hidden=false;sf.hidden=true;
+  const Ls=by[c];if(!Ls)return;curCity=c;
+  const virt=c==="Virtual",P=pastBy[c]||[];
+  document.getElementById("pt").textContent=NAMES[c]||c;document.getElementById("pic").innerHTML=miniIcon(c);document.getElementById("pic").hidden=false;
+  document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${P.length?`, ${P.length} recent`:""}${virt?", times in your time zone":""}`;
+  const st=keep?pl.scrollTop:0;
+  pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+Ls.map(e=>evHTML(e,virt,false)).join("")+(P.length?`<h4 class="sec">Recently happened</h4>`+P.map(e=>evHTML(e,virt,true)).join(""):"");
+  pl.scrollTop=st;
+  if(keep)return;
+  panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;
+  allWho.forEach(w=>w.classList.toggle("on",w.dataset.city===c));
+  if(location.hash!=="#"+slug(c))history.replaceState(null,"","#"+slug(c));
+  document.getElementById("close").focus({preventScroll:true});
+}
+/* going + reviews: need a first name and role once */
+function askWho(then){
+  pending=then;const w=document.getElementById("who");w.hidden=false;
+  w.innerHTML=`<form class="whof"><p><b>Quick intro first</b> so others know who's coming. Shown next to your RSVPs and reviews.</p><div class="two"><label>First name<input id="wn" maxlength="40" autocomplete="given-name"></label><label>You are a<select id="wr">${ROLES.map(r=>`<option>${r}</option>`).join("")}</select></label></div><button type="submit" class="go2 save">Continue</button></form>`;
+  w.querySelector("#wn").focus();
+  w.querySelector("form").onsubmit=ev=>{ev.preventDefault();const n=w.querySelector("#wn").value.trim();if(!n){w.querySelector("#wn").focus();return}const prof={name:n,role:w.querySelector("#wr").value};w.hidden=true;const f=pending;pending=null;f&&f(prof)};
+}
+function socMsg(html){const m=document.getElementById("socmsg");if(m)m.innerHTML=html?`<div class="msg">${html}</div>`:""}
+const noAccess="Going and reviews work for invited members on this preview. On wherehealthtech.com they'll use a quick email sign-in.";
+async function withProfile(fn){if(!db||!me){socMsg(noAccess);return}const p=myProfile();if(p&&p.name)return fn({name:p.name,role:p.role});askWho(fn)}
+async function toggleGoing(id){await withProfile(async prof=>{try{const cur=goingAll[me]||{};const ids=new Set(cur.ids||[]);ids.has(id)?ids.delete(id):ids.add(id);await db.doc("going/"+me).set({name:prof.name,role:prof.role,ids:[...ids]});socMsg("")}catch(e){socMsg(noAccess)}})}
+async function saveReview(id,s,txt){await withProfile(async prof=>{try{const cur=reviewsAll[me]||{};const items={...(cur.items||{})};items[id]={s,t:txt,at:new Date().toISOString()};await db.doc("reviews/"+me).set({name:prof.name,role:prof.role,items});socMsg("Thanks! Your review is up.")}catch(e){socMsg(noAccess)}})}
+pl.addEventListener("click",ev=>{
+  const g=ev.target.closest("[data-go]");if(g){toggleGoing(g.dataset.go);return}
+  const r=ev.target.closest("[data-rv]");if(r){const f=pl.querySelector(`form[data-form="${CSS.escape(r.dataset.rv)}"]`);if(f){f.hidden=!f.hidden;if(!f.hidden)f.querySelector("input")?.focus()}}
+});
+pl.addEventListener("submit",ev=>{const f=ev.target.closest("form[data-form]");if(!f)return;ev.preventDefault();const s=+(f.querySelector("input[type=radio]:checked")?.value||0);if(!s){socMsg("Pick a star rating first.");return}saveReview(f.dataset.form,s,f.querySelector("textarea").value.trim())});
+function shut(){panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false;allWho.forEach(w=>w.classList.remove("on"));if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
+svg.addEventListener("click",ev=>{const w=ev.target.closest(".who");if(w)open(w.dataset.city)});
+svg.addEventListener("keydown",ev=>{const w=ev.target.closest(".who");if(w&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();open(w.dataset.city)}});
+whos.forEach((w,i)=>{w.addEventListener("pointerenter",()=>hover=i);w.addEventListener("pointerleave",()=>hover=-1)});
+document.getElementById("close").onclick=shut;
+addEventListener("keydown",ev=>{if(ev.key==="Escape")shut()});
+const fromHash=()=>{const h=location.hash.slice(1);if(h==="picks")return showPicks();hidePicks();if(h==="submit")return openSubmit();const c=Object.keys(by).find(c=>slug(c)===h);if(c)open(c)};
+addEventListener("hashchange",fromHash);
+
+/* ---------- Simrat's picks ---------- */
+const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
+const allById={};for(const e of EV)allById[evId(e)]=e;
+let picks={},isAdmin=false;
+const SHP=[
+ c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,
+ c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="${blob(32,29,25,10,.12,c.length*7)}" fill="${c}"/></svg>`,
+ c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 3 ${Array.from({length:12},(_,i)=>{const a=(i+1)/12*Math.PI*2-Math.PI/2,b=(i+.5)/12*Math.PI*2-Math.PI/2;return `Q${(32+Math.cos(b)*31).toFixed(1)} ${(29+Math.sin(b)*29).toFixed(1)} ${(32+Math.cos(a)*25).toFixed(1)} ${(29+Math.sin(a)*24).toFixed(1)}`}).join(" ")}Z" fill="${c}"/></svg>`,
+ c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><rect x="8" y="6" width="48" height="46" rx="6" fill="${c}" transform="rotate(-6 32 29)"/></svg>`];
+const PASTEL=["#f6b8c8","#bcd7f0","#f9d77a","#c8e3c0","#e6c8f0","#f8c9a0"];
+const miniIcon=c=>{if(c==="Virtual")return `<svg viewBox="-40 -80 60 64"><path d="M-30 -34 L-2 -34 L-4 -29 L-28 -29Z" fill="#9aa3a8"/><path d="M-28 -34 L-24 -60 L0 -60 L-2 -34Z" fill="#dfe4e7" stroke="#1b1b1b" stroke-width="1.6"/><path d="M-25 -37 L-22 -57 L-3 -57 L-5 -37Z" fill="#2f3cb5"/></svg>`;
+ const d=CARD[c];if(!d)return `<svg viewBox="-40 -100 80 84"><circle cx="0" cy="-58" r="16" fill="#f7c52b"/></svg>`;
+ let s=d[2].split(d[0]).join("@@BG@@");for(const l of (LIGHT[c]||[]))s=s.split(l).join(d[0]);s=s.split("@@BG@@").join("#f7f0dc");return `<svg viewBox="-40 -96 80 80">${s}</svg>`};
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+let view=new Date(now.getFullYear(),now.getMonth(),1);
+function pickedEvents(){return Object.keys(picks).map(id=>({id,p:picks[id],e:allById[id]})).filter(x=>x.e).sort((a,b)=>start(a.e)-start(b.e))}
+function renderPicks(){
+  const P=pickedEvents();
+  document.getElementById("starter").hidden=!P.some(x=>x.p.starter);
+  document.getElementById("howto").hidden=!isAdmin;
+  const y=view.getFullYear(),m=view.getMonth();
+  document.getElementById("mnum").textContent=String(m+1).padStart(2,"0");
+  document.getElementById("mname").textContent=`${MON[m]} ${y}`;
+  const first=new Date(y,m,1).getDay(),nd=new Date(y,m+1,0).getDate();
+  const byDay={};let cnt=0;for(const x of P){const d=ymd(x.e.s);if(d.getFullYear()===y&&d.getMonth()===m){(byDay[d.getDate()]=byDay[d.getDate()]||[]).push(x);cnt++}}
+  document.getElementById("mcount").textContent=cnt?`${cnt} pick${cnt===1?"":"s"} this month`:"No picks yet";
+  const td=new Date(now.getFullYear(),now.getMonth(),now.getDate());const cls=d=>{const dd=new Date(y,m,d);return dd<td?" past":+dd===+td?" today":""};
+  let h="";for(let i=0;i<first;i++)h+=`<div class="day blank"></div>`;
+  for(let d=1;d<=nd;d++){const L=byDay[d];
+    if(!L){h+=`<div class="day${cls(d)}"><span class="n">${d}</span></div>`;continue}
+    const x=L[0],k=(d*7)%SHP.length,col=PASTEL[d%PASTEL.length];
+    const label=`${x.e.t}${L.length>1?` and ${L.length-1} more`:""}`;
+    h+=`<div class="day pick${cls(d)}"><span class="n">${d}</span><span class="tape"></span><a href="${/^https:\/\//.test(x.e.u)?esc(x.e.u):"#"}" target="_blank" rel="noopener" aria-label="${esc(label)}"><span class="shape">${SHP[k](col)}<span class="ic">${miniIcon(x.e.m)}</span></span><span class="note">${esc(NAMES[x.e.m]||x.e.m)}${L.length>1?` +${L.length-1}`:""}</span></a></div>`}
+  const cells=first+nd;for(let i=cells;i%7;i++)h+=`<div class="day blank"></div>`;
+  document.getElementById("days").innerHTML=h;
+  /* mini: next month */
+  const n2=new Date(y,m+1,1),f2=n2.getDay(),d2=new Date(y,m+2,0).getDate();
+  const has=new Set(P.filter(x=>{const d=ymd(x.e.s);return d.getFullYear()===n2.getFullYear()&&d.getMonth()===n2.getMonth()}).map(x=>ymd(x.e.s).getDate()));
+  document.getElementById("mlabel").textContent=`${MON[n2.getMonth()]} ${n2.getFullYear()}`;document.getElementById("mini").innerHTML="SMTWTFS".split("").map(c=>`<span class="h">${c}</span>`).join("")+"<span></span>".repeat(f2)+Array.from({length:d2},(_,i)=>`<span class="${has.has(i+1)?"on":""}">${i+1}</span>`).join("");
+  /* list of this month's picks with notes */
+  const inM=P.filter(x=>{const d=ymd(x.e.s);return d.getFullYear()===y&&d.getMonth()===m});
+  document.getElementById("plist").innerHTML=inM.length?inM.map(x=>`<article class="pcard"><p class="d">${esc(fd(x.e))} · ${esc(NAMES[x.e.m]||x.e.m)}</p><h3>${/^https:\/\//.test(x.e.u)?`<a href="${esc(x.e.u)}" target="_blank" rel="noopener">${esc(x.e.t)}</a>`:esc(x.e.t)}</h3><p class="d">${esc(x.e.y)}</p>${x.p.note?`<p class="w">${esc(x.p.note)}</p>`:""}</article>`).join(""):`<p class="pen" style="font-family:var(--hand);font-size:28px;color:var(--blue)">No picks this month yet${P.length?" &mdash; try the arrows":""}.</p>`;
+}
+document.getElementById("mprev").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);renderPicks()};
+document.getElementById("mtoday").onclick=()=>{view=new Date(now.getFullYear(),now.getMonth(),1);renderPicks()};
+document.getElementById("mnext").onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);renderPicks()};
+const picksEl=document.getElementById("picks");
+function showPicks(){const P=pickedEvents();const nx=P.find(x=>end(x.e)>now);if(nx){const d=ymd(nx.e.s);view=new Date(d.getFullYear(),d.getMonth(),1)}renderPicks();picksEl.hidden=false;paused=true;picksEl.scrollTop=0}
+function hidePicks(){picksEl.hidden=true;if(!panel.classList.contains("open"))paused=false}
+/* star buttons inside city lists */
+pl.addEventListener("click",async ev=>{const b=ev.target.closest(".pk");if(!b||!db)return;const id=b.dataset.id;try{if(picks[id]){await db.doc("picks/"+id).delete()}else{await db.doc("picks/"+id).set({at:new Date().toString()})}}catch(e){b.textContent="Couldn't save"}});
+
+let fmt="in";
+sf.querySelectorAll("[data-fmt]").forEach(b=>b.onclick=()=>{fmt=b.dataset.fmt;sf.querySelectorAll("[data-fmt]").forEach(x=>x.setAttribute("aria-pressed",x===b));document.getElementById("f-cl").hidden=fmt!=="in"});
+let db=null,me=null;
+(async()=>{try{db=await claude.use("db");const u=await claude.use("user");if(u)me=await u.id();if(!db)return;
+  db.collection("picks").onSnapshot(s=>{picks={};s.docs.forEach(d=>picks[d.id]=d.data());if(!picksEl.hidden)renderPicks();const c=document.querySelector(".who.on")?.dataset.city;if(c&&c!=="__submit"&&panel.classList.contains("open"))open(c,true)},()=>{});
+  const rr=()=>{if(curCity&&panel.classList.contains("open")&&!pl.hidden&&!pl.querySelector("form[data-form]:not([hidden]),#who:not([hidden])"))open(curCity,true)};
+  db.collection("going").onSnapshot(s=>{goingAll={};s.docs.forEach(d=>goingAll[d.id]=d.data());rr()},()=>{});
+  db.collection("reviews").onSnapshot(s=>{reviewsAll={};s.docs.forEach(d=>reviewsAll[d.id]=d.data());rr()},()=>{});
+  try{await db.collection("submissions").limit(1).get();isAdmin=true}catch(e){isAdmin=false}
+}catch(e){}})();
+const fm=document.getElementById("fm");
+sf.addEventListener("submit",async ev=>{
+  ev.preventDefault();
+  const v=x=>document.getElementById(x).value.trim();
+  const item={t:v("f-t"),u:v("f-u"),fmt,date:v("f-d"),time:v("f-h"),city:fmt==="in"?v("f-c"):"Online",why:v("f-y"),email:v("f-e"),at:new Date().toString()};
+  const miss=[];if(!item.t)miss.push("event name");if(!/^https:\/\/\S+\.\S+/.test(item.u))miss.push("a link starting with https://");if(!item.date)miss.push("date");if(fmt==="in"&&!item.city)miss.push("city");if(!item.why)miss.push("why it's healthtech");if(!/^\S+@\S+\.\S+$/.test(item.email))miss.push("email");
+  if(miss.length){fm.innerHTML=`<div class="msg">Please add: ${esc(miss.join(", "))}.</div>`;return}
+  try{
+    if(!db||!me)throw 0;
+    const ref=db.doc("submissions/"+me);const snap=await ref.get();const old=snap.exists?(snap.data().items||[]):[];
+    await ref.set({items:[...old,item]});
+    fm.innerHTML=`<div class="msg">Sent! It joins the sun once it's reviewed.</div>`;sf.reset();fmt="in";loadQueue();
+  }catch(e){
+    const txt=Object.entries(item).map(([k,x])=>`${k}: ${x}`).join("\n");
+    fm.innerHTML=`<div class="msg">This copy of the site couldn't save it, so nothing was sent. Copy the details and send them to the organizer.<pre>${esc(txt)}</pre><button class="chip" type="button" id="cp">Copy details</button></div>`;
+    document.getElementById("cp").onclick=async()=>{try{await navigator.clipboard.writeText(txt);document.getElementById("cp").textContent="Copied"}catch(x){}};
+  }
+});
+fromHash();
+async function loadQueue(){
+  const q=document.getElementById("fq");if(!db)return;
+  try{const s=await db.collection("submissions").get();const items=s.docs.flatMap(d=>d.data().items||[]);
+    q.innerHTML=`<h3 style="margin:18px 0 4px;font-size:16px">Waiting for review (only you see this)</h3>`+(items.length?items.map(i=>`<div class="qi"><b>${esc(i.t)}</b><br>${esc(i.date)} ${esc(i.time)} · ${esc(i.city)}<br>${esc(i.why)}<br>${/^https:\/\//.test(i.u)?`<a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.u)}</a>`:esc(i.u)} · ${esc(i.email)}</div>`).join(""):`<p class="qi">Nothing yet.</p>`);
+  }catch(e){q.innerHTML=""}
+}
+}
+</script>
+</body>
+</html>
