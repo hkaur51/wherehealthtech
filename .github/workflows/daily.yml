@@ -12,7 +12,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-  models: read                  # free GitHub Models access for the "why go" writer
 
 concurrency: { group: daily, cancel-in-progress: true }
 
@@ -35,7 +34,7 @@ jobs:
         run: python -u scrape_raw.py 2>&1 | tee -a data/logs/last_run.log
       - name: 2. Research + healthtech verdict + "why go" (new events only)
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
         run: python -u enrich.py 2>&1 | tee -a data/logs/last_run.log
       - name: 3. Clean + filter

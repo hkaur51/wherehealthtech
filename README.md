@@ -47,10 +47,10 @@ Every service runs on a free tier, and the code stops before any limit instead o
 | Service | Free allowance | Our cap |
 |---|---|---|
 | GitHub Actions | free for public repos (2,000 min/month if private) | one ~25-min run/day, hard stop at 40 min |
-| GitHub Models (the "why go" writer) | ~150 requests/day per model | 120/day, falls back to other free models, never paid |
+| Google Gemini Flash-Lite (the "why go" writer) | ~500 requests/day per model, no card | 300/day, falls back to other free models, never paid |
 | Tavily (speaker research) | 1,000 searches/month, no card | 30/run and 900/month; pauses on "limit reached" |
 | Luma / Eventbrite pages | public pages | polite pace, time-boxed |
 
 To make sure nothing can ever bill you:
 - Don't add a payment method to Tavily (the free plan can't charge without one).
-- GitHub: Settings > Billing and licensing > Budgets: keep Actions and Models budgets at $0 with "stop usage" on. Never turn on "paid usage" for GitHub Models.
+- GitHub: Settings > Billing and licensing > Budgets: keep the Actions budget at $0 with "stop usage" on. In Google AI Studio, never attach a billing account to the Gemini key's project, so it can only ever use the free tier.

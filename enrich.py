@@ -9,7 +9,7 @@ Same order Simrat checks events by hand:
   4. Summary               -> a small LLM reads all of it and writes why someone should go
 
 Everything is free:
-  - LLM: GitHub Models (runs on the job's own GITHUB_TOKEN, ~150 requests/day free)
+  - LLM: Google Gemini Flash-Lite free tier via the GEMINI_API_KEY secret (~500 requests/day)
   - People search: Tavily free plan (1,000 searches/month) via the TAVILY_API_KEY secret.
     Without the key, step 3 uses only the bios the event page lists.
 Everything is cached in data/cache/, so each daily run only does NEW events and NEW people.
@@ -19,10 +19,11 @@ import requests
 from scraper.common import load_jsonl
 
 CACHE = "data/cache"
-MODELS = ["openai/gpt-4o-mini", "openai/gpt-4.1-mini", "openai/gpt-4.1-nano"]  # fallbacks, each has its own free quota
-LLM_URL = "https://models.github.ai/inference/chat/completions"
+# Google Gemini free tier (key from aistudio.google.com, no card). GitHub Models was retired on July 30, 2026.
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemma-3-27b-it"]  # each has its own free daily quota
+LLM_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 # ---- $0 guardrails: every limit sits below the free tier, and nothing here can buy more ----
-MAX_LLM_CALLS = min(int(os.getenv("MAX_LLM_CALLS", "120")), 120)   # GitHub Models free tier: 150/day per model
+MAX_LLM_CALLS = min(int(os.getenv("MAX_LLM_CALLS", "300")), 450)   # Gemini Flash-Lite free tier: ~500/day per model
 TAVILY_MONTHLY_CAP = 900                                           # Tavily free plan: 1,000 searches/month
 MAX_SEARCHES_PER_RUN = 30
 calls = {"llm": 0, "search": 0}
@@ -70,26 +71,33 @@ def triage(ev, rel):
 
 # ---------- step 3: the people ----------
 def llm(messages, max_tokens=500):
-    token = os.getenv("GITHUB_TOKEN")
-    if not token:
-        print("  !! no GITHUB_TOKEN - the LLM step is skipped"); return None
+    key = os.getenv("GEMINI_API_KEY")
+    if not key:
+        print("  !! no GEMINI_API_KEY secret - the 'why go' step is skipped"); return None
     if calls["llm"] >= MAX_LLM_CALLS:
         return None
+    system = "\n".join(m["content"] for m in messages if m["role"] == "system")
+    user = "\n\n".join(m["content"] for m in messages if m["role"] != "system")
     for model in MODELS:
+        body = {"contents": [{"role": "user", "parts": [{"text": user}]}],
+                "generationConfig": {"temperature": 0.4, "maxOutputTokens": max_tokens}}
+        if model.startswith("gemma"):          # Gemma has no system slot: put the rules first
+            body["contents"][0]["parts"][0]["text"] = system + "\n\n" + user
+        else:
+            body["systemInstruction"] = {"parts": [{"text": system}]}
         try:
-            r = requests.post(LLM_URL, timeout=60, headers={"Authorization": f"Bearer {token}",
-                              "Content-Type": "application/json"},
-                              json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": max_tokens})
+            r = requests.post(LLM_URL.format(model=model), params={"key": key}, timeout=60, json=body)
             if r.status_code == 429:
-                print("  llm quota hit on", model); continue   # this model's daily quota is used up: try the next
+                print("  llm quota hit on", model); continue   # this model's free quota is used: try the next
             if r.status_code >= 400:
                 print("  llm HTTP", r.status_code, model, r.text[:200]); continue
-            r.raise_for_status()
+            data = r.json()
+            text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
             calls["llm"] += 1
-            time.sleep(4.5)                     # stay under the per-minute limit
-            return r.json()["choices"][0]["message"]["content"]
+            time.sleep(4.5)                     # stay under the free per-minute limit
+            return text
         except Exception as e:  # noqa: BLE001
-            print("  llm error", model, str(e)[:120])
+            print("  llm error", model, str(e)[:160])
     return None
 
 
