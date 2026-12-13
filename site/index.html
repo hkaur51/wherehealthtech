@@ -6,7 +6,7 @@
 <title>wherehealthtech.com</title>
 <meta name="claude:search" content="The home page of wherehealthtech.com: a big crayon-yellow sun on cream paper. Small flat retro landmark icons, one per city, ride slowly around it on yellow ray-seats like a Ferris wheel; each card is a US city, and tapping one opens that city's upcoming healthtech events, where people can say they're going and review events that just happened. A person on the ground holding a laptop holds the online events, and a New York street-sign pole opens a form to submit an event. A second page, Simrat's picks, is a scrapbook-style monthly calendar of hand-picked events.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE playful and warm, almost wordless: one picture, nothing else
    IDEA a picture-book spread: people painting the sun together; the sun turns like a Ferris wheel and each rider is a city
@@ -270,6 +270,66 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 #picks .pcard{background:#fff;border-radius:14px;border:1px solid rgba(27,27,27,.05);box-shadow:0 1px 2px rgba(60,45,10,.04);padding:14px 16px}
 #picks .pcard h3{font:700 19px/1.22 var(--narrow)!important}
 #panel .dt{font-family:"Lagistha",Georgia,serif!important;font-weight:400}
+
+/* ---- v12: Luma-like restrained colour system ----
+   ink #131517 for text and primary buttons; #737577 secondary; #a2a4a6 tertiary;
+   hairlines rgba(19,21,23,.08); white cards on a pale warm-neutral panel; one warm accent (#e5482e) for LIVE + the plus. */
+:root{--ink:#131517;--soft:#737577;--muted:#737577;--faint:#a2a4a6;--line:rgba(19,21,23,.08);--blue:#131517;--panel:#f5f4f0}
+body{color:var(--ink)}
+.panel{background:var(--panel)!important;box-shadow:-1px 0 0 var(--line),-24px 0 48px rgba(19,21,23,.08)!important}
+.x{border:1px solid var(--line)!important;background:#fff!important;color:var(--ink)!important;box-shadow:none!important}
+.x:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.pic{background:#fff!important;border:1px solid var(--line)}
+#panel .ph h2,#picks .side h1{color:var(--ink)!important}
+.ph p,.cnt,.ctime,.cline,.dsub{color:var(--soft)!important}
+.evc{border:1px solid var(--line)!important;box-shadow:0 1px 1px rgba(19,21,23,.03)!important}
+.evc:hover{box-shadow:0 4px 14px rgba(19,21,23,.08)!important}
+.cwhy{color:#3a3c3f!important}
+.dhead b{color:var(--ink)}.dhead span{color:var(--faint)}
+.dhead::before{background:var(--faint)!important;box-shadow:0 0 0 3px var(--panel)!important}
+.tl{border-left-color:rgba(19,21,23,.12)!important}
+.dchip{border:1px solid var(--line)!important}
+.dchip b{background:#f1f1f2!important;color:var(--soft)!important;border-bottom:1px solid var(--line)}
+.dchip i{color:var(--ink)!important}
+.flag{border-color:var(--line)!important;color:var(--soft)!important;background:#fff}
+.badge{background:#fff3ee!important;color:#c23a20!important}
+.addsm,.go2{background:rgba(19,21,23,.06)!important;border:0!important;color:var(--ink)!important}
+.addsm:hover,.go2:hover{background:rgba(19,21,23,.11)!important}
+.go2[aria-pressed=true]{background:var(--ink)!important;color:#fff!important}
+.primary{background:var(--ink)!important}
+.dwhy,.dicon{border-color:var(--line)!important}
+.sec{color:var(--ink)!important}
+.addlink{background:rgba(255,255,255,.6)!important;border:1px solid var(--line)!important;color:var(--ink)!important}
+.addlink:hover{background:#fff!important}
+.sbox{border-color:var(--ink)!important}
+.sugg{border-color:var(--line)!important}
+.sugg li[aria-selected=true],.sugg li:hover{background:#f5f4f0!important}
+.sugg li .n{color:var(--faint)!important}
+.calbtn span{color:var(--ink)}
+#sf input,#sf textarea{border-color:rgba(19,21,23,.14)!important}
+#sf label small{color:var(--soft)!important}
+.chip{border:1px solid var(--line)!important;color:var(--ink)!important;background:#fff!important}.chip[aria-pressed=true]{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+#picks{background:var(--panel)!important}
+#picks .back,#picks .mcount,#picks .lede{color:var(--soft)!important}
+#picks .plist .pen{color:var(--ink)!important}
+#picks .day{border-color:var(--line)!important;background:#fff}
+#picks .day.past{background:#faf9f6}
+#picks .mini,#picks .minibox{background:#fff!important;border:1px solid var(--line)}
+
+/* ---- v13: Luma's type: system UI stack (SF Pro on Apple, Segoe UI on Windows, Roboto on Android) with Inter ---- */
+:root{--luma:-apple-system,"system-ui",BlinkMacSystemFont,Inter,Roboto,"Segoe UI","Helvetica Neue",Arial,"Noto Sans",sans-serif;--narrow:var(--luma);--serif:var(--luma)}
+body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg li .n,.sugg li span,#q,.sbox .ph,#qph,.addlink,.calbtn span{font-family:var(--luma)!important;letter-spacing:-.005em}
+#panel .ph h2,#picks .side h1{font-family:var(--luma)!important;font-weight:600!important;font-size:30px!important;letter-spacing:-.02em}
+#panel .dt{font-family:var(--luma)!important;font-weight:600!important;font-size:26px!important;letter-spacing:-.02em}
+.sec{font:600 18px var(--luma)!important}
+.evc h3{font:600 18px/1.3 var(--luma)!important;letter-spacing:-.01em}
+.ctime,.cline,.cwhy,.dsub,.cnt{font-size:14px!important}
+.dchip b{font:600 10px/1 var(--luma)!important}.dchip i{font:600 20px/1 var(--luma)!important}
+.dmain{font:600 16px var(--luma)!important}
+.addsm,.go2,.copy,.back2{font:500 14px var(--luma)!important}
+.primary{font:600 15px var(--luma)!important}
+.calbtn span{font-weight:500;font-size:15px}
+.addlink{font-weight:500!important}
 </style>
 </head>
 <body>
