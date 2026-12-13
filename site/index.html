@@ -680,6 +680,12 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .lip2{flex:none;font:500 14px var(--luma);color:#3a3c3f}
 .gform .lirow input{flex:1 1 auto!important;width:auto!important;min-width:0!important}
 .lihint{font:400 12px var(--luma);color:#737577}
+
+/* ---- v37: QA fixes ---- */
+html,body{overflow-x:clip}
+.byline .bytext{padding:6px 0!important;display:inline-block!important}
+#picks{overflow-x:clip!important}
+.calstar{right:4px!important;top:-10px!important}.calimg::after{right:14px!important;top:-4px!important}
 </style>
 </head>
 <body>
@@ -1014,8 +1020,12 @@ function phTick(){if(q.value||document.activeElement===q){qph.textContent="";ret
 setInterval(phTick,95);
 const cityRows=()=>[...cityList.map(c=>({c,n:by[c].length,label:NAMES[c]||c})),...(nVirt?[{c:"Virtual",n:nVirt,label:"Online"}]:[])];
 let sel=-1,rows=[];
+const ALIAS={"New York City":"nyc ny new york manhattan brooklyn queens bronx jersey city hoboken","SF Bay Area":"sf san francisco bay area oakland berkeley palo alto san jose sj silicon valley mountain view","Los Angeles":"la l.a. santa monica pasadena","Washington DC":"dc d.c. washington bethesda arlington","Philadelphia":"philly","Atlanta":"atl","Chicago":"chi","Las Vegas":"vegas lv","Boston":"cambridge somerville bos","San Diego":"sd la jolla","Virtual":"online virtual remote zoom webinar anywhere","Austin":"atx","Seattle":"sea bellevue","Houston":"htx","Miami":"mia","Nashville":"nash","Denver":"den boulder"};
+function lev(a,b){const m=a.length,n=b.length;if(Math.abs(m-n)>2)return 9;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
+function matchCity(v,r){if(!v)return true;const hay=(r.label+" "+r.c+" "+(ALIAS[r.c]||"")).toLowerCase();if(hay.includes(v))return true;
+  if(v.length>=4)return hay.split(/[^a-z]+/).some(w=>w.length>=3&&lev(v,w.slice(0,Math.max(v.length,w.length)))<=(v.length>6?2:1));return false}
 function showSugg(){const v=q.value.trim().toLowerCase();
- rows=cityRows().filter(r=>!v||r.label.toLowerCase().includes(v)||r.c.toLowerCase().includes(v));
+ rows=cityRows().filter(r=>matchCity(v,r));
  sel=rows.length?0:-1;
  sugg.innerHTML=rows.length?rows.map((r,i)=>`<li role="option" id="o${i}" data-city="${esc(r.c)}" aria-selected="${i===sel}"><span class="si">${miniIcon(r.c)}</span><span class="sn">${esc(r.label)}</span><span class="n">${r.n} event${r.n===1?"":"s"}</span></li>`).join(""):`<li class="none">No healthtech events there yet. <a href="#submit">Add one?</a></li>`;
  sugg.hidden=false;sbox.setAttribute("aria-expanded","true")}
@@ -1043,7 +1053,7 @@ function openSubmit(){
   document.getElementById("pc").textContent="In-person events in the US, or online from anywhere. Approved ones show up here.";
   pl.hidden=true;sf.hidden=false;sf.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.id==="sub"));
-  if(location.hash!=="#submit")history.replaceState(null,"","#submit");
+  if(location.hash!=="#submit")history.pushState(null,"","#submit");
   document.getElementById("close").focus({preventScroll:true});loadQueue();
 }
 const pastBy={};for(const e of EV){const en=end(e);if(en<=now&&now-en<60*864e5)(pastBy[e.m]=pastBy[e.m]||[]).push(e)}
@@ -1127,7 +1137,7 @@ pl.addEventListener("click",ev=>{const b=ev.target.closest("[data-igo]");if(!b)r
 pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]");if(!f)return;ev.preventDefault();
   const id=f.dataset.gform,role=f.role.value,msg=f.querySelector(".gmsg");
   let u=f.li.value.trim();const m=u.match(/linkedin\.com\/(?:in|pub)\/([^/?#\s]+)/i);if(m)u=m[1];u=u.replace(/^@/,"").replace(/[/?#].*$/,"");
-  if(u&&!/^[A-Za-z0-9\-_%.]{2,100}$/.test(u)){msg.textContent="That doesn't look like a LinkedIn username.";return}
+  if(u&&!/^[A-Za-z0-9\-_%.]{3,100}$/.test(u)){msg.textContent="That doesn't look like a LinkedIn username.";return}
   const li=u?"https://www.linkedin.com/in/"+u:"";
   if(!role){msg.textContent="Pick who you are.";return}
   if(li&&!/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)){msg.textContent="Paste your LinkedIn profile link (https://www.linkedin.com/in/…).";return}
@@ -1150,7 +1160,7 @@ function open(c,keep){hideHint();
   if(keep)return;
   panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.dataset.city===c));
-  if(location.hash!=="#"+slug(c))history.replaceState(null,"","#"+slug(c));
+  if(location.hash!=="#"+slug(c))history.pushState(null,"","#"+slug(c));
   document.getElementById("close").focus({preventScroll:true});
 }
 function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDetail=id;const virt=curCity==="Virtual";
@@ -1185,8 +1195,8 @@ function lockHome(on){document.body.classList.toggle("panelopen",on);try{homeEl.
 function shut(){lockHome(false);panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false;allWho.forEach(w=>w.classList.remove("on"));if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
 homeEl.addEventListener("click",ev=>{const w=ev.target.closest("button.who");if(w)open(w.dataset.city)});
 document.getElementById("close").onclick=shut;
-addEventListener("keydown",ev=>{if(ev.key==="Escape")shut()});
-const fromHash=()=>{const h=location.hash.slice(1);if(h==="picks")return showPicks();hidePicks();if(h==="submit")return openSubmit();const c=Object.keys(by).find(c=>slug(c)===h);if(c)open(c)};
+addEventListener("keydown",ev=>{if(ev.key!=="Escape")return;if(panel.classList.contains("open")&&pl.querySelector(".detail")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}shut()});
+const fromHash=()=>{const h=location.hash.slice(1);if(h==="picks"){if(panel.classList.contains("open")){lockHome(false);panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false}return showPicks()}hidePicks();if(h==="submit")return openSubmit();const c=Object.keys(by).find(c=>slug(c)===h);if(c)return open(c);if(panel.classList.contains("open"))shut()};
 addEventListener("hashchange",fromHash);
 
 
@@ -1263,7 +1273,7 @@ sf.addEventListener("submit",async ev=>{
   ev.preventDefault();
   const v=x=>document.getElementById(x).value.trim();
   const item={t:v("f-t"),u:v("f-u"),fmt,date:v("f-d"),time:v("f-h"),city:fmt==="in"?v("f-c"):"Online",why:v("f-y"),email:v("f-e"),at:new Date().toString()};
-  const miss=[];if(!item.t)miss.push("event name");if(!/^https:\/\/\S+\.\S+/.test(item.u))miss.push("a link starting with https://");if(!item.date)miss.push("date");if(fmt==="in"&&!item.city)miss.push("city");if(!item.why)miss.push("why it's healthtech");if(!/^\S+@\S+\.\S+$/.test(item.email))miss.push("email");
+  const miss=[];if(!item.t)miss.push("event name");if(!/^https:\/\/\S+\.\S+/.test(item.u))miss.push("a link starting with https://");if(!item.date)miss.push("date");else if(item.date<new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10))miss.push("a date that hasn't passed");if(fmt==="in"&&!item.city)miss.push("city");if(!item.why)miss.push("why it's healthtech");if(!/^\S+@\S+\.\S+$/.test(item.email))miss.push("email");
   if(miss.length){fm.innerHTML=`<div class="msg">Please add: ${esc(miss.join(", "))}.</div>`;return}
   if(document.getElementById("f-hp")?.value)return;   /* bots fill the hidden field */
   if((!db||!me)&&SUBMIT_URL){
