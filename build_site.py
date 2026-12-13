@@ -41,6 +41,11 @@ def main():
     except Exception:
         picks = {}
     out = out.replace("__PICKS__", json.dumps(picks))
+    try:
+        submit_url = json.load(open("config.json")).get("submit_url", "")
+    except Exception:
+        submit_url = ""
+    out = out.replace("__SUBMIT_URL__", json.dumps(submit_url))
     # Embed fonts so the page is one self-contained file (no external font host needed).
     import base64, os
     face = ""

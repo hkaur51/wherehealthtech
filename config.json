@@ -248,5 +248,6 @@
  "time_budget_minutes": {
   "luma": 14,
   "eventbrite": 8
- }
+ },
+ "submit_url": ""
 }

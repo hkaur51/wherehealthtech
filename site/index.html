@@ -745,7 +745,7 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 <aside class="panel" id="panel" aria-hidden="true" aria-labelledby="pt">
 <div class="ph"><div class="phl"><span class="pic" id="pic" aria-hidden="true"></span><div><h2 id="pt"></h2><p id="pc"></p></div></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
 <div class="list" id="pl"></div>
-<form class="list" id="sf" hidden novalidate>
+<form class="list" id="sf" hidden novalidate><input type="text" id="f-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <label>Event name<input id="f-t" required maxlength="140"></label>
 <label>Event link <small>Luma, Partiful, Eventbrite or your own page</small><input id="f-u" type="url" required placeholder="https://"></label>
 <div class="seg" role="group" aria-label="Format"><button type="button" class="chip" data-fmt="in" aria-pressed="true">In person</button><button type="button" class="chip" data-fmt="virtual" aria-pressed="false">Online</button></div>
@@ -1024,7 +1024,7 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
   const av=g.slice(0,5).map((p,i)=>`<span class="av" style="--i:${i}">${esc(((p.name||"?").trim()[0]||"?").toUpperCase())}</span>`).join("");
   const reg=past?`<section class="lcard"><p class="lhead">This event has ended</p>${social(e,true)}</section>`:
    `<section class="lcard"><p class="lhead">Registration</p>
-     <p class="lsub">${link?"Registration happens on the organiser's page.<span class="dbonly"> Save your spot there, then let others here know you're going.</span>":"Details are on the organiser's page."}</p>
+     <p class="lsub">${link?"Registration happens on the organiser's page.<span class='dbonly'> Save your spot there, then let others here know you're going.</span>":"Details are on the organiser's page."}</p>
      ${link?`<a class="lbtn" href="${esc(link)}" target="_blank" rel="noopener">Register &nearr;</a>`:""}
      <div class="lgo"><div class="lgol">${g.length?`<span class="avs">${av}</span><span>${g.length} going${esc(roleMix(g))}</span>`:`<span>Be the first to say you're going</span>`}</div>
      <button type="button" class="lgobtn" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"&#10003; Going":"I'm going"}</button></div></section>`;
@@ -1098,7 +1098,7 @@ addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
 const allById={};for(const e of EV)allById[evId(e)]=e;
-const PICKS0={"ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true}, "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"}, "healthcare-shares-vc-conference-2027-01-28": {"starter": true}, "healthtech-summit-2027-2027-01-13": {"starter": true}, "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true}, "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true}, "vive-2027-2027-03-14": {"starter": true}};
+const PICKS0={"ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true}, "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"}, "healthcare-shares-vc-conference-2027-01-28": {"starter": true}, "healthtech-summit-2027-2027-01-13": {"starter": true}, "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true}, "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true}, "vive-2027-2027-03-14": {"starter": true}};const SUBMIT_URL="";
 let picks={...PICKS0},isAdmin=false;
 const SHP=[
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,
@@ -1167,6 +1167,11 @@ sf.addEventListener("submit",async ev=>{
   const item={t:v("f-t"),u:v("f-u"),fmt,date:v("f-d"),time:v("f-h"),city:fmt==="in"?v("f-c"):"Online",why:v("f-y"),email:v("f-e"),at:new Date().toString()};
   const miss=[];if(!item.t)miss.push("event name");if(!/^https:\/\/\S+\.\S+/.test(item.u))miss.push("a link starting with https://");if(!item.date)miss.push("date");if(fmt==="in"&&!item.city)miss.push("city");if(!item.why)miss.push("why it's healthtech");if(!/^\S+@\S+\.\S+$/.test(item.email))miss.push("email");
   if(miss.length){fm.innerHTML=`<div class="msg">Please add: ${esc(miss.join(", "))}.</div>`;return}
+  if(document.getElementById("f-hp")?.value)return;   /* bots fill the hidden field */
+  if((!db||!me)&&SUBMIT_URL){
+    try{await fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(item)});
+      fm.innerHTML=`<div class="msg">Thank you! Simrat will review it, and approved events show up here.</div>`;sf.reset();fmt="in";return}catch(x){}
+  }
   try{
     if(!db||!me)throw 0;
     const ref=db.doc("submissions/"+me);const snap=await ref.get();const old=snap.exists?(snap.data().items||[]):[];
