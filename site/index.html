@@ -379,6 +379,15 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .primary{font-size:14px!important;padding:11px 16px!important}
 .sec{font-size:16px!important}
 @media (max-width:640px){.title{font-size:8.6vw!important}#q,#qph,.sbox .ph{font-size:17px!important}}
+
+/* ---- v16: byline, bottom-left above the people ---- */
+.byline{align-self:flex-start;margin:auto 0 0 clamp(16px,2.2vw,32px);display:flex;align-items:center;gap:10px;font:500 12.5px var(--luma);color:#737577;letter-spacing:.01em;position:relative;z-index:3}
+.byline span{margin-right:2px}
+.byline a{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#131517;background:rgba(255,255,255,.65);border:1px solid rgba(19,21,23,.08);transition:transform .2s,background .2s}
+.byline a:hover{transform:translateY(-2px) rotate(-6deg);background:#fff}
+.byline a:focus-visible{outline:2px solid #131517;outline-offset:2px}
+.byline svg{width:15px;height:15px}
+.byline+.prow{margin-top:0!important;padding-top:clamp(10px,2vh,22px)!important}
 </style>
 </head>
 <body>
@@ -695,7 +704,11 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><img src="${IMG.cal}" alt=""><
  <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
-<div class="prow"><img class="fig x2" src="${IMG.b_table}" alt="" style="--h:125px"><img class="fig crowd" src="${IMG.c_left}" alt="" style="--h:182.0px"><img class="fig x1" src="${IMG.b_box}" alt="" style="--h:142px"><img class="fig x1" src="${IMG.k_binoc}" alt="" style="--h:143.0px"><img class="fig doc" src="${IMG.d_left}" alt="" style="--h:177.1px"><img class="fig doc" src="${IMG.k_table}" alt="" style="--h:184.1px"><img class="fig doc" src="${IMG.d_right}" alt="" style="--h:182.9px"><img class="fig x1" src="${IMG.b_five}" alt="" style="--h:129px"><img class="fig crowd" src="${IMG.c_right}" alt="" style="--h:179.0px"><img class="fig x2" src="${IMG.b_walk}" alt="" style="--h:128px"></div>`;
+<footer class="byline"><span>by Harsimrat Kaur</span>
+ <a href="https://www.linkedin.com/in/drharsimratkaur/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5V16M8 7.8v.1M11.5 16v-5.5M11.5 13c0-1.5 1-2.6 2.4-2.6S16 11.4 16 13v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
+ <a href="https://www.instagram.com/h.rsimrat/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+ <a href="https://hkaur51.github.io/" target="_blank" rel="noopener" aria-label="Personal website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+</footer><div class="prow"><img class="fig x2" src="${IMG.b_table}" alt="" style="--h:125px"><img class="fig crowd" src="${IMG.c_left}" alt="" style="--h:182.0px"><img class="fig x1" src="${IMG.b_box}" alt="" style="--h:142px"><img class="fig x1" src="${IMG.k_binoc}" alt="" style="--h:143.0px"><img class="fig doc" src="${IMG.d_left}" alt="" style="--h:177.1px"><img class="fig doc" src="${IMG.k_table}" alt="" style="--h:184.1px"><img class="fig doc" src="${IMG.d_right}" alt="" style="--h:182.9px"><img class="fig x1" src="${IMG.b_five}" alt="" style="--h:129px"><img class="fig crowd" src="${IMG.c_right}" alt="" style="--h:179.0px"><img class="fig x2" src="${IMG.b_walk}" alt="" style="--h:128px"></div>`;
 
 /* cycling placeholder: types a city, pauses, erases, next */
 const q=document.getElementById("q"),qph=document.getElementById("qph"),sugg=document.getElementById("sugg"),sbox=q.parentElement;
