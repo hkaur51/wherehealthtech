@@ -1,24 +1,55 @@
 /** @OnlyCurrentDoc */
 /**
- * wherehealthtech.com: save event submissions into this Google Sheet.
- * Setup (once): Extensions > Apps Script, paste this, Save, then
- * Deploy > New deployment > Web app, Execute as: Me, Who has access: Anyone > Deploy.
- * Copy the Web app URL (ends in /exec) and put it in config.json as "submit_url".
+ * wherehealthtech.com: saves event submissions and "I'm going" RSVPs into this Google Sheet.
+ * Tab 1 = event submissions. Tab "Going" = RSVPs (LinkedIn + role). Only counts and roles are public (doGet).
  */
 const HEADERS = ["Received", "Event name", "Link", "Format", "Date", "Start time", "City", "Why it's healthtech", "Submitter email", "Status"];
+const GOING_HEADERS = ["Received", "Event id", "Event name", "Role", "LinkedIn"];
+const ROLES = ["Clinician", "Founder", "Investor", "Engineer", "Public health", "Operator", "Researcher", "Student", "Patient advocate", "Other"];
 
 function doPost(e) {
-  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-  if (sheet.getLastRow() === 0) sheet.appendRow(HEADERS);
   let d = {};
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   const clip = (s, n) => String(s || "").slice(0, n);
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (d.kind === "going") {
+    if (!d.id || ROLES.indexOf(d.role) < 0) return out({ ok: false });
+    const li = clip(d.linkedin, 300);
+    if (li && !/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)) return out({ ok: false });
+    let g = ss.getSheetByName("Going");
+    if (!g) { g = ss.insertSheet("Going"); g.appendRow(GOING_HEADERS); }
+    g.appendRow([new Date(), clip(d.id, 120), clip(d.title, 200), d.role, li]);
+    CacheService.getScriptCache().remove("going");
+    return out({ ok: true });
+  }
+  const sheet = ss.getSheets()[0];
+  if (sheet.getLastRow() === 0) sheet.appendRow(HEADERS);
   if (!/^https:\/\//.test(d.u || "")) return out({ ok: false });
   sheet.appendRow([
     new Date(), clip(d.t, 200), clip(d.u, 500), d.fmt === "in" ? "In person" : "Online",
     clip(d.date, 20), clip(d.time, 20), clip(d.city, 80), clip(d.why, 1000), clip(d.email, 200), "To review"
   ]);
   return out({ ok: true });
+}
+
+/** Public: how many people are going to each event, by role. No names or LinkedIn links. */
+function doGet() {
+  const cache = CacheService.getScriptCache();
+  const hit = cache.get("going");
+  if (hit) return ContentService.createTextOutput(hit).setMimeType(ContentService.MimeType.JSON);
+  const g = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("Going");
+  const res = {};
+  if (g && g.getLastRow() > 1) {
+    g.getRange(2, 1, g.getLastRow() - 1, 4).getValues().forEach(r => {
+      const id = r[1], role = r[3];
+      if (!id) return;
+      res[id] = res[id] || { n: 0, roles: {} };
+      res[id].n++; res[id].roles[role] = (res[id].roles[role] || 0) + 1;
+    });
+  }
+  const txt = JSON.stringify(res);
+  cache.put("going", txt, 300);
+  return ContentService.createTextOutput(txt).setMimeType(ContentService.MimeType.JSON);
 }
 
 function out(o) {

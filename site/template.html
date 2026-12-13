@@ -640,6 +640,23 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
  .panel{top:0!important;left:0!important;right:0!important;bottom:0!important;width:100vw!important;height:100dvh!important;border-radius:0!important;border:0!important;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);transform:translateY(100%)!important}
  .panel.open{transform:none!important}
 }
+
+/* ---- v35: colourful Go to event page; I'm going with LinkedIn + role ---- */
+.gobig{display:flex;align-items:center;justify-content:center;gap:6px;margin:12px 0 18px;padding:13px 16px;border-radius:12px;color:#fff!important;text-decoration:none;font:600 15.5px var(--luma);
+ background:linear-gradient(120deg,#163eff 0%,#7a3cff 45%,#e5482e 100%);background-size:160% 100%;box-shadow:0 6px 18px rgba(22,62,255,.22);transition:background-position .5s,transform .2s}
+.gobig:hover{background-position:100% 0;transform:translateY(-1px)}
+.lgo2{margin:18px 0 0;padding:14px;border-radius:14px;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.9)}
+.igo{width:100%;font:600 15px var(--luma);padding:11px;border-radius:10px;border:1px solid rgba(19,21,23,.14);background:#fff;color:#131517;cursor:pointer}
+.igo:hover{background:#131517;color:#fff}
+.gdone{margin:0;font:600 15px var(--luma);color:#1a7f37}
+.gcount{margin:8px 0 0;font:400 13px var(--luma);color:#737577}
+.gform{display:grid;gap:10px;margin-top:4px}
+.gform label{display:grid;gap:5px;font:600 13px var(--luma);color:#131517}
+.gform input,.gform select{font:400 15px var(--luma);padding:10px 12px;border-radius:10px;border:1px solid rgba(19,21,23,.14);background:#fff;color:#131517;width:100%;box-sizing:border-box}
+.gsave{font:600 15px var(--luma);padding:11px;border-radius:10px;border:0;background:#131517;color:#fff;cursor:pointer}
+.gform[hidden]{display:none!important}.gmsg{margin:0;font:400 13px var(--luma);color:#c23a20}
+.sonly{display:none}.nodb .sonly{display:block}.nodb .dbonly{display:none!important}
+.lgo2.dbonly .lrow .lgobtn{flex:1}
 </style>
 </head>
 <body>
@@ -1047,14 +1064,26 @@ function listHTML(Ls,virt,past){const groups={};for(const e of Ls)(groups[dayKey
 function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wtext(e)):wtext(e),d=ymd(e.s),link=/^https:\/\//.test(e.u)?e.u:"";
   const g=goingFor(id),mine=!!(me&&goingAll[me]&&(goingAll[me].ids||[]).includes(id));
   const av=g.slice(0,5).map((p,i)=>`<span class="av" style="--i:${i}">${esc(((p.name||"?").trim()[0]||"?").toUpperCase())}</span>`).join("");
-  const reg=past?`<section class="lreg past">${social(e,true)}</section>`:
-   `<section class="lreg"><div class="lrow">${link?`<a class="lbtn2" href="${esc(link)}" target="_blank" rel="noopener">Go to event &nearr;</a>`:""}<button type="button" class="lgobtn dbonly" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"&#10003; Going":"I'm going"}</button></div>
-     ${g.length?`<p class="lgol dbonly"><span class="avs">${av}</span><span>${g.length} going${esc(roleMix(g))}</span></p>`:""}</section>`;
+  const rs=RSVP[id]||{n:0,roles:{}},mineS=MYGO.includes(id);
+  const roleTxt=Object.entries(rs.roles).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([r,n])=>`${n} ${r.toLowerCase()}${n>1&&!/s$/.test(r)?"s":""}`).join(", ");
+  const goStatic=`<section class="lgo2 sonly">
+     ${mineS?`<p class="gdone">&#10003; You're going</p>`:`<button type="button" class="igo" data-igo="${esc(id)}">I'm going</button>`}
+     <p class="gcount">${rs.n?`${rs.n} going${roleTxt?` · ${esc(roleTxt)}`:""}`:"Be the first to say you're going"}</p>
+     <form class="gform" data-gform="${esc(id)}" hidden>
+       <label>Your LinkedIn<input type="url" name="li" placeholder="https://www.linkedin.com/in/…" inputmode="url" autocomplete="url"></label>
+       <label>Who are you?<select name="role" required><option value="" selected disabled>Choose one</option>${GROLES.map(r=>`<option>${r}</option>`).join("")}</select></label>
+       <button type="submit" class="gsave">Count me in</button><p class="gmsg" aria-live="polite"></p>
+     </form></section>`;
+  const goDb=`<section class="lgo2 dbonly"><div class="lrow"><button type="button" class="lgobtn" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"&#10003; Going":"I'm going"}</button></div>
+     ${g.length?`<p class="lgol"><span class="avs">${av}</span><span>${g.length} going${esc(roleMix(g))}</span></p>`:""}</section>`;
+  const golink=link&&!past?`<a class="gobig" href="${esc(link)}" target="_blank" rel="noopener">Go to event page &nearr;</a>`:"";
+  const reg=past?`<section class="lreg past">${social(e,true)}</section>`:(goStatic+goDb);
   return `<div class="detail">
    <div class="dbar"><button type="button" class="back2" data-back>&larr; All events</button><span class="dbr">
-     ${link?`<button type="button" class="pill" data-copy="${esc(link)}">Copy link</button><a class="pill" href="${esc(link)}" target="_blank" rel="noopener">Event page &nearr;</a>`:""}</span></div>
+     ${link?`<button type="button" class="pill" data-copy="${esc(link)}">Copy link</button>`:""}</span></div>
    <h3 class="dt">${picks[id]?STARSVG:""}${esc(e.t)}</h3>
    ${picks[id]?`<p class="pickline">${STARSVG}One of Simrat's picks</p>`:""}
+   ${golink}
    ${e.y?`<section class="labout"><p class="lhead">Why go</p><p>${esc(e.y)}</p></section>`:""}
    ${reg}
    <section class="linfo"><p class="lhead">Details</p>
@@ -1063,6 +1092,24 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
    </section>
    ${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(id)}" aria-pressed="${!!picks[id]}">${picks[id]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</div>`}
 const STARSVG='<svg class="rstar" viewBox="0 0 24 24" aria-label="Simrat&#39;s pick" role="img"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a6b"/><stop offset=".5" stop-color="#e5482e"/><stop offset="1" stop-color="#b8261a"/></linearGradient></defs><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="url(#sg)"/><path d="M8.5 7.2l1.6-.2" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".85"/></svg>';
+
+/* ---------- RSVPs on the public site (saved to Simrat's Google Sheet; only counts are public) ---------- */
+const GROLES=["Clinician","Founder","Investor","Engineer","Public health","Operator","Researcher","Student","Patient advocate","Other"];
+let RSVP={},MYGO=[];try{MYGO=JSON.parse(localStorage.getItem("whg_going")||"[]")}catch(x){}
+async function loadRSVP(){if(!SUBMIT_URL)return;try{const r=await fetch(SUBMIT_URL);RSVP=await r.json()||{}}catch(x){}}
+setTimeout(()=>loadRSVP().then(()=>{if(document.querySelector("#pl .detail")&&curDetail)showDetail(curDetail)}),0);
+let curDetail=null;
+pl.addEventListener("click",ev=>{const b=ev.target.closest("[data-igo]");if(!b)return;
+  const f=pl.querySelector(`[data-gform="${CSS.escape(b.dataset.igo)}"]`);if(f){f.hidden=false;b.hidden=true;f.querySelector("input").focus()}});
+pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]");if(!f)return;ev.preventDefault();
+  const id=f.dataset.gform,li=f.li.value.trim(),role=f.role.value,msg=f.querySelector(".gmsg");
+  if(!role){msg.textContent="Pick who you are.";return}
+  if(li&&!/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)){msg.textContent="Paste your LinkedIn profile link (https://www.linkedin.com/in/…).";return}
+  const e=curList.find(x=>evId(x)===id);msg.textContent="Saving…";
+  try{await fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({kind:"going",id,title:e?e.t:"",linkedin:li,role})});
+    MYGO=[...new Set([...MYGO,id])];try{localStorage.setItem("whg_going",JSON.stringify(MYGO))}catch(x){}
+    const r=RSVP[id]=RSVP[id]||{n:0,roles:{}};r.n++;r.roles[role]=(r.roles[role]||0)+1;showDetail(id)}
+  catch(x){msg.textContent="Couldn't save that. Try again in a moment."}});
 let curList=[];
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
@@ -1080,7 +1127,7 @@ function open(c,keep){hideHint();
   if(location.hash!=="#"+slug(c))history.replaceState(null,"","#"+slug(c));
   document.getElementById("close").focus({preventScroll:true});
 }
-function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;const virt=curCity==="Virtual";
+function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDetail=id;const virt=curCity==="Virtual";
   pl.dataset.st=pl.scrollTop;pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+detailHTML(e,virt);pl.scrollTop=0;pl.querySelector(".back2").focus({preventScroll:true})}
 pl.addEventListener("click",ev=>{
   if(ev.target.closest("[data-back]")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}
@@ -1092,7 +1139,7 @@ pl.addEventListener("keydown",ev=>{if((ev.key==="Enter"||ev.key===" ")&&ev.targe
 /* going + reviews: need a first name and role once */
 function askWho(then){
   pending=then;const w=document.getElementById("who");w.hidden=false;
-  w.innerHTML=`<form class="whof"><p><b>Quick intro first</b> so others know who's coming. Shown next to your RSVPs and reviews.</p><div class="two"><label>First name<input id="wn" maxlength="40" autocomplete="given-name"></label><label>You are a<select id="wr">${ROLES.map(r=>`<option>${r}</option>`).join("")}</select></label></div><button type="submit" class="go2 save">Continue</button></form>`;
+  w.innerHTML=`<form class="whof"><p><b>Quick intro first</b> so others know who's coming. Shown next to your RSVPs and reviews.</p><div class="two"><label>First name<input id="wn" maxlength="40" autocomplete="given-name"></label><label>You are a<select id="wr">${GROLES.map(r=>`<option>${r}</option>`).join("")}</select></label></div><button type="submit" class="go2 save">Continue</button></form>`;
   w.querySelector("#wn").focus();
   w.querySelector("form").onsubmit=ev=>{ev.preventDefault();const n=w.querySelector("#wn").value.trim();if(!n){w.querySelector("#wn").focus();return}const prof={name:n,role:w.querySelector("#wr").value};w.hidden=true;const f=pending;pending=null;f&&f(prof)};
 }
