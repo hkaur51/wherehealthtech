@@ -23,7 +23,7 @@ CACHE = "data/cache"
 MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemma-3-27b-it"]  # each has its own free daily quota
 LLM_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 # ---- $0 guardrails: every limit sits below the free tier, and nothing here can buy more ----
-MAX_LLM_CALLS = min(int(os.getenv("MAX_LLM_CALLS", "300")), 450)   # Gemini Flash-Lite free tier: ~500/day per model
+MAX_LLM_CALLS = min(int(os.getenv("MAX_LLM_CALLS", "220")), 450)   # Gemini Flash-Lite free tier: ~500/day per model
 TAVILY_MONTHLY_CAP = 900                                           # Tavily free plan: 1,000 searches/month
 MAX_SEARCHES_PER_RUN = 30
 calls = {"llm": 0, "search": 0}
@@ -240,6 +240,8 @@ def main():
         verdicts[key] = v
         if v.get("why_go"):
             written.append(v["why_go"])
+        if len(written) % 10 == 0:              # save as we go, so a timeout never loses the day's work
+            save("verdicts.json", verdicts); save("people.json", people)
         print(f"  {'KEEP' if v.get('relevant') else 'skip'} [{t}] {ev['title'][:60]}")
     save("verdicts.json", verdicts); save("people.json", people)
     print(f"llm calls {calls['llm']} (free cap {MAX_LLM_CALLS}/day), searches {calls['search']} "
