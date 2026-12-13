@@ -484,5 +484,6 @@
  "search_queries": [
   "healthtech event {city} {month}",
   "digital health meetup {city} {month}"
- ]
+ ],
+ "newsletter_url": ""
 }
