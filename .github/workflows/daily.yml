@@ -26,19 +26,22 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
 
-      - name: 0. Fonts
-        run: python fetch_fonts.py
+      - name: 0. Fonts + log
+        run: |
+          mkdir -p data/logs
+          echo "run $(date -u +%FT%TZ)" > data/logs/last_run.log
+          python fetch_fonts.py 2>&1 | tee -a data/logs/last_run.log
       - name: 1. Scrape raw events (Luma + Eventbrite)
-        run: python -u scrape_raw.py
+        run: python -u scrape_raw.py 2>&1 | tee -a data/logs/last_run.log
       - name: 2. Research + healthtech verdict + "why go" (new events only)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
-        run: python -u enrich.py
+        run: python -u enrich.py 2>&1 | tee -a data/logs/last_run.log
       - name: 3. Clean + filter
-        run: python model.py
+        run: python model.py 2>&1 | tee -a data/logs/last_run.log
       - name: 4. Build the website
-        run: python build_site.py
+        run: python build_site.py 2>&1 | tee -a data/logs/last_run.log
 
       - name: Save today's data to the repo
         if: always()

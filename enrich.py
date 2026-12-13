@@ -60,7 +60,9 @@ def triage(ev, rel):
 # ---------- step 3: the people ----------
 def llm(messages, max_tokens=500):
     token = os.getenv("GITHUB_TOKEN")
-    if not token or calls["llm"] >= MAX_LLM_CALLS:
+    if not token:
+        print("  !! no GITHUB_TOKEN - the LLM step is skipped"); return None
+    if calls["llm"] >= MAX_LLM_CALLS:
         return None
     for model in MODELS:
         try:
@@ -68,7 +70,9 @@ def llm(messages, max_tokens=500):
                               "Content-Type": "application/json"},
                               json={"model": model, "messages": messages, "temperature": 0.4, "max_tokens": max_tokens})
             if r.status_code == 429:
-                continue                       # this model's daily quota is used up: try the next
+                print("  llm quota hit on", model); continue   # this model's daily quota is used up: try the next
+            if r.status_code >= 400:
+                print("  llm HTTP", r.status_code, model, r.text[:200]); continue
             r.raise_for_status()
             calls["llm"] += 1
             time.sleep(4.5)                     # stay under the per-minute limit
@@ -178,6 +182,7 @@ def main():
             todo.append((ev["start"], key, t, ev))
     todo.sort()                                   # soonest events first, so quotas go where they matter
     print("triage:", counts, "-> LLM queue", len(todo))
+    print("tavily key:", "yes" if os.getenv("TAVILY_API_KEY") else "no (people research uses event-page bios only)")
 
     written = [v["why_go"] for v in verdicts.values() if v.get("why_go")]
     for _, key, t, ev in todo:

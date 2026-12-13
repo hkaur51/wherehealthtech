@@ -16,6 +16,9 @@ def main():
 
     curated = json.load(open("data/curated.json"))
     scraped = json.load(open("data/model/events.json"))
+    # Only publish scraped events the AI has checked (name -> description -> people). Keyword-only
+    # matches stay in the CSVs for review but never reach the public site.
+    scraped = [e for e in scraped if e.get("ai")]
     cfg = json.load(open("config.json"))
     # Past events are removed. Set "show_recent_days" in config.json (e.g. 14) to bring back
     # the "Recently happened" list that people review.
@@ -24,9 +27,6 @@ def main():
     merged, seen, hidden = [], set(), {}
     for e in curated + scraped:
         if e["s"][:10] < keep_from:
-            continue
-        if on_ring and e["m"] not in on_ring:
-            hidden[e["m"]] = hidden.get(e["m"], 0) + 1
             continue
         k = norm(e["t"]) + e["s"][:10]
         if k in seen:
@@ -39,9 +39,15 @@ def main():
     # Embed fonts so the page is one self-contained file (no external font host needed).
     import base64, os
     face = ""
-    if os.path.exists("site/fonts/MaryKate.woff"):
-        b = base64.b64encode(open("site/fonts/MaryKate.woff", "rb").read()).decode()
-        face = f'@font-face{{font-family:"Mary Kate";src:url(data:font/woff;base64,{b}) format("woff");font-display:swap}}'
+    FAMILIES = {"MaryKate": "Mary Kate", "Lagistha": "Lagistha", "Burkhan": "Burkhan",
+                "WortelOrange": "Wortel Orange", "Sispectly": "Sispectly"}
+    for fn, fam in FAMILIES.items():
+        for ext in ("woff2", "woff"):
+            p = f"site/fonts/{fn}.{ext}"
+            if os.path.exists(p):
+                b = base64.b64encode(open(p, "rb").read()).decode()
+                face += f'@font-face{{font-family:"{fam}";src:url(data:font/{ext};base64,{b}) format("{ext}");font-display:swap}}'
+                break
     out = out.replace("/*__FONTS__*/", face)
     open("site/index.html", "w", encoding="utf-8").write(out)
     print(f"site/index.html: {len(merged)} events ({len(curated)} curated + scraped)")
