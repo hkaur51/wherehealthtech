@@ -537,6 +537,20 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .side{margin-bottom:0!important}
 .ytag{display:none!important}
 #picks .bigm{font-family:"Sispectly",Georgia,serif!important;font-weight:400!important}#picks .bigm span{font-family:var(--luma)!important}
+
+/* ---- v27: liquid-glass calendar ---- */
+#picks.picks{background:radial-gradient(60% 50% at 30% 35%,#f8e78f 0%,rgba(248,231,143,0) 70%),radial-gradient(50% 45% at 80% 75%,#f6c9c0 0%,rgba(246,201,192,0) 70%),#f7efd4!important}
+.mcal .grid .gd{border:1px solid rgba(255,255,255,.75)!important;border-radius:22px;overflow:hidden;
+ background:linear-gradient(160deg,rgba(255,255,255,.58),rgba(255,255,255,.28))!important;
+ -webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.3),0 20px 50px rgba(120,90,20,.14),0 2px 6px rgba(19,21,23,.05);position:relative}
+.mcal .grid .gd::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 28%,rgba(255,255,255,0) 70%,rgba(255,255,255,.25) 100%);z-index:1}
+.mcal .cd{background:transparent!important;border-right:1px solid rgba(255,255,255,.7)!important;border-bottom:1px solid rgba(255,255,255,.7)!important;position:relative;z-index:2}
+.mcal .cd:nth-child(7n){border-right:0!important}
+.mcal .cd.blank{background:rgba(255,255,255,.12)!important}
+#picks .mcal .cd.past{background:rgba(253,215,210,.45)!important}
+.mcal .cp{background:rgba(255,244,201,.78)!important;border:1px solid rgba(255,255,255,.9)!important;box-shadow:0 2px 8px rgba(120,90,20,.10)}
+.mcal .dw span{color:#131517}
 </style>
 </head>
 <body>
