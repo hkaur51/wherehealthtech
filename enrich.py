@@ -21,9 +21,20 @@ from scraper.common import load_jsonl
 CACHE = "data/cache"
 MODELS = ["openai/gpt-4o-mini", "openai/gpt-4.1-mini", "openai/gpt-4.1-nano"]  # fallbacks, each has its own free quota
 LLM_URL = "https://models.github.ai/inference/chat/completions"
-MAX_LLM_CALLS = int(os.getenv("MAX_LLM_CALLS", "120"))
-MAX_SEARCHES = int(os.getenv("MAX_SEARCHES", "30"))       # ~1,000/month on Tavily's free plan
+# ---- $0 guardrails: every limit sits below the free tier, and nothing here can buy more ----
+MAX_LLM_CALLS = min(int(os.getenv("MAX_LLM_CALLS", "120")), 120)   # GitHub Models free tier: 150/day per model
+TAVILY_MONTHLY_CAP = 900                                           # Tavily free plan: 1,000 searches/month
+MAX_SEARCHES_PER_RUN = 30
 calls = {"llm": 0, "search": 0}
+search_off = False
+
+
+def usage():
+    u = load("usage.json", {})
+    month = dt.date.today().strftime("%Y-%m")
+    if u.get("month") != month:
+        u = {"month": month, "tavily": 0}
+    return u
 
 
 def load(name, default):
@@ -108,15 +119,20 @@ def research(person, cache):
     key = re.sub(r"[^a-z0-9]", "", (person["name"] + (person.get("org") or "")).lower())
     if key in cache:
         return cache[key]
+    global search_off
     api = os.getenv("TAVILY_API_KEY")
-    if not api or calls["search"] >= MAX_SEARCHES:
+    u = usage()
+    if not api or search_off or calls["search"] >= MAX_SEARCHES_PER_RUN or u["tavily"] >= TAVILY_MONTHLY_CAP:
         return None
     q = f'"{person["name"]}" {person.get("org") or ""} healthcare OR medtech OR biotech OR investor linkedin'
     try:
         r = requests.post("https://api.tavily.com/search", timeout=30,
                           json={"api_key": api, "query": q, "max_results": 4, "search_depth": "basic"})
+        if r.status_code in (402, 429, 432, 433):     # free credits used up: stop, never pay
+            print("  tavily free limit reached; people research paused until next month"); search_off = True; return None
         r.raise_for_status()
         calls["search"] += 1
+        u["tavily"] += 1; save("usage.json", u)
         res = [{"title": x.get("title", ""), "url": x.get("url", ""), "text": (x.get("content") or "")[:400]}
                for x in r.json().get("results", [])]
     except Exception as e:  # noqa: BLE001
@@ -212,7 +228,8 @@ def main():
             written.append(v["why_go"])
         print(f"  {'KEEP' if v.get('relevant') else 'skip'} [{t}] {ev['title'][:60]}")
     save("verdicts.json", verdicts); save("people.json", people)
-    print(f"llm calls {calls['llm']}, searches {calls['search']}")
+    print(f"llm calls {calls['llm']} (free cap {MAX_LLM_CALLS}/day), searches {calls['search']} "
+          f"(this month {usage()['tavily']}/{TAVILY_MONTHLY_CAP}, free plan 1,000)")
 
 
 if __name__ == "__main__":

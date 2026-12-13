@@ -39,3 +39,18 @@ Everything lives in `config.json`:
 - Neither site offers a free public search API, so this reads the same public data their pages show logged-out visitors. It's slow and polite (about one request a second). Their terms may not allow this, and their page structure can change. If a source breaks, the run still finishes using the other source.
 - Cities with no icon on the sun yet (DC, Philadelphia, Seattle, Miami, Denver, Houston) are scraped and saved in the CSVs but not shown on the site until they get an icon.
 - "I'm going", reviews and picks use Claude's built-in storage, so on the GitHub-hosted site they'll need a small login and database (for example Supabase) before they work.
+
+## Staying at $0
+
+Every service runs on a free tier, and the code stops before any limit instead of paying:
+
+| Service | Free allowance | Our cap |
+|---|---|---|
+| GitHub Actions | free for public repos (2,000 min/month if private) | one ~25-min run/day, hard stop at 40 min |
+| GitHub Models (the "why go" writer) | ~150 requests/day per model | 120/day, falls back to other free models, never paid |
+| Tavily (speaker research) | 1,000 searches/month, no card | 30/run and 900/month; pauses on "limit reached" |
+| Luma / Eventbrite pages | public pages | polite pace, time-boxed |
+
+To make sure nothing can ever bill you:
+- Don't add a payment method to Tavily (the free plan can't charge without one).
+- GitHub: Settings > Billing and licensing > Budgets: keep Actions and Models budgets at $0 with "stop usage" on. Never turn on "paid usage" for GitHub Models.
