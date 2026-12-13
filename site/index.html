@@ -330,6 +330,27 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .primary{font:600 15px var(--luma)!important}
 .calbtn span{font-weight:500;font-size:15px}
 .addlink{font-weight:500!important}
+
+/* ---- v14: Luma-style quiet search (underline field, like Luma's search) and a plain text link to submit ---- */
+.sbox{width:min(420px,84vw)!important;height:auto!important;min-height:0!important;margin:0 auto!important;padding:6px 2px 10px!important;background:transparent!important;border:0!important;border-bottom:1.5px solid rgba(19,21,23,.22)!important;border-radius:0!important;box-shadow:none!important;display:flex!important;align-items:center!important;gap:12px!important;transition:border-color .2s}
+.sbox:hover{border-bottom-color:rgba(19,21,23,.4)!important}
+.sbox:focus-within{border-bottom-color:#131517!important;box-shadow:none!important;outline:none!important}
+.sbox .mag{width:20px!important;height:20px!important;color:#a2a4a6!important;position:static!important;flex:none;transform:none!important}
+.sbox:focus-within .mag{color:#131517!important}
+#q{font:400 21px var(--luma)!important;color:#131517!important;background:transparent!important;border:0!important;outline:none!important;padding:0!important;height:34px!important;text-align:left!important;width:100%!important;letter-spacing:-.01em}
+#qph,.sbox .ph{font:400 21px var(--luma)!important;color:#a2a4a6!important;left:34px!important;right:auto!important;text-align:left!important;transform:translateY(-50%)!important;top:50%!important;justify-content:flex-start!important}
+#q::-webkit-search-cancel-button{display:none}
+.sugg{width:min(420px,84vw)!important;margin-top:10px!important;background:#fff!important}
+.sugg li{font:500 16px var(--luma)!important;padding:10px 12px!important}
+.addline{margin-top:22px!important}
+.addlink{background:none!important;border:0!important;box-shadow:none!important;padding:4px 2px!important;font:500 15px var(--luma)!important;color:#737577!important;border-radius:0!important;min-height:0!important;transition:color .15s}
+.addlink span{color:inherit!important;font-weight:500;margin-left:2px;transition:margin .15s}
+.addlink:hover{color:#131517!important;background:none!important}.addlink:hover span{margin-left:6px}
+.addlink:focus-visible{outline:2px solid #131517;outline-offset:3px;border-radius:4px!important}
+
+.hero>.card{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+.hero>.card::before,.hero>.card::after{display:none!important}
+.sbox .mag{margin-top:2px}
 </style>
 </head>
 <body>
@@ -643,7 +664,7 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><img src="${IMG.cal}" alt=""><
   </div>
   <ul class="sugg" id="sugg" role="listbox" hidden></ul>
  </div>
- <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub"><span aria-hidden="true">+</span> Add your event</button></p>
+ <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
 <div class="prow"><img class="fig x2" src="${IMG.b_table}" alt="" style="--h:125px"><img class="fig crowd" src="${IMG.c_left}" alt="" style="--h:182.0px"><img class="fig x1" src="${IMG.b_box}" alt="" style="--h:142px"><img class="fig x1" src="${IMG.k_binoc}" alt="" style="--h:143.0px"><img class="fig doc" src="${IMG.d_left}" alt="" style="--h:177.1px"><img class="fig doc" src="${IMG.k_table}" alt="" style="--h:184.1px"><img class="fig doc" src="${IMG.d_right}" alt="" style="--h:182.9px"><img class="fig x1" src="${IMG.b_five}" alt="" style="--h:129px"><img class="fig crowd" src="${IMG.c_right}" alt="" style="--h:179.0px"><img class="fig x2" src="${IMG.b_walk}" alt="" style="--h:128px"></div>`;
