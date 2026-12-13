@@ -1,7 +1,7 @@
-run 2026-12-13T17:03:41Z
+run 2026-12-13T17:08:58Z
 == luma
   luma nyc          health          +50
-  luma nyc          healthcare      +38
+  luma nyc          healthcare      +37
   luma nyc          healthtech      +13
   luma nyc          medtech         +0
   luma nyc          biotech         +4
@@ -71,3 +71,238 @@ run 2026-12-13T17:03:41Z
   luma austin       pharma          +0
   luma austin       city feed       +11
   luma atlanta      health          +32
+  luma atlanta      healthcare      +2
+  luma atlanta      healthtech      +1
+  luma atlanta      medtech         +0
+  luma atlanta      biotech         +1
+  luma atlanta      life sciences   +14
+  luma atlanta      clinical        +1
+  luma atlanta      medicine        +0
+  luma atlanta      pharma          +0
+  luma atlanta      city feed       +8
+  luma las-vegas    health          +50
+  luma las-vegas    healthcare      +2
+  luma las-vegas    healthtech      +6
+  luma las-vegas    medtech         +0
+  luma las-vegas    biotech         +0
+  luma las-vegas    life sciences   +7
+  luma las-vegas    clinical        +1
+  luma las-vegas    medicine        +0
+  luma las-vegas    pharma          +0
+  luma las-vegas    city feed       +7
+  luma dc           health          +39
+  luma dc           healthcare      +1
+  luma dc           healthtech      +5
+  luma dc           medtech         +0
+  luma dc           biotech         +1
+  luma dc           life sciences   +48
+  luma dc           clinical        +0
+  luma dc           medicine        +0
+  luma dc           pharma          +1
+  luma dc           city feed       +13
+  luma philadelphia health          +31
+  luma philadelphia healthcare      +4
+  luma philadelphia healthtech      +1
+  luma philadelphia medtech         +0
+  luma philadelphia biotech         +1
+  luma philadelphia life sciences   +23
+  luma philadelphia clinical        +0
+  luma philadelphia medicine        +0
+  luma philadelphia pharma          +0
+  luma philadelphia city feed       +16
+  luma seattle      health          +45
+  luma seattle      healthcare      +1
+  luma seattle      healthtech      +25
+  luma seattle      medtech         +0
+  luma seattle      biotech         +1
+  luma seattle      life sciences   +25
+  luma seattle      clinical        +1
+  luma seattle      medicine        +0
+  luma seattle      pharma          +0
+  luma seattle      city feed       +8
+  luma miami        health          +50
+  luma miami        healthcare      +8
+  luma miami        healthtech      +8
+  luma miami        medtech         +0
+  luma miami        biotech         +0
+  luma miami        life sciences   +19
+  luma miami        clinical        +0
+  luma miami        medicine        +0
+  luma miami        pharma          +0
+  luma miami        city feed       +11
+  luma denver       health          +14
+  luma denver       healthcare      +1
+  luma denver       healthtech      +0
+  luma denver       medtech         +0
+  luma denver       biotech         +0
+  luma denver       life sciences   +11
+  luma denver       clinical        +0
+  luma denver       medicine        +1
+  luma denver       pharma          +0
+  luma denver       city feed       +11
+  luma houston      health          +34
+  luma houston      healthcare      +0
+  luma houston      healthtech      +3
+  luma houston      medtech         +0
+  luma houston      biotech         +1
+  luma houston      life sciences   +31
+  luma houston      clinical        +1
+  luma houston      medicine        +0
+  luma houston      pharma          +0
+  luma houston      city feed       +5
+  luma calendar cal-uKHgmFwHhKWFLgw    +7
+  luma calendar cal-6ZC3MNq0bZibMEZ    +0
+  luma calendar cal-ykUA1PWvaNsHwNk    +0
+  luma calendar cal-f5rqxRI7RoRpTur    +0
+  luma calendar cal-ptWDeBF7Fr8JBZy    +1
+  luma calendar cal-15KY95h8ZEyBj82    +5
+  luma calendar cal-SJzaHl9rp50tyQJ    +1
+  luma calendar cal-EIv9SaFWoqiBqv5    +10
+  luma calendar cal-TX7EOzAD2OJswUs    +0
+  luma calendar cal-xqT08yu6UzgH9fx    +1
+  luma calendar cal-MpA9GMz5jRaKeJn    +2
+  luma calendar cal-ftCm1tx0EOoXGtb    +4
+  luma: 1374 descriptions reused, 63 fetched
+   1656 events from luma
+== eventbrite
+  ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
+  eventbrite ny--new-york       healthcare      +0
+  ! gave up on https://www.eventbrite.com/d/ny--new-york/health-tech/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/health-tech/
+  eventbrite ny--new-york       health-tech     +0
+  ! gave up on https://www.eventbrite.com/d/ny--new-york/digital-health/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/digital-health/
+  eventbrite ny--new-york       digital-health  +0
+  ! gave up on https://www.eventbrite.com/d/ny--new-york/biotech/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/biotech/
+  eventbrite ny--new-york       biotech         +0
+  !! www.eventbrite.com keeps refusing (405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/life-sciences/); skipping it for the rest of this run
+  ! gave up on https://www.eventbrite.com/d/ny--new-york/life-sciences/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/life-sciences/
+  eventbrite ny--new-york       life-sciences   +0
+  eventbrite ca--san-francisco  healthcare      +0
+  eventbrite ca--san-francisco  health-tech     +0
+  eventbrite ca--san-francisco  digital-health  +0
+  eventbrite ca--san-francisco  biotech         +0
+  eventbrite ca--san-francisco  life-sciences   +0
+  eventbrite ma--boston         healthcare      +0
+  eventbrite ma--boston         health-tech     +0
+  eventbrite ma--boston         digital-health  +0
+  eventbrite ma--boston         biotech         +0
+  eventbrite ma--boston         life-sciences   +0
+  eventbrite ca--los-angeles    healthcare      +0
+  eventbrite ca--los-angeles    health-tech     +0
+  eventbrite ca--los-angeles    digital-health  +0
+  eventbrite ca--los-angeles    biotech         +0
+  eventbrite ca--los-angeles    life-sciences   +0
+  eventbrite ca--san-diego      healthcare      +0
+  eventbrite ca--san-diego      health-tech     +0
+  eventbrite ca--san-diego      digital-health  +0
+  eventbrite ca--san-diego      biotech         +0
+  eventbrite ca--san-diego      life-sciences   +0
+  eventbrite il--chicago        healthcare      +0
+  eventbrite il--chicago        health-tech     +0
+  eventbrite il--chicago        digital-health  +0
+  eventbrite il--chicago        biotech         +0
+  eventbrite il--chicago        life-sciences   +0
+  eventbrite tx--austin         healthcare      +0
+  eventbrite tx--austin         health-tech     +0
+  eventbrite tx--austin         digital-health  +0
+  eventbrite tx--austin         biotech         +0
+  eventbrite tx--austin         life-sciences   +0
+  eventbrite ga--atlanta        healthcare      +0
+  eventbrite ga--atlanta        health-tech     +0
+  eventbrite ga--atlanta        digital-health  +0
+  eventbrite ga--atlanta        biotech         +0
+  eventbrite ga--atlanta        life-sciences   +0
+  eventbrite tn--nashville      healthcare      +0
+  eventbrite tn--nashville      health-tech     +0
+  eventbrite tn--nashville      digital-health  +0
+  eventbrite tn--nashville      biotech         +0
+  eventbrite tn--nashville      life-sciences   +0
+  eventbrite nv--las-vegas      healthcare      +0
+  eventbrite nv--las-vegas      health-tech     +0
+  eventbrite nv--las-vegas      digital-health  +0
+  eventbrite nv--las-vegas      biotech         +0
+  eventbrite nv--las-vegas      life-sciences   +0
+  eventbrite dc--washington     healthcare      +0
+  eventbrite dc--washington     health-tech     +0
+  eventbrite dc--washington     digital-health  +0
+  eventbrite dc--washington     biotech         +0
+  eventbrite dc--washington     life-sciences   +0
+  eventbrite pa--philadelphia   healthcare      +0
+  eventbrite pa--philadelphia   health-tech     +0
+  eventbrite pa--philadelphia   digital-health  +0
+  eventbrite pa--philadelphia   biotech         +0
+  eventbrite pa--philadelphia   life-sciences   +0
+  eventbrite wa--seattle        healthcare      +0
+  eventbrite wa--seattle        health-tech     +0
+  eventbrite wa--seattle        digital-health  +0
+  eventbrite wa--seattle        biotech         +0
+  eventbrite wa--seattle        life-sciences   +0
+  eventbrite fl--miami          healthcare      +0
+  eventbrite fl--miami          health-tech     +0
+  eventbrite fl--miami          digital-health  +0
+  eventbrite fl--miami          biotech         +0
+  eventbrite fl--miami          life-sciences   +0
+  eventbrite co--denver         healthcare      +0
+  eventbrite co--denver         health-tech     +0
+  eventbrite co--denver         digital-health  +0
+  eventbrite co--denver         biotech         +0
+  eventbrite co--denver         life-sciences   +0
+  eventbrite tx--houston        healthcare      +0
+  eventbrite tx--houston        health-tech     +0
+  eventbrite tx--houston        digital-health  +0
+  eventbrite tx--houston        biotech         +0
+  eventbrite tx--houston        life-sciences   +0
+  eventbrite online             healthcare      +0
+  eventbrite online             health-tech     +0
+  eventbrite online             digital-health  +0
+  eventbrite online             biotech         +0
+  eventbrite online             life-sciences   +0
+   0 events from eventbrite
+== localist
+  localist calendar.mit.edu             +500
+  ! gave up on https://calendar.harvard.edu/api/2/events: HTTPSConnectionPool(host='calendar.harvard.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by NameResolutionError("HTTPSConnection(host='calendar.harvard.edu', port=443): Failed to resolve 'calendar.harvard.edu' ([Errno -2] Name or service not known)"))
+  localist calendar.harvard.edu         +0
+  localist calendar.northeastern.edu    +34
+  localist events.stanford.edu          +500
+  ! gave up on https://events.berkeley.edu/api/2/events: 404 Client Error: Not Found for url: https://events.berkeley.edu/api/2/events?days=60&pp=100&page=1
+  localist events.berkeley.edu          +0
+  ! gave up on https://events.ucsf.edu/api/2/events: HTTPSConnectionPool(host='events.ucsf.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='events.ucsf.edu', port=443) at 0x7dbbae4df4d0>, 'Connection to events.ucsf.edu timed out. (connect timeout=30)'))
+  localist events.ucsf.edu              +0
+  ! gave up on https://events.columbia.edu/api/2/events: HTTP 403
+  localist events.columbia.edu          +0
+  ! gave up on https://events.nyu.edu/api/2/events: 404 Client Error: Not Found for url: https://events.nyu.edu/api/2/events?days=60&pp=100&page=1
+  localist events.nyu.edu               +0
+  localist events.cornell.edu           +500
+  localist events.weill.cornell.edu     +225
+  ! gave up on https://events.usc.edu/api/2/events: 404 Client Error: Not Found for url: https://events.usc.edu/api/2/events?days=60&pp=100&page=1
+  localist events.usc.edu               +0
+  ! gave up on https://events.ucla.edu/api/2/events: 404 Client Error: Not Found for url: https://events.ucla.edu/api/2/events?days=60&pp=100&page=1
+  localist events.ucla.edu              +0
+  ! gave up on https://events.ucsd.edu/api/2/events: Expecting value: line 1 column 3 (char 2)
+  localist events.ucsd.edu              +0
+  ! gave up on https://calendar.emory.edu/api/2/events: Expecting value: line 1 column 1 (char 0)
+  localist calendar.emory.edu           +0
+  ! gave up on https://events.uchicago.edu/api/2/events: 404 Client Error: Not Found for url: https://events.uchicago.edu/api/2/events?days=60&pp=100&page=1
+  localist events.uchicago.edu          +0
+  ! gave up on https://events.northwestern.edu/api/2/events: HTTPSConnectionPool(host='events.northwestern.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by NameResolutionError("HTTPSConnection(host='events.northwestern.edu', port=443): Failed to resolve 'events.northwestern.edu' ([Errno -2] Name or service not known)"))
+  localist events.northwestern.edu      +0
+  localist calendar.utexas.edu          +500
+  ! gave up on https://events.vanderbilt.edu/api/2/events: 404 Client Error: Not Found for url: https://events.vanderbilt.edu/api/2/events?days=60&pp=100&page=1
+  localist events.vanderbilt.edu        +0
+  ! gave up on https://events.upenn.edu/api/2/events: HTTPSConnectionPool(host='events.upenn.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by NameResolutionError("HTTPSConnection(host='events.upenn.edu', port=443): Failed to resolve 'events.upenn.edu' ([Errno -2] Name or service not known)"))
+  localist events.upenn.edu             +0
+  ! gave up on https://events.georgetown.edu/api/2/events: 404 Client Error: Not Found for url: https://events.georgetown.edu/api/2/events?days=60&pp=100&page=1
+  localist events.georgetown.edu        +0
+  localist calendar.gwu.edu             +448
+  localist: time budget used
+   2707 events from localist
+== meetup
+  meetup New York City    health tech    +6
+  meetup New York City    digital health +6
+  meetup New York City    biotech        +6
+  meetup San Francisco Bay Area health tech    +6
+  meetup San Francisco Bay Area digital health +3
+  meetup San Francisco Bay Area biotech        +6
+  meetup Boston           health tech    +6
+  meetup Boston           digital health +5
+  meetup Boston           biotech        +6
+  meetup Los Angeles      health tech    +6
