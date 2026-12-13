@@ -16,7 +16,10 @@ def main():
 
     curated = json.load(open("data/curated.json"))
     scraped = json.load(open("data/model/events.json"))
-    keep_from = (dt.date.today() - dt.timedelta(days=14)).isoformat()  # keeps "Recently happened"
+    cfg = json.load(open("config.json"))
+    # Past events are removed. Set "show_recent_days" in config.json (e.g. 14) to bring back
+    # the "Recently happened" list that people review.
+    keep_from = (dt.date.today() - dt.timedelta(days=cfg.get("show_recent_days", 0))).isoformat()
 
     merged, seen, hidden = [], set(), {}
     for e in curated + scraped:
@@ -33,6 +36,13 @@ def main():
     merged.sort(key=lambda e: e["s"])
 
     out = tpl.replace("__EV__", json.dumps(merged, ensure_ascii=False))
+    # Embed fonts so the page is one self-contained file (no external font host needed).
+    import base64, os
+    face = ""
+    if os.path.exists("site/fonts/MaryKate.woff"):
+        b = base64.b64encode(open("site/fonts/MaryKate.woff", "rb").read()).decode()
+        face = f'@font-face{{font-family:"Mary Kate";src:url(data:font/woff;base64,{b}) format("woff");font-display:swap}}'
+    out = out.replace("/*__FONTS__*/", face)
     open("site/index.html", "w", encoding="utf-8").write(out)
     print(f"site/index.html: {len(merged)} events ({len(curated)} curated + scraped)")
     if hidden:

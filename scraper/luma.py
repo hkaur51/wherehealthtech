@@ -6,7 +6,7 @@ Endpoints (checked Dec 2026):
   api.lu.ma/calendar/get-items                     -> events for one community calendar
   api.lu.ma/event/get?event_api_id=                -> full description + hosts
 """
-from .common import get, record, prosemirror_text
+from .common import over_time, get, record, prosemirror_text, load_jsonl
 
 API = "https://api.lu.ma"
 
@@ -87,6 +87,8 @@ def scrape(cfg):
         if cfg.get("luma_city_feed_too"):
             feeds.append(("city feed", {"discover_place_api_id": pid}))
         for label, params in feeds:
+            if over_time("luma"):
+                print("  luma: time budget used, stopping early"); break
             n = 0
             for e in _paginate("discover/get-paginated-events", params):
                 r = _to_record(e, c["site_city"], f"luma:{c['luma']}:{label}")
@@ -105,5 +107,22 @@ def scrape(cfg):
             r = _to_record(e, "", f"luma-calendar:{slug}")
             if r["source_id"] and r["source_id"] not in out:
                 out[r["source_id"]] = r
-    print(f"  luma: fetching full descriptions for {len(out)} events")
-    return [add_description(r) for r in out.values()]
+    # Descriptions are slow (one request per event), so: reuse yesterday's, and only fetch
+    # for events a health search surfaced (the plain city feed is mostly non-health).
+    cache = {}
+    try:
+        for r in load_jsonl("data/raw/latest.jsonl"):
+            if r.get("source") == "luma" and r.get("description"):
+                cache[r["source_id"]] = r
+    except FileNotFoundError:
+        pass
+    todo = 0
+    for r in out.values():
+        if r["source_id"] in cache:
+            old = cache[r["source_id"]]
+            r["description"], r["tags"] = old["description"], old.get("tags", [])
+            r["hosts"] = old.get("hosts") or r["hosts"]
+        elif any(not f.endswith(":city feed") for f in r["found_by"]) and not over_time("luma"):
+            add_description(r); todo += 1
+    print(f"  luma: {len(cache)} descriptions reused, {todo} fetched")
+    return list(out.values())

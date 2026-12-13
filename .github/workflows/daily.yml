@@ -12,34 +12,45 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read                  # free GitHub Models access for the "why go" writer
 
-concurrency: { group: daily, cancel-in-progress: false }
+concurrency: { group: daily, cancel-in-progress: true }
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
 
+      - name: 0. Fonts
+        run: python fetch_fonts.py
       - name: 1. Scrape raw events (Luma + Eventbrite)
-        run: python scrape_raw.py
-      - name: 2. Score for healthtech relevance
+        run: python -u scrape_raw.py
+      - name: 2. Research + healthtech verdict + "why go" (new events only)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python -u enrich.py
+      - name: 3. Clean + filter
         run: python model.py
-      - name: 3. Build the website
+      - name: 4. Build the website
         run: python build_site.py
 
       - name: Save today's data to the repo
+        if: always()
         run: |
           git config user.name  "events-bot"
           git config user.email "events-bot@users.noreply.github.com"
-          git add data site/index.html
+          git add data site/index.html site/fonts
           git commit -m "events $(date -u +%F)" || echo "nothing new"
+          git pull --rebase -X ours origin main || true
           git push
 
-      # Website publishing is off until GitHub Pages is set up.
+      # Website publishing is off until hosting is set up.
       # Turn on: Settings > Secrets and variables > Actions > Variables > DEPLOY_PAGES = true
       - uses: actions/upload-pages-artifact@v3
         if: vars.DEPLOY_PAGES == 'true'

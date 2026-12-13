@@ -35,7 +35,10 @@ def main():
     pick = sys.argv[1:] or list(SOURCES)
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     rows = []
+    from scraper.common import DEADLINE
+    import time
     for name in pick:
+        DEADLINE[name] = time.time() + 60 * cfg.get("time_budget_minutes", {}).get(name, 15)
         print(f"== {name}")
         try:
             got = SOURCES[name](cfg)

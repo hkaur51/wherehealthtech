@@ -7,21 +7,36 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
 
 
-def get(url, params=None, as_json=False, tries=3, pause=1.2):
-    """GET with retries and a polite delay between requests."""
+BLOCKED = {}          # host -> consecutive failures; after 5 we stop asking that host this run
+DEADLINE = {}         # source -> unix time to stop
+
+
+def over_time(source):
+    return source in DEADLINE and time.time() > DEADLINE[source]
+
+
+def get(url, params=None, as_json=False, tries=2, pause=0.8):
+    """GET with a polite delay, one retry, and a circuit breaker if a site starts blocking us."""
+    host = url.split("/")[2]
+    if BLOCKED.get(host, 0) >= 5:
+        return None
     last = None
     for i in range(tries):
         try:
             time.sleep(pause + random.random() * 0.6)
             r = SESSION.get(url, params=params, timeout=30)
-            if r.status_code == 429:
-                time.sleep(15 * (i + 1)); continue
+            if r.status_code in (403, 429):
+                time.sleep(5); last = f"HTTP {r.status_code}"; continue
             r.raise_for_status()
+            BLOCKED[host] = 0
             return r.json() if as_json else r.text
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(3 * (i + 1))
-    print(f"  ! gave up on {url}: {last}")
+            time.sleep(2)
+    BLOCKED[host] = BLOCKED.get(host, 0) + 1
+    if BLOCKED[host] == 5:
+        print(f"  !! {host} keeps refusing ({last}); skipping it for the rest of this run")
+    print(f"  ! gave up on {url[:90]}: {last}")
     return None
 
 

@@ -1,7 +1,7 @@
 """Eventbrite: its public search API was shut down in 2019, so this reads the data blob
 (window.__SERVER_DATA__) that eventbrite.com/d/<place>/<topic>/ pages embed for every visitor."""
 import json
-from .common import get, record, strip_html
+from .common import over_time, get, record, strip_html
 
 BASE = "https://www.eventbrite.com/d"
 
@@ -52,6 +52,8 @@ def scrape(cfg):
         if not loc:
             continue
         for q in cfg["eventbrite_queries"]:
+            if over_time("eventbrite"):
+                break
             n = 0
             for page in range(1, cfg.get("eventbrite_max_pages", 3) + 1):
                 url = f"{BASE}/{loc}/{q}/" + (f"?page={page}" if page > 1 else "")
