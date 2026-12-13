@@ -657,6 +657,18 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .gform[hidden]{display:none!important}.gmsg{margin:0;font:400 13px var(--luma);color:#c23a20}
 .sonly{display:none}.nodb .sonly{display:block}.nodb .dbonly{display:none!important}
 .lgo2.dbonly .lrow .lgobtn{flex:1}
+
+/* ---- v36: phones: no tap-through, no transform hit-test issues ---- */
+.panelopen #home,.panelopen .homepage,.panelopen .hero,.panelopen .prow,.panelopen .sugg{pointer-events:none!important}
+.panelopen .sugg{display:none!important}
+.panel:not(.open){pointer-events:none}
+.panel.open{pointer-events:auto}
+@media (max-width:600px){
+ .panelopen{overflow:hidden}
+ .panel{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:linear-gradient(160deg,rgba(255,253,245,.97),rgba(255,250,235,.95))!important;transition:transform .45s cubic-bezier(.32,.72,0,1),visibility 0s linear .45s!important;visibility:hidden}
+ .panel.open{visibility:visible;transition:transform .45s cubic-bezier(.32,.72,0,1),visibility 0s!important}
+ #pl,#sf{-webkit-overflow-scrolling:touch;touch-action:pan-y}
+}
 </style>
 </head>
 <body>
@@ -1018,7 +1030,7 @@ const sf=document.getElementById("sf");
 function openSubmit(){
   document.getElementById("pt").textContent="Submit an event";document.getElementById("pic").hidden=true;
   document.getElementById("pc").textContent="In-person events in the US, or online from anywhere. Approved ones show up here.";
-  pl.hidden=true;sf.hidden=false;sf.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;
+  pl.hidden=true;sf.hidden=false;sf.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.id==="sub"));
   if(location.hash!=="#submit")history.replaceState(null,"","#submit");
   document.getElementById("close").focus({preventScroll:true});loadQueue();
@@ -1069,7 +1081,7 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
   const goStatic=`<section class="lgo2 sonly">
      ${mineS?`<p class="gdone">&#10003; You're going</p>`:`<button type="button" class="igo" data-igo="${esc(id)}">I'm going</button>`}
      <p class="gcount">${rs.n?`${rs.n} going${roleTxt?` · ${esc(roleTxt)}`:""}`:"Be the first to say you're going"}</p>
-     <form class="gform" data-gform="${esc(id)}" hidden>
+     <form class="gform" data-gform="${esc(id)}" hidden novalidate>
        <label>Your LinkedIn<input type="url" name="li" placeholder="https://www.linkedin.com/in/…" inputmode="url" autocomplete="url"></label>
        <label>Who are you?<select name="role" required><option value="" selected disabled>Choose one</option>${GROLES.map(r=>`<option>${r}</option>`).join("")}</select></label>
        <button type="submit" class="gsave">Count me in</button><p class="gmsg" aria-live="polite"></p>
@@ -1122,7 +1134,7 @@ function open(c,keep){hideHint();
   pl.innerHTML=`<div class="ltool"><button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div><div class="tl">`+listHTML(Ls,virt,false)+`</div>`+(P.length?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
   pl.scrollTop=st;
   if(keep)return;
-  panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;
+  panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.dataset.city===c));
   if(location.hash!=="#"+slug(c))history.replaceState(null,"","#"+slug(c));
   document.getElementById("close").focus({preventScroll:true});
@@ -1153,7 +1165,10 @@ pl.addEventListener("click",ev=>{
   const r=ev.target.closest("[data-rv]");if(r){const f=pl.querySelector(`form[data-form="${CSS.escape(r.dataset.rv)}"]`);if(f){f.hidden=!f.hidden;if(!f.hidden)f.querySelector("input")?.focus()}}
 });
 pl.addEventListener("submit",ev=>{const f=ev.target.closest("form[data-form]");if(!f)return;ev.preventDefault();const s=+(f.querySelector("input[type=radio]:checked")?.value||0);if(!s){socMsg("Pick a star rating first.");return}saveReview(f.dataset.form,s,f.querySelector("textarea").value.trim())});
-function shut(){panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false;allWho.forEach(w=>w.classList.remove("on"));if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
+
+/* While the panel is open, the page underneath can't be tapped (stops taps falling through to the search box on phones). */
+function lockHome(on){document.body.classList.toggle("panelopen",on);try{homeEl.inert=on}catch(x){}if(on){try{document.activeElement&&document.activeElement.id==="q"&&q.blur()}catch(x){}hideSugg&&hideSugg()}}
+function shut(){lockHome(false);panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false;allWho.forEach(w=>w.classList.remove("on"));if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
 homeEl.addEventListener("click",ev=>{const w=ev.target.closest("button.who");if(w)open(w.dataset.city)});
 document.getElementById("close").onclick=shut;
 addEventListener("keydown",ev=>{if(ev.key==="Escape")shut()});
