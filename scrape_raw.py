@@ -10,10 +10,11 @@ Run:  python scrape_raw.py            (both sources)
       python scrape_raw.py luma       (one source)
 """
 import csv, datetime as dt, json, sys
-from scraper import luma, eventbrite
+from scraper import luma, eventbrite, localist, meetup, discover
 from scraper.common import dump_jsonl
 
-SOURCES = {"luma": luma.scrape, "eventbrite": eventbrite.scrape}
+SOURCES = {"luma": luma.scrape, "eventbrite": eventbrite.scrape, "localist": localist.scrape,
+           "meetup": meetup.scrape, "discover": discover.scrape}
 
 
 def to_csv(rows, path):

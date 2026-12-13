@@ -1,0 +1,73 @@
+"""Finds event links outside Luma's city pages:
+  - weekly web searches (Tavily free plan, shares the 900/month cap with people research)
+  - links pulled from event newsletters in Simrat's Gmail (an Apps Script puts them in her sheet)
+Each link is read with generic.read (Luma API or the page's schema.org Event data)."""
+import datetime as dt, json, os, re
+import requests
+from .common import get, over_time
+from . import generic
+
+CACHE = "data/cache"
+SKIP = re.compile(r"(linkedin\.com|twitter\.com|x\.com|facebook\.com|instagram\.com|youtube\.com|google\.com|"
+                  r"unsubscribe|mailchi\.mp/.*/preferences|list-manage\.com/(un)?subscribe|/privacy|/terms)", re.I)
+
+
+def _usage():
+    try:
+        u = json.load(open(f"{CACHE}/usage.json"))
+    except (FileNotFoundError, ValueError):
+        u = {}
+    month = dt.date.today().strftime("%Y-%m")
+    return u if u.get("month") == month else {"month": month, "tavily": 0}
+
+
+def search_links(cfg):
+    """Once a week (Mondays, or when forced), a few searches per big city."""
+    api = os.getenv("TAVILY_API_KEY")
+    if not api or (dt.date.today().weekday() != 0 and not os.getenv("FORCE_SEARCH")):
+        return []
+    u, links = _usage(), []
+    month = dt.date.today().strftime("%B %Y")
+    for city in cfg.get("search_cities", []):
+        for tmpl in cfg.get("search_queries", []):
+            if u["tavily"] >= 880:
+                print("  search: monthly free cap reached"); return links
+            q = tmpl.format(city=city, month=month)
+            try:
+                r = requests.post("https://api.tavily.com/search", timeout=30,
+                                  json={"api_key": api, "query": q, "max_results": 8, "search_depth": "basic"})
+                if r.status_code in (402, 429, 432, 433):
+                    print("  search: free limit reached"); return links
+                r.raise_for_status()
+            except Exception as e:  # noqa: BLE001
+                print("  search error", str(e)[:100]); continue
+            u["tavily"] += 1
+            json.dump(u, open(f"{CACHE}/usage.json", "w"))
+            for x in r.json().get("results", []):
+                links.append((x.get("url", ""), f"search:{q}"))
+    return links
+
+
+def newsletter_links(cfg):
+    url = cfg.get("newsletter_url")
+    if not url:
+        return []
+    d = get(url, None, as_json=True, pause=0.2)
+    return [(l["url"], f"newsletter:{l.get('from','')}") for l in (d or {}).get("links", []) if l.get("url")]
+
+
+def scrape(cfg):
+    out, seen = [], set()
+    links = newsletter_links(cfg) + search_links(cfg)
+    print(f"  discover: {len(links)} candidate links")
+    for url, how in links:
+        if over_time("discover"):
+            print("  discover: time budget used"); break
+        url = url.split("#")[0]
+        if not url.startswith("https://") or SKIP.search(url) or url in seen:
+            continue
+        seen.add(url)
+        for r in generic.read(url, "web", how):
+            out.append(r)
+    print(f"  discover: {len(out)} events read from links")
+    return out

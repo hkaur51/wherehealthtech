@@ -99,14 +99,25 @@ def scrape(cfg):
                 else:
                     out[r["source_id"]] = r; n += 1
             print(f"  luma {c['luma']:<12} {label:<15} +{n}")
-    for slug in cfg.get("luma_calendars", []):
-        kind, cid = resolve(slug)
-        if kind != "calendar" or not cid:
-            print(f"  luma: calendar {slug} not found"); continue
-        for e in _paginate("calendar/get-items", {"calendar_api_id": cid, "period": "future"}):
+    for slug in cfg.get("luma_calendars", []):          # community calendars (health groups run their own)
+        if over_time("luma"):
+            print("  luma: time budget used, skipping remaining calendars"); break
+        if slug.startswith("cal-"):
+            cid = slug
+        else:
+            kind, cid = resolve(slug)
+            if kind != "calendar" or not cid:
+                print(f"  luma: calendar {slug} not found"); continue
+        n = 0
+        for e in _paginate("calendar/get-items", {"calendar_api_id": cid, "period": "future"}, max_pages=4):
             r = _to_record(e, "", f"luma-calendar:{slug}")
-            if r["source_id"] and r["source_id"] not in out:
-                out[r["source_id"]] = r
+            if not r["source_id"]:
+                continue
+            if r["source_id"] in out:
+                out[r["source_id"]]["found_by"] += r["found_by"]
+            else:
+                out[r["source_id"]] = r; n += 1
+        print(f"  luma calendar {slug:<22} +{n}")
     # Descriptions are slow (one request per event), so: reuse yesterday's, and only fetch
     # for events a health search surfaced (the plain city feed is mostly non-health).
     cache = {}

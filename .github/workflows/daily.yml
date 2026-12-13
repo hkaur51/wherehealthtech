@@ -19,7 +19,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     environment: { name: github-pages }
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,9 @@ jobs:
           python fetch_fonts.py 2>&1 | tee -a data/logs/last_run.log
       - name: 1. Scrape raw events (Luma + Eventbrite)
         run: python -u scrape_raw.py 2>&1 | tee -a data/logs/last_run.log
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          FORCE_SEARCH: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: 2. Research + healthtech verdict + "why go" (new events only)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
