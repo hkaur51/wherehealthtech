@@ -7811,7 +7811,7 @@
   ]
  },
  "luma:evt-0QKgHC3ks29MF0B": {
-  "fp": "414b16fb1bc6",
+  "fp": "9b6ee53f2bd2",
   "relevant": false,
   "category": "none",
   "why_go": "",
@@ -7865,10 +7865,10 @@
   "relevant": false,
   "category": "none",
   "confidence": 0.0,
-  "why_go": "This event is a general fitness run club for founders and operators. It does not focus on healthcare or health tech topics.",
+  "why_go": "This event is a social fitness and running gathering hosted by Corgi and Equinox for founders and operators. It focuses on general networking and wellness rather than healthcare, healthtech, or life sciences. It suits startup founders and local professionals looking for general community building and fitness.",
   "evidence": [
-   "Event is a run club hosted by Corgi and Equinox for founders and operators.",
-   "No healthcare, health tech, or life sciences speakers or topics are mentioned."
+   "Event is a run club hosted by Corgi and Equinox for founders, operators, and friends.",
+   "Focuses on fitness, wellness, and community networking."
   ],
   "fp": "b24d45469777",
   "triage": "maybe",
@@ -19562,7 +19562,7 @@
   "triage": "no"
  },
  "luma:evt-jRPWzOdBsLCsib2": {
-  "fp": "022f5b84e5d6",
+  "fp": "7a94d731f61d",
   "relevant": false,
   "category": "none",
   "why_go": "",
@@ -19572,7 +19572,7 @@
   "triage": "no"
  },
  "luma:evt-BmqB2iCpSeMqhv8": {
-  "fp": "57ef36c27a01",
+  "fp": "c5e30bb1b9bd",
   "relevant": false,
   "category": "none",
   "why_go": "",
@@ -19582,7 +19582,7 @@
   "triage": "no"
  },
  "luma:evt-aWgkFt13tcTAJzr": {
-  "fp": "b812eb6ecf8c",
+  "fp": "eb121ae07b99",
   "relevant": false,
   "category": "none",
   "why_go": "",
@@ -19776,5 +19776,25 @@
   "fp": "d7aea7e06bea",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-tqMgjs9pBg0gmZk": {
+  "fp": "5350e2fab0c5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-MQCJcpE0l6Xk4yX": {
+  "fp": "f5e78ef560e0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
  }
 }

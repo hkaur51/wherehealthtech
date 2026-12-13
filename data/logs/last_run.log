@@ -1,4 +1,4 @@
-run 2026-12-13T16:16:11Z
+run 2026-12-13T16:52:30Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +39
@@ -150,8 +150,8 @@ run 2026-12-13T16:16:11Z
   luma houston      medicine        +0
   luma houston      pharma          +0
   luma houston      city feed       +5
-  luma: 1385 descriptions reused, 41 fetched
-   1628 events from luma
+  luma: 1372 descriptions reused, 32 fetched
+   1629 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -245,9 +245,15 @@ run 2026-12-13T16:16:11Z
   eventbrite online             biotech         +0
   eventbrite online             life-sciences   +0
    0 events from eventbrite
-saved 1628 raw events
-triage: {'health': 271, 'maybe': 238, 'no': 4, 'cached': 658} -> LLM queue 509
+saved 1629 raw events
+triage: {'health': 320, 'maybe': 305, 'no': 547, 'cached': 0} -> LLM queue 625
 tavily key: yes
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Breathe. Heat. Plunge. Reset.
+  skip [health] Community Healing Circle: Standing with AAPI
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] TechWalk | Chicago, 12/13
+  llm quota hit on gemini-3.5-flash-lite
   skip [maybe] Equinox x Corgi: Founders Run Club
   KEEP [maybe] Longevity Miami: Bring a Dish, Share Its Story
   skip [maybe] [Vibe Coded] Creator Hackathon: Build Your Business
