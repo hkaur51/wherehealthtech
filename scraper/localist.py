@@ -8,6 +8,10 @@ from .common import get, record, strip_html, over_time
 HEALTH = re.compile(r"\b(health|healthcare|medic\w*|clinic\w*|hospital|patient\w*|biotech\w*|pharma\w*|"
                     r"digital health|medtech|life sciences?|nurs\w+|public health|epidemiolog\w*|"
                     r"genomic\w*|drug|therap\w+|biomedical|neuro\w*|cardi\w+|oncolog\w*|radiolog\w*|imaging|grand rounds|morning report|physician|surg\w+|dental|mental health)\b", re.I)
+# ...and only the ones about tech, innovation or building (not internal grand rounds, art or CME).
+TECH = re.compile(r"\b(AI|artificial intelligence|machine learning|digital|tech\w*|innovat\w+|startup\w*|"
+                  r"entrepreneur\w*|venture|founder\w*|data science|software|device\w*|robot\w*|"
+                  r"hackathon|pitch|commerciali[sz]\w+|accelerator|industry)\b")
 
 
 def scrape(cfg):
@@ -32,7 +36,8 @@ def scrape(cfg):
                 for k in ("event_types", "event_topic", "event_audience", "departments"):
                     tags += [x.get("name", "") for x in fil.get(k, []) if isinstance(x, dict)]
                 desc = strip_html(e.get("description") or e.get("description_text") or "")
-                if not feed.get("all_health") and not HEALTH.search(e["title"] + " " + desc[:1500] + " " + " ".join(tags)):
+                blob = e["title"] + " " + desc[:1500] + " " + " ".join(tags)
+                if not (HEALTH.search(blob) and TECH.search(blob)):
                     continue
                 out.append(record(
                     source="localist", source_id=f"{host}:{e.get('id')}:{start[:10]}",

@@ -329,8 +329,7 @@
    "name": "Weill Cornell Medicine",
    "site_city": "New York City",
    "town": "New York",
-   "region": "NY",
-   "all_health": true
+   "region": "NY"
   },
   {
    "host": "calendar.utexas.edu",
