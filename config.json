@@ -304,13 +304,6 @@
    "region": "MA"
   },
   {
-   "host": "calendar.harvard.edu",
-   "name": "Harvard",
-   "site_city": "Boston",
-   "town": "Cambridge",
-   "region": "MA"
-  },
-  {
    "host": "calendar.northeastern.edu",
    "name": "Northeastern",
    "site_city": "Boston",
@@ -325,34 +318,6 @@
    "region": "CA"
   },
   {
-   "host": "events.berkeley.edu",
-   "name": "UC Berkeley",
-   "site_city": "San Francisco Bay Area",
-   "town": "Berkeley",
-   "region": "CA"
-  },
-  {
-   "host": "events.ucsf.edu",
-   "name": "UCSF",
-   "site_city": "San Francisco Bay Area",
-   "town": "San Francisco",
-   "region": "CA"
-  },
-  {
-   "host": "events.columbia.edu",
-   "name": "Columbia",
-   "site_city": "New York City",
-   "town": "New York",
-   "region": "NY"
-  },
-  {
-   "host": "events.nyu.edu",
-   "name": "NYU",
-   "site_city": "New York City",
-   "town": "New York",
-   "region": "NY"
-  },
-  {
    "host": "events.cornell.edu",
    "name": "Cornell",
    "site_city": "New York City",
@@ -364,49 +329,8 @@
    "name": "Weill Cornell Medicine",
    "site_city": "New York City",
    "town": "New York",
-   "region": "NY"
-  },
-  {
-   "host": "events.usc.edu",
-   "name": "USC",
-   "site_city": "Los Angeles",
-   "town": "Los Angeles",
-   "region": "CA"
-  },
-  {
-   "host": "events.ucla.edu",
-   "name": "UCLA",
-   "site_city": "Los Angeles",
-   "town": "Los Angeles",
-   "region": "CA"
-  },
-  {
-   "host": "events.ucsd.edu",
-   "name": "UC San Diego",
-   "site_city": "San Diego",
-   "town": "La Jolla",
-   "region": "CA"
-  },
-  {
-   "host": "calendar.emory.edu",
-   "name": "Emory",
-   "site_city": "Atlanta",
-   "town": "Atlanta",
-   "region": "GA"
-  },
-  {
-   "host": "events.uchicago.edu",
-   "name": "UChicago",
-   "site_city": "Chicago",
-   "town": "Chicago",
-   "region": "IL"
-  },
-  {
-   "host": "events.northwestern.edu",
-   "name": "Northwestern",
-   "site_city": "Chicago",
-   "town": "Chicago",
-   "region": "IL"
+   "region": "NY",
+   "all_health": true
   },
   {
    "host": "calendar.utexas.edu",
@@ -416,53 +340,11 @@
    "region": "TX"
   },
   {
-   "host": "events.vanderbilt.edu",
-   "name": "Vanderbilt",
-   "site_city": "Nashville",
-   "town": "Nashville",
-   "region": "TN"
-  },
-  {
-   "host": "events.upenn.edu",
-   "name": "Penn",
-   "site_city": "Philadelphia",
-   "town": "Philadelphia",
-   "region": "PA"
-  },
-  {
-   "host": "events.georgetown.edu",
-   "name": "Georgetown",
-   "site_city": "Washington DC",
-   "town": "Washington",
-   "region": "DC"
-  },
-  {
    "host": "calendar.gwu.edu",
    "name": "George Washington University",
    "site_city": "Washington DC",
    "town": "Washington",
    "region": "DC"
-  },
-  {
-   "host": "events.rice.edu",
-   "name": "Rice",
-   "site_city": "Houston",
-   "town": "Houston",
-   "region": "TX"
-  },
-  {
-   "host": "calendar.miami.edu",
-   "name": "University of Miami",
-   "site_city": "Miami",
-   "town": "Miami",
-   "region": "FL"
-  },
-  {
-   "host": "events.cuanschutz.edu",
-   "name": "CU Anschutz",
-   "site_city": "Denver",
-   "town": "Aurora",
-   "region": "CO"
   }
  ],
  "meetup_queries": [

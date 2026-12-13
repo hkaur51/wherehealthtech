@@ -1,6 +1,13 @@
 """University / hospital calendars that run on Localist (a public JSON API: /api/2/events).
 Pulls the next ~60 days and lets the health filter decide what's relevant."""
+import re
 from .common import get, record, strip_html, over_time
+
+# University calendars are mostly art, history and sports. Keep only events that mention health,
+# so they don't use up the free AI budget (Dec 2026: 2,700 events in, a few dozen relevant).
+HEALTH = re.compile(r"\b(health|healthcare|medic\w*|clinic\w*|hospital|patient\w*|biotech\w*|pharma\w*|"
+                    r"digital health|medtech|life sciences?|nurs\w+|public health|epidemiolog\w*|"
+                    r"genomic\w*|drug|therap\w+|biomedical|physician|surg\w+|dental|mental health)\b", re.I)
 
 
 def scrape(cfg):
@@ -24,6 +31,9 @@ def scrape(cfg):
                 fil = e.get("filters") or {}
                 for k in ("event_types", "event_topic", "event_audience", "departments"):
                     tags += [x.get("name", "") for x in fil.get(k, []) if isinstance(x, dict)]
+                desc = strip_html(e.get("description") or e.get("description_text") or "")
+                if not feed.get("all_health") and not HEALTH.search(e["title"] + " " + desc[:1500] + " " + " ".join(tags)):
+                    continue
                 out.append(record(
                     source="localist", source_id=f"{host}:{e.get('id')}:{start[:10]}",
                     url=e.get("localist_url") or e.get("url") or "", title=strip_html(e["title"]),

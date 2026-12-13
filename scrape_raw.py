@@ -36,7 +36,11 @@ def main():
     pick = sys.argv[1:] or list(SOURCES)
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     rows = []
-    from scraper.common import DEADLINE
+    from scraper.common import DEADLINE, load_jsonl
+    try:
+        previous = load_jsonl("data/raw/latest.jsonl")
+    except FileNotFoundError:
+        previous = []
     import time
     for name in pick:
         DEADLINE[name] = time.time() + 60 * cfg.get("time_budget_minutes", {}).get(name, 15)
@@ -47,6 +51,12 @@ def main():
             print(f"  !! {name} failed: {e}"); got = []
         for r in got:
             r["scraped_at"] = now
+        if not got:
+            # A site that blocks us for a day shouldn't wipe its events off the website:
+            # keep yesterday's still-upcoming events from that source.
+            got = [r for r in previous if r["source"] == name and (r.get("start") or "")[:10] >= now[:10]]
+            if got:
+                print(f"   {name} gave nothing today; keeping {len(got)} upcoming events from the last run")
         rows += got
         print(f"   {len(got)} events from {name}")
     if not rows:
