@@ -1098,7 +1098,7 @@ addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
 const allById={};for(const e of EV)allById[evId(e)]=e;
-const PICKS0={"ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true}, "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"}, "healthcare-shares-vc-conference-2027-01-28": {"starter": true}, "healthtech-summit-2027-2027-01-13": {"starter": true}, "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true}, "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true}, "vive-2027-2027-03-14": {"starter": true}};const SUBMIT_URL="";
+const PICKS0={"ai-x-health-pitch-night-by-treehub-and-r-2027-01-13": {"starter": true}, "ai-x-venture-nyc-founders-investors-mixe-2026-12-14": {"at": "2026-12-13"}, "healthcare-shares-vc-conference-2027-01-28": {"starter": true}, "healthtech-summit-2027-2027-01-13": {"starter": true}, "state-of-clinical-ai-2027-launch-jpm-hai-2027-01-13": {"starter": true}, "the-next-phase-of-ai-adoption-governance-2026-12-16": {"starter": true}, "vive-2027-2027-03-14": {"starter": true}};const SUBMIT_URL="https://script.google.com/macros/s/AKfycbwarHjNtadNxANObG_Y_w9PDyVXDawCJGyaM8jb-SZ0DDdbHKOfgGil50z-yDdQPJpfgg/exec";
 let picks={...PICKS0},isAdmin=false;
 const SHP=[
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,

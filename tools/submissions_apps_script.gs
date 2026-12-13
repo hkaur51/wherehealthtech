@@ -1,3 +1,4 @@
+/** @OnlyCurrentDoc */
 /**
  * wherehealthtech.com: save event submissions into this Google Sheet.
  * Setup (once): Extensions > Apps Script, paste this, Save, then
