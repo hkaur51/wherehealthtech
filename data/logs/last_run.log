@@ -1,4 +1,4 @@
-run 2026-12-13T07:14:05Z
+run 2026-12-13T09:08:41Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +38
@@ -12,8 +12,8 @@ run 2026-12-13T07:14:05Z
   luma nyc          city feed       +37
   luma sf           health          +50
   luma sf           healthcare      +27
-  luma sf           healthtech      +12
-  luma sf           medtech         +12
+  luma sf           healthtech      +11
+  luma sf           medtech         +13
   luma sf           biotech         +11
   luma sf           life sciences   +12
   luma sf           clinical        +28
@@ -22,3 +22,131 @@ run 2026-12-13T07:14:05Z
   luma sf           city feed       +38
   luma boston       health          +50
   luma boston       healthcare      +4
+  luma boston       healthtech      +14
+  luma boston       medtech         +0
+  luma boston       biotech         +2
+  luma boston       life sciences   +21
+  luma boston       clinical        +1
+  luma boston       medicine        +0
+  luma boston       pharma          +0
+  luma boston       city feed       +12
+  luma la           health          +50
+  luma la           healthcare      +34
+  luma la           healthtech      +3
+  luma la           medtech         +1
+  luma la           biotech         +0
+  luma la           life sciences   +40
+  luma la           clinical        +7
+  luma la           medicine        +12
+  luma la           pharma          +0
+  luma la           city feed       +22
+  luma sd           health          +33
+  luma sd           healthcare      +1
+  luma sd           healthtech      +2
+  luma sd           medtech         +0
+  luma sd           biotech         +4
+  luma sd           life sciences   +11
+  luma sd           clinical        +3
+  luma sd           medicine        +0
+  luma sd           pharma          +0
+  luma sd           city feed       +7
+  luma chicago      health          +36
+  luma chicago      healthcare      +2
+  luma chicago      healthtech      +35
+  luma chicago      medtech         +0
+  luma chicago      biotech         +1
+  luma chicago      life sciences   +32
+  luma chicago      clinical        +4
+  luma chicago      medicine        +0
+  luma chicago      pharma          +0
+  luma chicago      city feed       +21
+  luma austin       health          +30
+  luma austin       healthcare      +2
+  luma austin       healthtech      +6
+  luma austin       medtech         +0
+  luma austin       biotech         +0
+  luma austin       life sciences   +38
+  luma austin       clinical        +1
+  luma austin       medicine        +0
+  luma austin       pharma          +0
+  luma austin       city feed       +11
+  luma atlanta      health          +32
+  luma atlanta      healthcare      +2
+  luma atlanta      healthtech      +1
+  luma atlanta      medtech         +0
+  luma atlanta      biotech         +1
+  luma atlanta      life sciences   +14
+  luma atlanta      clinical        +1
+  luma atlanta      medicine        +0
+  luma atlanta      pharma          +0
+  luma atlanta      city feed       +8
+  luma las-vegas    health          +50
+  luma las-vegas    healthcare      +2
+  luma las-vegas    healthtech      +6
+  luma las-vegas    medtech         +0
+  luma las-vegas    biotech         +0
+  luma las-vegas    life sciences   +7
+  luma las-vegas    clinical        +1
+  luma las-vegas    medicine        +0
+  luma las-vegas    pharma          +0
+  luma las-vegas    city feed       +7
+  luma dc           health          +38
+  luma dc           healthcare      +1
+  luma dc           healthtech      +5
+  luma dc           medtech         +0
+  luma dc           biotech         +1
+  luma dc           life sciences   +48
+  luma dc           clinical        +0
+  luma dc           medicine        +0
+  luma dc           pharma          +1
+  luma dc           city feed       +13
+  luma philadelphia health          +32
+  luma philadelphia healthcare      +4
+  luma philadelphia healthtech      +1
+  luma philadelphia medtech         +0
+  luma philadelphia biotech         +1
+  luma philadelphia life sciences   +23
+  luma philadelphia clinical        +0
+  luma philadelphia medicine        +0
+  luma philadelphia pharma          +0
+  luma philadelphia city feed       +16
+  luma seattle      health          +45
+  luma seattle      healthcare      +1
+  luma seattle      healthtech      +25
+  luma seattle      medtech         +0
+  luma seattle      biotech         +1
+  luma seattle      life sciences   +25
+  luma seattle      clinical        +1
+  luma seattle      medicine        +0
+  luma seattle      pharma          +0
+  luma seattle      city feed       +8
+  luma miami        health          +50
+  luma miami        healthcare      +8
+  luma miami        healthtech      +8
+  luma miami        medtech         +0
+  luma miami        biotech         +0
+  luma miami        life sciences   +19
+  luma miami        clinical        +0
+  luma miami        medicine        +0
+  luma miami        pharma          +0
+  luma miami        city feed       +12
+  luma denver       health          +14
+  luma denver       healthcare      +1
+  luma denver       healthtech      +0
+  luma denver       medtech         +0
+  luma denver       biotech         +0
+  luma denver       life sciences   +11
+  luma denver       clinical        +0
+  luma denver       medicine        +1
+  luma denver       pharma          +0
+  luma denver       city feed       +11
+  luma houston      health          +34
+  luma houston      healthcare      +0
+  luma houston      healthtech      +3
+  luma houston      medtech         +0
+  luma houston      biotech         +1
+  luma houston      life sciences   +31
+  luma houston      clinical        +1
+  luma houston      medicine        +0
+  luma houston      pharma          +0
+  luma houston      city feed       +5
