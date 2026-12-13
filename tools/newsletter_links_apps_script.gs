@@ -1,7 +1,7 @@
 /**
  * wherehealthtech — newsletter event links (runs inside harsimrat5151@gmail.com, free).
  * Reads event newsletters from the last 21 days and returns the event links they contain
- * as JSON. The daily GitHub job calls this web app's URL (config.json "newsletter_url").
+ * as JSON. The daily GitHub job calls this web app's URL (kept in the private GitHub secret NEWSLETTER_URL).
  * Only links are shared, never email text. Deploy: Web app, execute as Me, access Anyone.
  */
 var QUERY = 'newer_than:21d (label:event-newsletters OR from:nycb2b@mail.beehiiv.com ' +

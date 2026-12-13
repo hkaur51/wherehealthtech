@@ -62,24 +62,44 @@ def search_links(cfg):
 
 
 def newsletter_links(cfg):
-    url = cfg.get("newsletter_url")
+    url = os.getenv("NEWSLETTER_URL")  # private GitHub secret, never in the repo
     if not url:
         return []
     d = get(url, None, as_json=True, pause=0.2)
     return [(l["url"], f"newsletter:{l.get('from','')}") for l in (d or {}).get("links", []) if l.get("url")]
 
 
+def resolve_all(links):
+    """Resolve newsletter redirects in parallel; remember answers so each link is followed once."""
+    from concurrent.futures import ThreadPoolExecutor
+    try:
+        memo = json.load(open(f"{CACHE}/resolved.json"))
+    except (FileNotFoundError, ValueError):
+        memo = {}
+    todo = [u for u, how in links if how.startswith("newsletter:") and u not in memo]
+    with ThreadPoolExecutor(8) as ex:
+        for u, r in zip(todo, ex.map(resolve, todo)):
+            memo[u] = r
+    if len(memo) > 5000:
+        memo = dict(list(memo.items())[-5000:])
+    json.dump(memo, open(f"{CACHE}/resolved.json", "w"))
+    out = []
+    for u, how in links:
+        if how.startswith("newsletter:"):
+            u = memo.get(u, u)
+            if not EVENTISH.search(u):
+                continue
+        out.append((u, how))
+    return out
+
+
 def scrape(cfg):
     out, seen = [], set()
-    links = newsletter_links(cfg) + search_links(cfg)
+    links = resolve_all(newsletter_links(cfg)) + search_links(cfg)
     print(f"  discover: {len(links)} candidate links")
     for url, how in links:
         if over_time("discover"):
             print("  discover: time budget used"); break
-        if how.startswith("newsletter:"):
-            url = resolve(url)
-            if not EVENTISH.search(url):
-                continue
         url = url.split("#")[0]
         if not url.startswith("https://") or SKIP.search(url) or url in seen:
             continue
