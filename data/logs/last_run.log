@@ -1,7 +1,7 @@
 run 2026-12-13T16:16:11Z
 == luma
   luma nyc          health          +50
-  luma nyc          healthcare      +38
+  luma nyc          healthcare      +39
   luma nyc          healthtech      +13
   luma nyc          medtech         +0
   luma nyc          biotech         +4
@@ -249,14 +249,51 @@ saved 1628 raw events
 triage: {'health': 271, 'maybe': 238, 'no': 4, 'cached': 658} -> LLM queue 509
 tavily key: yes
   skip [maybe] Equinox x Corgi: Founders Run Club
+  KEEP [maybe] Longevity Miami: Bring a Dish, Share Its Story
   skip [maybe] [Vibe Coded] Creator Hackathon: Build Your Business
   skip [maybe] Creative Builders x Design Engineering Assembly
   skip [maybe] NYC Startup Happy Hour
+  KEEP [health] Anew Holiday Party & Fall 2026 Cohort Showcase
   skip [maybe] Your own AI Agent in ~400 lines of Ruby
+  KEEP [health] BEYOND THE CHECK:THE EVOLVING ROLE OF ANGELS IN HEALTH & BIO
+  KEEP [health] 💰Beyond the Check: The Evolving Role of Angels in Health & B
+  skip [maybe] TechWalk | Boston, 12/15
   skip [maybe] OpenAI x Lattice Partners | Using AI to Do More With Less fo
+  KEEP [health] Cofound or Go Solo? Cofounder Clinic with Anthony Rose & Dav
+  skip [maybe] CIFS Crypto × AI Workshop ft. Head of DeFi @ BNB Chain
   KEEP [maybe] AI-Native Companies: Rethinking How Startups Get Built
+  skip [maybe] The Limits of AI: Where Should We Draw The Line?
+  skip [maybe] Defense Tech DC 022
+  KEEP [health] Session Two | The Mental Game: What Elite Athletes and High 
+  KEEP [health] AI Paper Club
   skip [maybe] Field Notes: Corraling Your Agents
+  skip [maybe] LA FRENCH TECH NEW YORK END OF YEAR PARTY!
+  skip [maybe] Is Software Dead? (Group Discussion)
+  skip [maybe] HC <> Operating Room: Bring Your Right Hand
+  skip [maybe] Cyberdeck Lab
+  skip [maybe] Agent Loop - Agent Fair
+  skip [maybe] Founders Campfire
+  KEEP [maybe] An Evening with LiquidView at the JW Marriott Houston Downto
+  skip [maybe] M31 Capital x Reign present: Heretical Science Speaker Serie
+  KEEP [health] Chicago Executive Dinner: Leveraging AI Agents
   skip [maybe] AI Agents Seattle December
+  KEEP [health] Physical AI Deployers Night: How CVCs Invest and Partner in 
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Frontier Research Club #34 | AI x Bio (dinner + research dis
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Daytona AI Researchers - Stanford, December 2026
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Myofascial Mobility: Open Class
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Voice AI Night with G2, Bluejay, & Obvious Ventures
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Intro to AI: Learn AI Basics for Everyday Tasks
+  llm quota hit on gemini-3.5-flash-lite
   skip [maybe] AI Native Holiday Social with MongoDB x Temporal x Persona
   skip [maybe] Holiday.exe: AI Agents + Trivia Night (gifts on us!)
   skip [maybe] AI 2027 Predictions
