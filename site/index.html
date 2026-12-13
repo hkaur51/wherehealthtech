@@ -669,6 +669,11 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
  .panel.open{visibility:visible;transition:transform .45s cubic-bezier(.32,.72,0,1),visibility 0s!important}
  #pl,#sf{-webkit-overflow-scrolling:touch;touch-action:pan-y}
 }
+
+.lipre{display:flex;align-items:center;border:1px solid rgba(19,21,23,.14);border-radius:10px;background:#fff;overflow:hidden}
+.lipre:focus-within{border-color:#131517}
+.lip{padding:10px 0 10px 12px;font:400 15px var(--luma);color:#737577;white-space:nowrap}
+.gform .lipre input{border:0!important;border-radius:0!important;padding-left:2px!important;outline:none}
 </style>
 </head>
 <body>
@@ -1082,7 +1087,7 @@ function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wt
      ${mineS?`<p class="gdone">&#10003; You're going</p>`:`<button type="button" class="igo" data-igo="${esc(id)}">I'm going</button>`}
      <p class="gcount">${rs.n?`${rs.n} going${roleTxt?` · ${esc(roleTxt)}`:""}`:"Be the first to say you're going"}</p>
      <form class="gform" data-gform="${esc(id)}" hidden novalidate>
-       <label>Your LinkedIn<input type="url" name="li" placeholder="https://www.linkedin.com/in/…" inputmode="url" autocomplete="url"></label>
+       <label>Your LinkedIn<span class="lipre"><span class="lip">linkedin.com/in/</span><input type="text" name="li" placeholder="your-username" autocapitalize="off" autocorrect="off" spellcheck="false"></span></label>
        <label>Who are you?<select name="role" required><option value="" selected disabled>Choose one</option>${GROLES.map(r=>`<option>${r}</option>`).join("")}</select></label>
        <button type="submit" class="gsave">Count me in</button><p class="gmsg" aria-live="polite"></p>
      </form></section>`;
@@ -1114,7 +1119,10 @@ let curDetail=null;
 pl.addEventListener("click",ev=>{const b=ev.target.closest("[data-igo]");if(!b)return;
   const f=pl.querySelector(`[data-gform="${CSS.escape(b.dataset.igo)}"]`);if(f){f.hidden=false;b.hidden=true;f.querySelector("input").focus()}});
 pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]");if(!f)return;ev.preventDefault();
-  const id=f.dataset.gform,li=f.li.value.trim(),role=f.role.value,msg=f.querySelector(".gmsg");
+  const id=f.dataset.gform,role=f.role.value,msg=f.querySelector(".gmsg");
+  let u=f.li.value.trim();const m=u.match(/linkedin\.com\/(?:in|pub)\/([^/?#\s]+)/i);if(m)u=m[1];u=u.replace(/^@/,"").replace(/[/?#].*$/,"");
+  if(u&&!/^[A-Za-z0-9\-_%.]{2,100}$/.test(u)){msg.textContent="That doesn't look like a LinkedIn username.";return}
+  const li=u?"https://www.linkedin.com/in/"+u:"";
   if(!role){msg.textContent="Pick who you are.";return}
   if(li&&!/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)){msg.textContent="Paste your LinkedIn profile link (https://www.linkedin.com/in/…).";return}
   const e=curList.find(x=>evId(x)===id);msg.textContent="Saving…";
