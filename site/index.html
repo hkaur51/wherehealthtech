@@ -512,6 +512,16 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .pf figcaption{background:none!important;border:0!important;padding:0!important;border-radius:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;font:500 12px/1 var(--luma)!important;color:#737577!important;margin:0 0 10px!important}
 .pf:hover figcaption{color:#163eff!important;background:none!important}
 @media (max-width:700px){.pf figcaption{font-size:10px!important;margin-bottom:6px!important}}
+
+/* ---- v24: equal columns for the people row ---- */
+.prow{display:flex!important;justify-content:space-between!important;gap:0!important;padding-left:clamp(8px,1.5vw,24px)!important;padding-right:clamp(8px,1.5vw,24px)!important;overflow:visible!important}
+.pf{flex:1 1 0!important;min-width:0}
+.pf .fig{max-width:88%;object-fit:contain;object-position:bottom center}
+.pf figcaption{width:100%;text-align:center;white-space:normal!important;line-height:1.2!important}
+
+/* ---- v25: byline in the top-right corner, beside Simrat's calendar ---- */
+.byline{position:absolute!important;top:max(26px,env(safe-area-inset-top));right:calc(max(18px,env(safe-area-inset-right)) + 130px);margin:0!important;z-index:3}
+@media (max-width:600px){.byline{top:auto!important;right:auto!important;left:50%;transform:translateX(-50%);top:14px!important;right:auto!important;left:16px;transform:none}.byline .bytext{font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -978,7 +988,7 @@ addEventListener("hashchange",fromHash);
 
 
 function syncPF(){document.querySelectorAll(".pf").forEach(f=>{const im=f.querySelector("img");f.style.display="";f.style.display=im&&getComputedStyle(im).display==="none"?"none":"";
- const c=f.querySelector("figcaption");if(!c)return;c.style.transform="";const r=c.getBoundingClientRect(),W=innerWidth;let dx=0;if(r.left<10)dx=10-r.left;else if(r.right>W-10)dx=W-10-r.right;if(dx)c.style.transform=`translateX(${dx}px)`})}
+ const c=f.querySelector("figcaption");if(!c)return;c.style.transform="";const r=c.getBoundingClientRect(),W=innerWidth;let dx=0;if(dx)c.style.transform=`translateX(${dx}px)`})}
 addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
