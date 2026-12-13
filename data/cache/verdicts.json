@@ -2114,14 +2114,17 @@
   "researched": []
  },
  "luma:evt-GMP56Qy9QChgC1O": {
-  "fp": "9f59b4f5645c",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Host Chris Cloud works in general startups and venture",
+   "Description mentions general tech incubators and accelerators without health or life sciences focus"
   ],
-  "triage": "no"
+  "fp": "efd003cac1b7",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-jCY6EiQs96fUooW": {
   "fp": "ca849f83df57",
@@ -3951,14 +3954,14 @@
   "triage": "no"
  },
  "luma:evt-yd0PPh4wHZy2ySQ": {
-  "fp": "2cdea551e329",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
-  "evidence": [
-   "no health or adjacent signal"
-  ],
-  "triage": "no"
+  "evidence": [],
+  "fp": "4e7a5be440a3",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-FABHmi2DVoB2VlI": {
   "fp": "f5fa6fa69f4f",
@@ -4251,14 +4254,16 @@
   "triage": "no"
  },
  "luma:evt-hBEje1GGX4GXj01": {
-  "fp": "3a0e80539ef1",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event is a social sound bowl meditation and journaling gathering with no healthcare, health tech, or life sciences focus or participants."
   ],
-  "triage": "no"
+  "fp": "4fda68e3d311",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-04oWsvdVaO1lvwC": {
   "fp": "7722ba3cc77e",
@@ -4311,14 +4316,16 @@
   "triage": "no"
  },
  "luma:evt-KDeIjbJ8kIiB5Xy": {
-  "fp": "a2559611e4f9",
   "relevant": false,
   "category": "none",
+  "confidence": 0.9,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event is a general meetup about science and community maker spaces with no specific healthcare, health tech, or life sciences focus or confirmed participants from those fields."
   ],
-  "triage": "no"
+  "fp": "85f0aac48710",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-9bQJvBnMYr89DRn": {
   "fp": "ffb420e15a57",
@@ -4391,14 +4398,14 @@
   "triage": "no"
  },
  "luma:evt-EmvQLt7bVqueS9D": {
-  "fp": "9ec06eaeadcc",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
-  "evidence": [
-   "no health or adjacent signal"
-  ],
-  "triage": "no"
+  "evidence": [],
+  "fp": "03e91473b211",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-MGUXaGzBy0m3eAm": {
   "fp": "c7522e186eea",
@@ -4981,14 +4988,18 @@
   "triage": "no"
  },
  "luma:evt-w5B9p6VnTizlaWo": {
-  "fp": "409b821ca34b",
-  "relevant": false,
-  "category": "none",
-  "why_go": "",
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with DC's innovators in health, aging, and longevity while learning how to navigate government markets from system gatekeepers. Ideal for founders and business leaders targeting state and national health systems.",
   "evidence": [
-   "no health or adjacent signal"
+   "Event focuses on health, aging, IDD, and longevity spaces",
+   "Panel of gatekeepers discussing systems to manage innovation projects in state and national government",
+   "Host: Michael Hughes"
   ],
-  "triage": "no"
+  "fp": "27c16bb57807",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-IhwNP588nITB5Fs": {
   "relevant": true,
@@ -5243,14 +5254,19 @@
   "triage": "no"
  },
  "luma:evt-q6bA1jMvs93U2cO": {
-  "fp": "589e70897772",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event is a general horror, science fiction, and fantasy book club with no stated connection to health, health tech, or life sciences.",
+   "Host Chanthal H has no verified connection to healthcare or life sciences based on the provided evidence."
   ],
-  "triage": "no"
+  "fp": "1c3c8847f1fa",
+  "triage": "maybe",
+  "researched": [
+   "Chanthal H"
+  ]
  },
  "luma:evt-sY4BnzWIpvQAEPd": {
   "fp": "2538549dc64b",
@@ -6173,14 +6189,14 @@
   "triage": "no"
  },
  "luma:evt-lWNFpMcn397ljDx": {
-  "fp": "0f333eade5ca",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
-  "evidence": [
-   "no health or adjacent signal"
-  ],
-  "triage": "no"
+  "evidence": [],
+  "fp": "dfa1055ce6dd",
+  "triage": "maybe",
+  "researched": []
  },
  "luma:evt-gaUViD4QaNPxJrF": {
   "fp": "13c5c04985d0",
@@ -6586,14 +6602,20 @@
   "triage": "no"
  },
  "luma:evt-nM1dkuSGMM6snvZ": {
-  "fp": "bc0f0589dc0f",
-  "relevant": false,
-  "category": "none",
-  "why_go": "",
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Founders, investors, and health enthusiasts can explore non-invasive wellness technologies like NanoVi and PEMF mats, and hear Hadley Henriette, Founder and CEO of BioBliss, discuss the Cell Danger Response framework. It is ideal for professionals interested in longevity, stress physiology, and applied health tech tools.",
   "evidence": [
-   "no health or adjacent signal"
+   "Organizer Longevity Cities focuses on longevity",
+   "Speaker Hadley Henriette is Founder and CEO of BioBliss",
+   "Host Anuradha Pahalajani is a women's health and sports venture capital founding general partner",
+   "Host Ilhui Hdez is a bioengineer and entrepreneur",
+   "Event features health and wellness tech demonstrations including NanoVi, Molecular Hydrogen, and PEMF mats"
   ],
-  "triage": "no"
+  "fp": "9c33e654fe97",
+  "triage": "health",
+  "researched": []
  },
  "luma:evt-OcIJViPdhANNrYL": {
   "fp": "5a033485875b",
@@ -7769,24 +7791,34 @@
   "triage": "no"
  },
  "luma:evt-UrIvHMeS6iLIZlL": {
-  "fp": "c4a278c69c5d",
   "relevant": false,
   "category": "none",
+  "confidence": 0.95,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event focuses on funeral home operations and labor shortages, which is outside healthcare, health tech, and life sciences.",
+   "Host Michelle Munoz works in funeral home operations and embedded finance (RitePath)."
   ],
-  "triage": "no"
+  "fp": "5fa9e55e8ef5",
+  "triage": "maybe",
+  "researched": [
+   "Michelle Munoz"
+  ]
  },
  "luma:evt-TCNTYdi1fA3UiMW": {
-  "fp": "1dc24a347058",
   "relevant": false,
   "category": "none",
+  "confidence": 1.0,
   "why_go": "",
   "evidence": [
-   "no health or adjacent signal"
+   "Event is an insurance executives dinner hosted by Notch (notch.cx, a B2B tech company for insurance operations, not Notch Therapeutics).",
+   "Topic is general insurance AI deployment and operations, with no healthcare, health tech, or life sciences focus in the description or host context."
   ],
-  "triage": "no"
+  "fp": "306ba64afcbd",
+  "triage": "maybe",
+  "researched": [
+   "Notch"
+  ]
  },
  "luma:evt-0QKgHC3ks29MF0B": {
   "fp": "414b16fb1bc6",
@@ -7839,10 +7871,11 @@
  "luma:evt-0PCjO8FscqBzCOq": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.1,
+  "confidence": 0.0,
   "why_go": "This event is a general fitness run club for founders and operators. It does not focus on healthcare or health tech topics.",
   "evidence": [
-   "Event description: 'Equinox x Corgi: Founders Run Club', a fitness and wellness community event for founders and operators."
+   "Event is a run club hosted by Corgi and Equinox for founders and operators.",
+   "No healthcare, health tech, or life sciences speakers or topics are mentioned."
   ],
   "fp": "04b52e1427dc",
   "triage": "maybe",
@@ -7855,7 +7888,7 @@
  "luma:evt-8zpchWztcLufdiz": {
   "relevant": false,
   "category": "none",
-  "confidence": 1.0,
+  "confidence": 0.0,
   "why_go": "",
   "evidence": [],
   "fp": "3cdfe811b89a",
@@ -8266,10 +8299,10 @@
   "relevant": false,
   "category": "none",
   "confidence": 1.0,
-  "why_go": "This is a general software engineering and sales networking event for Miter, a construction tech startup. It does not feature healthcare, health tech, or life sciences topics or hosts.",
+  "why_go": "",
   "evidence": [
-   "Event is an Eng x Sales happy hour hosted by Miter, an operating system for construction",
-   "Host Nick Carroll works in Product at Miter, which builds software for the construction industry"
+   "Event is a general engineering and sales startup happy hour hosted by Miter (construction software).",
+   "Web research for hosts Tiffany Hendel and Nick Carroll shows no confirmed connections to healthcare, health tech, or life sciences."
   ],
   "fp": "b7534a230097",
   "triage": "maybe",
@@ -8295,9 +8328,9 @@
   "relevant": false,
   "category": "none",
   "confidence": 0.9,
-  "why_go": "This event focuses on building AI agents in Ruby with general software engineer Drew. It suits software developers and Ruby programmers interested in AI implementation rather than healthcare or health tech.",
+  "why_go": "This event focuses on building AI coding agents in Ruby with speaker Drew. It suits software engineers interested in general programming and language implementation.",
   "evidence": [
-   "Organizer speaker Drew does not have confirmed health tech industry or research connections in the provided evidence"
+   "Organizer/speaker Drew has no confirmed healthcare, healthtech, or life sciences role in the provided evidence."
   ],
   "fp": "1637578163be",
   "triage": "maybe",
@@ -8386,12 +8419,13 @@
   "relevant": true,
   "category": "healthtech",
   "confidence": 0.85,
-  "why_go": "Hear from venture studio leaders like Misfit Labs' Kyle Carriedo on building AI-native startups with lean teams. Ideal for founders and investors scaling early-stage ventures in healthtech and tech sectors.",
+  "why_go": "Hear from Misfit Labs managing partner Kyle Carriedo on scaling AI-native startups, leveraging his background in health-adjacent tech ventures. It suits founders, operators, and tech leaders looking to navigate early-stage capital and AI product development.",
   "evidence": [
-   "Misfit Labs is focused on Pre-Seed and Seed startups in Artificial Intelligence, Healthcare & Biotech, and SaaS & Enterprise.",
-   "Kyle Carriedo is a Managing Partner at Misfit Labs with experience in health-related tech ventures like LifeWallet."
+   "Host Misfit Labs focuses on AI, Healthcare & Biotech startups",
+   "Speaker Kyle Carriedo has experience at Synnova Health and LifeWallet",
+   "The LAB Miami frequently hosts healthtech and innovation events"
   ],
-  "fp": "48efbab52af4",
+  "fp": "c666426455b8",
   "triage": "maybe",
   "researched": [
    "Misfit Labs",
@@ -8443,12 +8477,9 @@
  "luma:evt-ywUKK515Zp6hCY3": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.9,
-  "why_go": "This event focuses on software engineering workflows, agentic coding verification, and production tooling. It is suited for software developers and tech builders rather than healthcare or life sciences professionals.",
-  "evidence": [
-   "Event topic is about coding agents, formal verification, and property-based testing.",
-   "Organized by Ambrook and Niteshift with speakers from Datadog and Ambrook focusing on software infrastructure."
-  ],
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
   "fp": "bcbd3ade1b3b",
   "triage": "maybe",
   "researched": [
@@ -8528,9 +8559,11 @@
  "luma:evt-mE8WwvYaEA80OTO": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.0,
-  "why_go": "",
-  "evidence": [],
+  "confidence": 0.95,
+  "why_go": "This event focuses on general AI coding agents, software development lifecycles, and data context layers for engineers. It is suited for software developers and engineering leaders rather than healthcare or life sciences professionals.",
+  "evidence": [
+   "Event topic: AI coding agents and software engineering workflows with speakers from Port.ai and MotherDuck"
+  ],
   "fp": "78846c40a94f",
   "triage": "maybe",
   "researched": [
@@ -8626,11 +8659,8 @@
   "relevant": false,
   "category": "none",
   "confidence": 0.1,
-  "why_go": "This is a general AI and tech holiday social event hosted by MongoDB, Temporal, and Persona. It is suited for software engineers and AI developers looking to network, but it lacks a specific healthcare, healthtech, or life sciences focus in its programming or speaker lineup.",
-  "evidence": [
-   "Event is a general holiday social for AI native engineers and builders hosted by MongoDB, Temporal, and Persona.",
-   "No specific health tech or life sciences topics, speakers, or sessions are mentioned in the description."
-  ],
+  "why_go": "",
+  "evidence": [],
   "fp": "5d5e3efaa28e",
   "triage": "maybe",
   "researched": [
@@ -8812,11 +8842,8 @@
   "relevant": false,
   "category": "none",
   "confidence": 1.0,
-  "why_go": "This is a general software development and AI trivia meetup focused on Sanity and structured content tools. It is not relevant to healthcare, health tech, or life sciences professionals.",
-  "evidence": [
-   "Event is a holiday AI meetup for general developers hosted by Sanity and RenderATL",
-   "No healthcare, biotech, or health tech speakers, hosts, or topics are mentioned in the evidence"
-  ],
+  "why_go": "",
+  "evidence": [],
   "fp": "f94e8ddc9d73",
   "triage": "maybe",
   "researched": [
@@ -8865,12 +8892,16 @@
  "luma:evt-IxTy60RhoNBzn5w": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.9,
+  "confidence": 0.1,
   "why_go": "",
   "evidence": [],
   "fp": "c2fb7490323f",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Federico Ulfo",
+   "Ivo Galić",
+   "Andrew Hamilton"
+  ]
  },
  "luma:evt-S8IjSQlGCTL1w7J": {
   "relevant": true,
@@ -8888,15 +8919,21 @@
  "luma:evt-9cjfkMvE6dXWruK": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.95,
-  "why_go": "This event focuses on general AI applications and community building for women. It does not feature healthcare, health tech, or life sciences topics, speakers, or hosts.",
+  "confidence": 0.2,
+  "why_go": "This event focuses on general AI applications and networking for women tech professionals rather than healthcare, health tech, or life sciences.",
   "evidence": [
-   "Event is 'Women Applying AI Live - Denver Metro Hub Launch!'",
-   "Panelists discuss AI for general business use, leadership, and consulting without a healthcare or life sciences focus."
+   "Event topic is general AI adoption and community building ('Women Applying AI Live - Denver Metro Hub Launch!')",
+   "Panelists and hosts work in general AI, tech consulting, and small business support rather than healthcare or life sciences"
   ],
   "fp": "d8c3b78d22d6",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Jasmine Glancy",
+   "Brandi Holten",
+   "Carrie Hunter",
+   "Brandi Holten",
+   "Carrie Hunter"
+  ]
  },
  "luma:evt-MiECAYOUCfCHhs0": {
   "relevant": true,
@@ -8954,12 +8991,14 @@
  "luma:evt-Ow4OvC88X9AGVKp": {
   "relevant": false,
   "category": "none",
-  "confidence": 1.0,
+  "confidence": 0.0,
   "why_go": "",
   "evidence": [],
   "fp": "4c2f17ed91ab",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Verci"
+  ]
  },
  "luma:evt-dQ96CFXtcBZymaE": {
   "relevant": false,
@@ -8977,20 +9016,26 @@
   "relevant": false,
   "category": "none",
   "confidence": 1.0,
-  "why_go": "",
+  "why_go": "This is a general creative storytelling and networking meetup for founders and creators in Chicago. It does not feature healthcare, health tech, or life sciences topics or participants.",
   "evidence": [
-   "Event description and host details show no connection to healthcare, health tech, or life sciences."
+   "Event is a storytelling night for creatives and founders at Cafe Mustache in Chicago",
+   "Host Verci's linked web results do not tie to any healthcare, health tech, or life sciences organization or context"
   ],
   "fp": "2bf24ef8e0c0",
   "triage": "maybe",
-  "researched": []
+  "researched": [
+   "Verci"
+  ]
  },
  "luma:evt-TdkYGq3pzoAFvm9": {
   "relevant": false,
   "category": "none",
-  "confidence": 0.1,
-  "why_go": "",
-  "evidence": [],
+  "confidence": 0.9,
+  "why_go": "This event focuses on general B2B go-to-market strategies and founder-led sales. It does not feature healthcare, health tech, or life sciences topics, companies, or participants.",
+  "evidence": [
+   "Event description focuses on general B2B sales and GTM strategy",
+   "Host Raj Badarinath builds Hivekind.ai for complex B2B sales"
+  ],
   "fp": "bad1a148918f",
   "triage": "maybe",
   "researched": []
@@ -19501,6 +19546,232 @@
   "evidence": [],
   "fp": "b06bc44cdea0",
   "triage": "health",
+  "researched": []
+ },
+ "luma:evt-igOkKOHmmedwtlk": {
+  "fp": "51f9fd85cb26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jRPWzOdBsLCsib2": {
+  "fp": "022f5b84e5d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BmqB2iCpSeMqhv8": {
+  "fp": "57ef36c27a01",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-aWgkFt13tcTAJzr": {
+  "fp": "b812eb6ecf8c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-klNjLSu9xg3HYOI": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect over lunch with local mental health professionals and clinical leaders like Jenni Scharf of OCD Anxiety Centers and Ryan Chen of Newport Healthcare. It suits clinicians and mental health practitioners looking to network and discuss clinical topics in the Renton area.",
+  "evidence": [
+   "Event topic: mental health & related professionals clinical connection meeting",
+   "Host Jenni Scharf works at OCD Anxiety Centers",
+   "Host Ryan Chen works at Newport Healthcare",
+   "Host Daisy Surjo Vergara works at Ohana Behavioral Health",
+   "Host Julia Bailey works at Thira Health"
+  ],
+  "fp": "4a5d07ff7653",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-DChzfrwmzVD09e5": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c3a1fff92326",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-3npKsDBAW19GFnE": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with South Florida's health tech founders, clinicians, and operators at this monthly community happy hour co-hosted with Cycore. It suits local digital health builders and investors looking to network without formal pitches or panels.",
+  "evidence": [
+   "Event is Miami's monthly happy hour for healthcare and health tech founders, clinicians, operators, and investors",
+   "Co-hosted by Cycore, a cybersecurity and compliance partner for companies in health and life-sciences"
+  ],
+  "fp": "0f98f6275167",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-mXZSyBBW30nTHDP": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with local professionals and founders from the Denver health tech community at this holiday meetup. Suited for entrepreneurs, operators, and builders in the regional health technology space.",
+  "evidence": [
+   "Event title: Boulder Health Tech #25 - Holiday 2026 Party",
+   "Description mentions gathering the Health Tech community"
+  ],
+  "fp": "d0a347a143f2",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-CrOnkGhJ3NCS5vH": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0b41fd7b83b8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-XnqXjsAGViI4Asi": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "This holiday party is a social and networking event for general hardware engineers and enthusiasts. It suits hardware builders, designers, and startup founders interested in consumer products and robotics.",
+  "evidence": [
+   "Host Roberto Andaya has an interest in wearables, but the event is a general hardware holiday party at SharkNinja focused on consumer products and robotics."
+  ],
+  "fp": "3b2870f77e28",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-hPHB7EQ08l6R251": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.95,
+  "why_go": "Hear insights on AI in wellness presented by Baptist Health and explore startup innovations. Suited for founders, builders, and investors in the health tech and wellness space.",
+  "evidence": [
+   "Presented by Baptist Health & Notion",
+   "Evening of AI in Wellness",
+   "eMerge Americas accelerates advancements in AI, Finance, Health, and National Security"
+  ],
+  "fp": "aebe2bf9835f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-9GwsttDM5J5jec1": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "06270d359a4d",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-N5gvvyok1gjl9GV": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup community leads mixer in NYC",
+   "Hosts work at Corgi, MongoDB, and Base44 without a specific health, healthtech, or life sciences focus in the provided evidence"
+  ],
+  "fp": "26b4488d1a09",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-yPoAumfPGudE5UO": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4d34cb6d9718",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-eAjs4KoWKb2pwCp": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d94cf8ceec4e",
+  "triage": "maybe",
+  "researched": [
+   "Verci"
+  ]
+ },
+ "luma:evt-F6a549kEPX0i61i": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on AI and developer tools with enterprise engineering buyers from Auth0, Render, Replit, and Webflow. It is tailored for general tech startup founders rather than healthcare or life sciences professionals.",
+  "evidence": [
+   "Event is 'AI + DevTool Buyer Pitch Teardown @ Auth0'",
+   "Speakers include engineering leaders from Auth0, Render, Replit, and Webflow",
+   "No healthcare, healthtech, or life sciences companies or speakers mentioned"
+  ],
+  "fp": "b41093365b8f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-qDCzspK7d44GCxm": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f262e20f6a1f",
+  "triage": "maybe",
+  "researched": [
+   "Verci"
+  ]
+ },
+ "luma:evt-cSBiesq3I4p5SgJ": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders and investors focused on consumer health, longevity, and women's health. Suited for founders and investors looking to build relationships in the wellness and health-adjacent tech space through hosts Navneet Kaur of TechThrive Ventures and Shilpi Nayak.",
+  "evidence": [
+   "Host Navneet Kaur: Founder of TechThrive Ventures and FemTech India",
+   "Host TechThrive Ventures: SF-based venture capital platform investing in consumer health, wellness, longevity, and women's health"
+  ],
+  "fp": "befbbcebb306",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-cXXCBTUdy4bCONw": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "",
+  "evidence": [
+   "Event is a solstice celebration featuring experimental music, sound art, adaptogenic foods, and teas.",
+   "Organizer is Reforesters Wellness Classes & Ambient/ Electronic Events / Reforesters Laboratory.",
+   "No healthcare, health tech, biotech, pharma, or medtech topics, hosts, speakers, or investors are present in the evidence."
+  ],
+  "fp": "d7aea7e06bea",
+  "triage": "maybe",
   "researched": []
  }
 }
