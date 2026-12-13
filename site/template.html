@@ -634,6 +634,12 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
  .byline{z-index:2!important}
 }
 #sf .two{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important}#sf .two label{min-width:0}
+
+/* ---- v34: phones: the glass panel takes the full screen ---- */
+@media (max-width:600px){
+ .panel{top:0!important;left:0!important;right:0!important;bottom:0!important;width:100vw!important;height:100dvh!important;border-radius:0!important;border:0!important;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);transform:translateY(100%)!important}
+ .panel.open{transform:none!important}
+}
 </style>
 </head>
 <body>
