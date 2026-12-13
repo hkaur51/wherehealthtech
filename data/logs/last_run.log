@@ -1,4 +1,4 @@
-run 2026-12-13T17:08:58Z
+run 2026-12-13T17:23:40Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +37
@@ -60,7 +60,7 @@ run 2026-12-13T17:08:58Z
   luma chicago      medicine        +0
   luma chicago      pharma          +0
   luma chicago      city feed       +19
-  luma austin       health          +30
+  luma austin       health          +29
   luma austin       healthcare      +2
   luma austin       healthtech      +6
   luma austin       medtech         +0
@@ -110,23 +110,23 @@ run 2026-12-13T17:08:58Z
   luma philadelphia medicine        +0
   luma philadelphia pharma          +0
   luma philadelphia city feed       +16
-  luma seattle      health          +45
+  luma seattle      health          +41
   luma seattle      healthcare      +1
-  luma seattle      healthtech      +25
+  luma seattle      healthtech      +9
   luma seattle      medtech         +0
   luma seattle      biotech         +1
-  luma seattle      life sciences   +25
+  luma seattle      life sciences   +26
   luma seattle      clinical        +1
   luma seattle      medicine        +0
   luma seattle      pharma          +0
   luma seattle      city feed       +8
   luma miami        health          +50
-  luma miami        healthcare      +8
-  luma miami        healthtech      +8
+  luma miami        healthcare      +24
+  luma miami        healthtech      +6
   luma miami        medtech         +0
   luma miami        biotech         +0
   luma miami        life sciences   +19
-  luma miami        clinical        +0
+  luma miami        clinical        +1
   luma miami        medicine        +0
   luma miami        pharma          +0
   luma miami        city feed       +11
@@ -162,8 +162,8 @@ run 2026-12-13T17:08:58Z
   luma calendar cal-xqT08yu6UzgH9fx    +1
   luma calendar cal-MpA9GMz5jRaKeJn    +2
   luma calendar cal-ftCm1tx0EOoXGtb    +4
-  luma: 1374 descriptions reused, 63 fetched
-   1656 events from luma
+  luma: 1374 descriptions reused, 81 fetched
+   1651 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -265,7 +265,7 @@ run 2026-12-13T17:08:58Z
   localist events.stanford.edu          +500
   ! gave up on https://events.berkeley.edu/api/2/events: 404 Client Error: Not Found for url: https://events.berkeley.edu/api/2/events?days=60&pp=100&page=1
   localist events.berkeley.edu          +0
-  ! gave up on https://events.ucsf.edu/api/2/events: HTTPSConnectionPool(host='events.ucsf.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='events.ucsf.edu', port=443) at 0x7dbbae4df4d0>, 'Connection to events.ucsf.edu timed out. (connect timeout=30)'))
+  ! gave up on https://events.ucsf.edu/api/2/events: HTTPSConnectionPool(host='events.ucsf.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='events.ucsf.edu', port=443) at 0x7fdcff264470>, 'Connection to events.ucsf.edu timed out. (connect timeout=30)'))
   localist events.ucsf.edu              +0
   ! gave up on https://events.columbia.edu/api/2/events: HTTP 403
   localist events.columbia.edu          +0
@@ -293,6 +293,10 @@ run 2026-12-13T17:08:58Z
   ! gave up on https://events.georgetown.edu/api/2/events: 404 Client Error: Not Found for url: https://events.georgetown.edu/api/2/events?days=60&pp=100&page=1
   localist events.georgetown.edu        +0
   localist calendar.gwu.edu             +448
+  ! gave up on https://events.rice.edu/api/2/events: 404 Client Error: Not Found for url: https://events.rice.edu/api/2/events?days=60&pp=100&page=1
+  localist events.rice.edu              +0
+  ! gave up on https://calendar.miami.edu/api/2/events: HTTPSConnectionPool(host='calendar.miami.edu', port=443): Max retries exceeded with url: /api/2/events?days=60&pp=100&page=1 (Caused by NameResolutionError("HTTPSConnection(host='calendar.miami.edu', port=443): Failed to resolve 'calendar.miami.edu' ([Errno -2] Name or service not known)"))
+  localist calendar.miami.edu           +0
   localist: time budget used
    2707 events from localist
 == meetup
@@ -306,3 +310,360 @@ run 2026-12-13T17:08:58Z
   meetup Boston           digital health +5
   meetup Boston           biotech        +6
   meetup Los Angeles      health tech    +6
+  meetup Los Angeles      digital health +6
+  meetup Los Angeles      biotech        +6
+  meetup San Diego        health tech    +6
+  meetup San Diego        digital health +6
+  meetup San Diego        biotech        +6
+  meetup Chicago          health tech    +6
+  meetup Chicago          digital health +6
+  meetup Chicago          biotech        +6
+  meetup Austin           health tech    +6
+  meetup Austin           digital health +4
+  meetup Austin           biotech        +6
+  meetup Atlanta          health tech    +6
+  meetup Atlanta          digital health +6
+  meetup Atlanta          biotech        +6
+  meetup Nashville        health tech    +6
+  meetup Nashville        digital health +4
+  meetup Nashville        biotech        +2
+  meetup Washington DC    health tech    +6
+  meetup Washington DC    digital health +5
+  meetup Washington DC    biotech        +6
+  meetup: time budget used
+   167 events from meetup
+== discover
+  discover: 9 candidate links
+  discover: 9 events read from links
+   9 events from discover
+saved 4534 raw events
+triage: {'health': 495, 'maybe': 860, 'no': 1829, 'cached': 882} -> LLM queue 1355
+tavily key: yes
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Revolutions and Constitutions: Nation-Building in the Americ
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] How to Grow the Cowpea: Survival Strategies from the U.S. So
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legac
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] JANE! An intimate exploration of Gilded Age excess  and the 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Languages at the Brink: Threatened Languages and How We Prot
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Music of the Natural World
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] In Focus: Asian American Art from the Collection
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Going to Gone: Earth's Biodiversity Loss and What We Can Do 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] A Vision of Paris: The Roxane Debuisson Collection at Stanfo
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] AI Social Event
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] 5th Battery Sustainability Workshop
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Rivers of Ice: Three Centuries of Glacial Science
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] AIDS Education and Training Center Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Revolutions and Constitutions: Nation-Building in the Americ
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] How to Grow the Cowpea: Survival Strategies from the U.S. So
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legac
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] JANE! An intimate exploration of Gilded Age excess  and the 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Last Call: Bird Decline and the Threat of Extinction
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] "From the Brink" Exhibit Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Languages at the Brink: Threatened Languages and How We Prot
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Going to Gone: Earth's Biodiversity Loss and What We Can Do 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Weathering the Storm: The Role of Labor in an Era of Climate
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Quality and Performance Improvement – Weekly CME Conference
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Neurology Morning Report
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Music of the Natural World
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] IT Training: CertNexus Data Science Practitioner (CDSP)
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Hullabaloo Hooray: The History of Texas Spirit
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] A Vision of Paris: The Roxane Debuisson Collection at Stanfo
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Systems Biology Methods to Study Strain Level Variation Amon
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] In Focus: Asian American Art from the Collection
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Flooding the Zone: A Year of Government Procurement Action …
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Neurovascular Case Conference
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Grand Rounds: “From Specimen to Clinical Decisions: AI in Pa
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Deciphering the Role of TCR Signal Strength in Tumor-Specifi
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Annie Liang | AI and the Production of Ideas
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Information Session: American Studies MA
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] AHA BLS Provider (CPR) Renewal
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Chemical Biology Seminar (Christian Hackenberger, Humboldt U
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Harmony in Motion: Discovering the Healing Power of Qi Gong
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] YoungJu Jo | Data-driven discovery and control of neural com
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Biology Seminar Series - Andrew Ward "Structure first approa
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Keto for Mental Health-Support Group with Tanner
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Information Session: Fulbright U.S. Student Program
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Gastrointestinal Cancers: Diagnosis, Treatment and Supportiv
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] SD IEEE Consultants' Network: DECEMBER "Away Game" -SD CNTY 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Cornell Financial Engineering Manhattan Project Poster Sessi
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Agentic AI & Amazon Bedrock: Building Practical AI Agents on
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Test Driving Code with the Help of AI
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] The Healthcare innovation Meetup
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Journeying From Vibe Code to Production: Unifying OLTP and O
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Women in Tech, Fintech, AI, Startups, Networking Event & Ele
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Women in Tech: Founders & Professionals Networking Night
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Synthetic Bio, Biohacking and Cheese - Real Vegan Cheese Onl
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Synthetic Biology, Biohacking & Cheese - Real Vegan Cheese S
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Women in Tech, Fintech, AI, Startups, Networking Event & Ele
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Rivers of Ice: Three Centuries of Glacial Science
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] AIDS Education and Training Center Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] How to Grow the Cowpea: Survival Strategies from the U.S. So
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legac
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Last Call: Bird Decline and the Threat of Extinction
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] "From the Brink" Exhibit Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Languages at the Brink: Threatened Languages and How We Prot
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Going to Gone: Earth's Biodiversity Loss and What We Can Do 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Weathering the Storm: The Role of Labor in an Era of Climate
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] NYP/LMH Medicine Grand Rounds
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Pediatric Grand Rounds (CME): Precision Behavioral Science: 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Frontier Transformation: Reimagining Business with the New M
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Neurology Morning Report
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Music of the Natural World
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Hullabaloo Hooray: The History of Texas Spirit
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Crafting Data Visuals to Tell a Scientific Story: CommLab Dr
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] FREE Dec 15-16: Capital & Wealth Protection for Real Estate 
+  skip [maybe] A Vision of Paris: The Roxane Debuisson Collection at Stanfo
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] AI Wrote it. Who tested it?
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] FinTech AI Tuesday: Procurement-Ready AI for Financial Insti
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Elliott School: MA in Security Policy Studies Information Se
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] PubShield@MIT: Enhancing Submission Excellence
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Intercampus Immunology Work-in-Progress Seminar – Brian Rudd
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Dept of Pediatrics - Grand Rounds
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] GW Nursing Undergraduate Information Session
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Leveraging the NEU HPC Cluster to Build an AI Project: EaseK
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] PDE/Analysis Seminar
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Galante Engineering Business Certificate | Info Session
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Number Theory Seminar
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] iMMEC Seminar with Ray Lennon
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Scaling Agentic AI in Drug Discovery
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] MHS Spouse Peer Support Group - 3rd Tuesday
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Google NY Site Reliability Engineering (SRE) Tech Talks, 15 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] ProductTank DC 10-Year Anniversary Happy Hour
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] ChiTownBio Presents: Chicago Open Bioinformatics
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Tech Startups, Investors, Innovators Networking with Elevato
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Rivers of Ice: Three Centuries of Glacial Science
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] AIDS Education and Training Center Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] How to Grow the Cowpea: Survival Strategies from the U.S. So
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Gloria Anzaldúa’s Borderlands / La Frontera: A 40-Year Legac
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Last Call: Bird Decline and the Threat of Extinction
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] "From the Brink" Exhibit Series
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Languages at the Brink: Threatened Languages and How We Prot
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] Going to Gone: Earth's Biodiversity Loss and What We Can Do 
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Weathering the Storm: The Role of Labor in an Era of Climate
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] Neurology Morning Report
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Music of the Natural World
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Hullabaloo Hooray: The History of Texas Spirit
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] GetCheckedNY: Early Detection + Health Education
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] A Vision of Paris: The Roxane Debuisson Collection at Stanfo
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Engineering Management On-Campus M.Eng. Virtual Info Session
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [maybe] 2027 pre-CES Party@Shenzhen
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Session 3: Jerusalem, Today and Tomorrow
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Special Chemistry Seminar (Rakesh Arul, Cambridge University
+  llm quota hit on gemini-3.5-flash-lite
+  llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] MIT Medical Imaging Initiative Seminar Series
+  daily LLM budget reached; the rest wait for tomorrow
+llm calls 220 (free cap 220/day), searches 30 (this month 134/900, free plan 1,000)
+dropped: {'not healthtech': 3913, 'past': 1, 'too far out': 188, 'no US city match': 32, 'duplicate': 14}
+scored 4534; 386 pass the healthtech filter for the site
+site/index.html: 135 events (48 curated + scraped)
