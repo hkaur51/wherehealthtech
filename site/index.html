@@ -522,6 +522,21 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 /* ---- v25: byline in the top-right corner, beside Simrat's calendar ---- */
 .byline{position:absolute!important;top:max(26px,env(safe-area-inset-top));right:calc(max(18px,env(safe-area-inset-right)) + 130px);margin:0!important;z-index:3}
 @media (max-width:600px){.byline{top:auto!important;right:auto!important;left:50%;transform:translateX(-50%);top:14px!important;right:auto!important;left:16px;transform:none}.byline .bytext{font-size:11.5px}}
+
+/* ---- v26: picks header: face + "Simrat's picks" + month together on the left ---- */
+.phead{display:flex;align-items:center;gap:clamp(14px,2vw,24px);margin:10px 0 0}
+.phtxt{display:flex;flex-direction:column;gap:2px}
+#picks .phtxt h1{display:block!important;margin:0!important;font:600 13px/1.2 var(--luma)!important;letter-spacing:.22em!important;text-transform:uppercase;color:#e5482e!important}
+.bigm{margin:0;font:400 clamp(44px,6vw,78px)/1 "Sispectly",Georgia,serif!important;color:#131517}
+.bigm span{font:500 clamp(14px,1.4vw,18px) var(--luma)!important;color:#a2a4a6;letter-spacing:.04em;margin-left:6px}
+#picks .facegif{width:clamp(80px,8vw,110px)!important}
+.mcal:first-child .mtop{display:none!important}
+.mcal:first-child{margin-top:34px!important}
+.mcal .mtop{justify-content:flex-start!important;margin:0 0 14px!important}
+.mcal .mt{font-size:clamp(30px,3.6vw,46px)!important;border-bottom:0!important}
+.side{margin-bottom:0!important}
+.ytag{display:none!important}
+#picks .bigm{font-family:"Sispectly",Georgia,serif!important;font-weight:400!important}#picks .bigm span{font-family:var(--luma)!important}
 </style>
 </head>
 <body>
@@ -589,7 +604,7 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 <a class="back" href="#">&larr; back home</a>
 <div class="pgrid">
 <aside class="side">
-<h1 id="pkh"><img class="facegif" src="" alt="Simrat making faces">Simrat's picks</h1>
+<div class="phead"><img class="facegif" src="" alt="Simrat making faces"><div class="phtxt"><h1 id="pkh">Simrat's picks</h1><p class="bigm" id="bigm"></p></div></div>
 <p class="lede">Healthtech events I'd go to, one month at a time.</p>
 <div class="mhead"><p class="mnum" id="mnum">12</p><div><p class="mname" id="mname"></p><p class="mcount" id="mcount"></p></div></div>
 <p class="starter" id="starter" hidden>These are starter picks while Simrat chooses her own.</p>
@@ -1035,6 +1050,7 @@ function renderPicks(){
   let h=monthHTML(y,m,P,"");
   if(now.getDate()<=7){const pm=new Date(y,m-1,1);h+=monthHTML(pm.getFullYear(),pm.getMonth(),P,"last month")}
   document.getElementById("calwrap").innerHTML=h;
+  document.getElementById("bigm").innerHTML=`${MON[m]} <span>${y}</span>`;
   document.getElementById("plist").innerHTML="";
 }
 const picksEl=document.getElementById("picks");
