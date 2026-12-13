@@ -686,6 +686,25 @@ html,body{overflow-x:clip}
 .byline .bytext{padding:6px 0!important;display:inline-block!important}
 #picks{overflow-x:clip!important}
 .calstar{right:4px!important;top:-10px!important}.calimg::after{right:14px!important;top:-4px!important}
+
+/* ---- v38: This week filter; picks list on phones ---- */
+.ltool{justify-content:space-between!important;align-items:center}
+.seg{display:inline-flex;background:rgba(19,21,23,.06);border-radius:10px;padding:3px;gap:2px}
+.seg button{font:500 13px var(--luma);border:0;background:none;color:#737577;padding:6px 10px;border-radius:8px;cursor:pointer}
+.seg button span{color:#a2a4a6;margin-left:2px}
+.seg button[aria-pressed=true]{background:#fff;color:#131517;box-shadow:0 1px 2px rgba(19,21,23,.08)}
+.empty{font:400 14px var(--luma);color:#737577;margin:16px 4px}
+.linkish{border:0;background:none;padding:0;font:600 14px var(--luma);color:#131517;text-decoration:underline;cursor:pointer}
+.plist2{display:none;list-style:none;margin:8px 0 0;padding:0}
+.plist2 li a{display:flex;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid rgba(19,21,23,.08);text-decoration:none;color:#131517}
+.plist2 li.past{opacity:.6}
+.plist2 .pd{flex:none;width:40px;text-align:center;border:1px solid rgba(19,21,23,.12);border-radius:8px;overflow:hidden;background:#fff}
+.plist2 .pd b{display:block;font:600 9px var(--luma);letter-spacing:.08em;color:#e5482e;padding:3px 0 1px}
+.plist2 .pd i{display:block;font:600 16px/1.2 var(--luma);font-style:normal;padding-bottom:3px}
+.plist2 .pt2{display:flex;flex-direction:column;gap:2px;min-width:0}
+.plist2 .pt2 b{font:600 14px/1.3 var(--luma)}
+.plist2 .pt2 span{font:400 12.5px var(--luma);color:#737577}
+@media (max-width:700px){.plist2{display:block}}
 </style>
 </head>
 <body>
@@ -1146,16 +1165,19 @@ pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]"
     MYGO=[...new Set([...MYGO,id])];try{localStorage.setItem("whg_going",JSON.stringify(MYGO))}catch(x){}
     const r=RSVP[id]=RSVP[id]||{n:0,roles:{}};r.n++;r.roles[role]=(r.roles[role]||0)+1;showDetail(id)}
   catch(x){msg.textContent="Couldn't save that. Try again in a moment."}});
-let curList=[];
+let curList=[],listWhen="all";
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
   pl.hidden=false;sf.hidden=true;
   const Ls=by[c];if(!Ls)return;curCity=c;
   const virt=c==="Virtual",P=pastBy[c]||[];curList=[...Ls,...P];
+  if(!keep)listWhen="all";
+  const wkEnd=new Date(now.getFullYear(),now.getMonth(),now.getDate()+8),nWeek=Ls.filter(e=>start(e)<wkEnd).length;
+  const shown=listWhen==="week"?Ls.filter(e=>start(e)<wkEnd):Ls;
   document.getElementById("pt").textContent=NAMES[c]||c;document.getElementById("pic").innerHTML=miniIcon(c);document.getElementById("pic").hidden=false;
   document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${virt?" · times in your time zone":""}`;
   const st=keep?pl.scrollTop:0;
-  pl.innerHTML=`<div class="ltool"><button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div><div class="tl">`+listHTML(Ls,virt,false)+`</div>`+(P.length?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
+  pl.innerHTML=`<div class="ltool"><div class="seg" role="group" aria-label="Show"><button type="button" data-when="all" aria-pressed="${listWhen==="all"}">All <span>${Ls.length}</span></button><button type="button" data-when="week" aria-pressed="${listWhen==="week"}">Next 7 days <span>${nWeek}</span></button></div><button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+(shown.length?`<div class="tl">`+listHTML(shown,virt,false)+`</div>`:`<p class="empty">Nothing in the next 7 days. <button type="button" class="linkish" data-when="all">See all ${Ls.length} upcoming</button></p>`)+(P.length&&listWhen==="all"?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
   pl.scrollTop=st;
   if(keep)return;
   panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
@@ -1168,6 +1190,7 @@ function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDe
 pl.addEventListener("click",ev=>{
   if(ev.target.closest("[data-back]")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}
   if(ev.target.closest("[data-add]")){openSubmit();return}
+  const wb=ev.target.closest("[data-when]");if(wb){listWhen=wb.dataset.when;open(curCity,true);pl.scrollTop=0;return}
   const cp=ev.target.closest("[data-copy]");if(cp){navigator.clipboard?.writeText(cp.dataset.copy).then(()=>{cp.textContent="Link copied"}).catch(()=>{});return}
   if(ev.target.closest("button,a,form,details,input,textarea,label"))return;
   const c=ev.target.closest(".evc[data-ev]");if(c)showDetail(c.dataset.ev)});
@@ -1236,7 +1259,8 @@ function monthHTML(y,m,P,label){
   return `<section class="mcal"><header class="mtop"><h2 class="mt">${MON[m]}</h2>${label?`<span class="mlbl">${label}</span>`:""}</header>
    <div class="grid"><div class="dw"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div><div class="gd">${h}</div>
    <span class="ytag">${y}</span>
-   <div class="scatter" aria-hidden="true">${SCAT.map(([k,x,y,r,s])=>`<img src="${TOPV[k]}" alt="" style="left:${x}%;top:${y}%;transform:rotate(${r}deg);width:${s}px">`).join("")}</div></div></section>`}
+   <div class="scatter" aria-hidden="true">${SCAT.map(([k,x,y,r,s])=>`<img src="${TOPV[k]}" alt="" style="left:${x}%;top:${y}%;transform:rotate(${r}deg);width:${s}px">`).join("")}</div></div>
+   ${(()=>{const L=P.filter(x=>{const d=ymd(x.e.s);return d.getFullYear()===y&&d.getMonth()===m}).sort((a,b)=>a.e.s<b.e.s?-1:1);return L.length?`<ol class="plist2">${L.map(x=>{const d=ymd(x.e.s),past=end(x.e)<=now,city=x.e.m==="Virtual"?"Online":(NAMES[x.e.m]||x.e.m);const href=/^https:\/\//.test(x.e.u)?esc(x.e.u):"#";return `<li${past?' class="past"':""}><a href="${href}" target="_blank" rel="noopener"><span class="pd"><b>${MON3[d.getMonth()]}</b><i>${d.getDate()}</i></span><span class="pt2"><b>${esc(x.e.t)}</b><span>${esc(city)}${past?" · happened":""}</span></span></a></li>`}).join("")}</ol>`:""})()}</section>`}
 function renderPicks(){
   const P=pickedEvents();
   document.getElementById("starter").hidden=!P.some(x=>x.p.starter);

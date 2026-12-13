@@ -18,6 +18,11 @@ function doPost(e) {
     if (li && !/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)) return out({ ok: false });
     let g = ss.getSheetByName("Going");
     if (!g) { g = ss.insertSheet("Going"); g.appendRow(GOING_HEADERS); }
+    if (li && g.getLastRow() > 1) {                       // same person, same event: count once
+      const seen = g.getRange(2, 2, g.getLastRow() - 1, 4).getValues()
+        .some(r => r[0] === clip(d.id, 120) && String(r[3]).toLowerCase() === li.toLowerCase());
+      if (seen) return out({ ok: true, duplicate: true });
+    }
     g.appendRow([new Date(), clip(d.id, 120), clip(d.title, 200), d.role, li]);
     CacheService.getScriptCache().remove("going");
     return out({ ok: true });
