@@ -186,7 +186,9 @@ def research_org(org, cache):
 
 
 # ---------- step 4: verdict + "why go" ----------
-PROMPT_VERSION = "v2-context"   # bump to rewrite every "why go" with the newest instructions
+# RULE (Simrat, Dec 2026): never rewrite a "why go" that's already written. New writing
+# instructions apply only to events read for the first time. An event already in
+# verdicts.json is never sent to the AI again (the fingerprint is kept only as a record).
 SYSTEM = """You curate wherehealthtech.com, a calendar of events for people in healthcare, health tech,
 tech-for-health and life sciences (biotech, pharma, medtech). An event counts if its topic is any of those,
 OR if a host/speaker/judge works in, builds for, researches, or invests in those fields - even when the
@@ -222,7 +224,7 @@ def verdict(ev, people_notes, avoid, org_notes=None):
 
 
 def fingerprint(ev):
-    return hashlib.sha1(f"{PROMPT_VERSION}|{ev['title']}|{ev['description'][:2000]}|{[h['name'] for h in ev['hosts']]}".encode()).hexdigest()[:12]
+    return hashlib.sha1(f"{ev['title']}|{ev['description'][:2000]}|{[h['name'] for h in ev['hosts']]}".encode()).hexdigest()[:12]
 
 
 def main():
@@ -238,7 +240,7 @@ def main():
         if not (today <= (ev["start"] or "")[:10] <= horizon):
             continue
         key = f"{ev['source']}:{ev['source_id']}"
-        if key in verdicts and verdicts[key].get("fp") == fingerprint(ev):
+        if key in verdicts:                       # rule book: once judged/written, never redo it
             counts["cached"] += 1; continue
         t = triage(ev, rel); counts[t] += 1
         if t == "no":

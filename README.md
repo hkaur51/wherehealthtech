@@ -34,6 +34,13 @@ Everything lives in `config.json`:
 
 `model.py` only has to give each event a `score` and a `why`. Replace the `score()` function with anything you like, such as a classifier trained on `data/raw/*.jsonl` labelled with your own keep/skip decisions, or an LLM call. The rest of the pipeline stays the same.
 
+## Rule book
+
+- Never rewrite a "why go" that's already written. When the writing instructions change, only events read for the first time get the new style; every event already judged keeps its text.
+- Spend stays at $0: free tiers only, with caps set below every free limit.
+- Never scrape LinkedIn directly.
+- Keys and private links (like the newsletter script address) live in GitHub secrets, never in the repo.
+
 ## Things to know
 
 - Neither site offers a free public search API, so this reads the same public data their pages show logged-out visitors. It's slow and polite (about one request a second). Their terms may not allow this, and their page structure can change. If a source breaks, the run still finishes using the other source.
