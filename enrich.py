@@ -156,7 +156,37 @@ def research(person, cache):
     return cache[key]
 
 
+def research_org(org, cache):
+    """What does this company / fund / lab do? One cached web search per organization, shared free caps."""
+    global search_off
+    key = org.strip().lower()
+    if not key or len(key) < 3:
+        return None
+    if key in cache:
+        return cache[key]
+    api = os.getenv("TAVILY_API_KEY")
+    u = usage()
+    if not api or search_off or calls["search"] >= MAX_SEARCHES_PER_RUN or u["tavily"] >= TAVILY_MONTHLY_CAP:
+        return None
+    try:
+        r = requests.post("https://api.tavily.com/search", timeout=30,
+                          json={"api_key": api, "query": f'"{org}" what does it do company OR fund OR startup',
+                                "max_results": 3, "search_depth": "basic"})
+        if r.status_code in (402, 429, 432, 433):
+            print("  tavily free limit reached; research paused until next month"); search_off = True; return None
+        r.raise_for_status()
+        calls["search"] += 1
+        u["tavily"] += 1; save("usage.json", u)
+        res = [{"title": x.get("title", ""), "url": x.get("url", ""), "text": (x.get("content") or "")[:350]}
+               for x in r.json().get("results", [])]
+    except Exception as e:  # noqa: BLE001
+        print("  search error", str(e)[:120]); return None
+    cache[key] = {"org": org, "results": res, "at": dt.date.today().isoformat()}
+    return cache[key]
+
+
 # ---------- step 4: verdict + "why go" ----------
+PROMPT_VERSION = "v2-context"   # bump to rewrite every "why go" with the newest instructions
 SYSTEM = """You curate wherehealthtech.com, a calendar of events for people in healthcare, health tech,
 tech-for-health and life sciences (biotech, pharma, medtech). An event counts if its topic is any of those,
 OR if a host/speaker/judge works in, builds for, researches, or invests in those fields - even when the
@@ -168,32 +198,38 @@ Reply with JSON only:
 {"relevant": true/false,
  "category": "health" | "healthtech" | "tech x health" | "life sciences" | "none",
  "confidence": 0.0-1.0,
- "why_go": "2 short sentences for an attendee. Name the specific people, roles, companies or sessions that
-            make it worth going, and who it suits (clinicians, founders, investors, researchers...).
-            Plain, warm, specific. No hype words (amazing, unmissable, don't miss). Don't start with 'Join'.",
+ "why_go": "2-3 short sentences for an attendee who has never heard of anyone involved. Every time you name a
+            company, startup, lab or fund, say in a few words what it does (e.g. 'Pharia Health, which builds
+            AI tools for brain health'). Every time you name a person, give their role AND what their
+            organization does or invests in (e.g. 'Jane Doe, partner at X, a fund backing early medtech').
+            Take these explanations only from the evidence (description, bios, people_research,
+            org_research); if the evidence doesn't say what an organization does, don't name it - describe
+            the person by role instead. End with who it suits and why it's relevant for them (clinicians,
+            founders, investors, researchers, students...). Plain, warm, specific. No hype words
+            (amazing, unmissable, don't miss). Don't start with 'Join'.",
  "evidence": ["short facts you relied on, e.g. 'Panelist Jane Doe: partner at X, medtech investor'"]}"""
 
 
-def verdict(ev, people_notes, avoid):
-    body = {"name": ev["title"], "when": ev["start"], "city": ev["site_city"], "online": ev["online"],
+def verdict(ev, people_notes, avoid, org_notes=None):
+    body = {"org_research": org_notes or [], "name": ev["title"], "when": ev["start"], "city": ev["site_city"], "online": ev["online"],
             "organizer": ev["organizer"], "description": ev["description"][:3000] or ev["summary"],
             "hosts": [{"name": h["name"], "bio": h.get("bio", ""), "linkedin": h.get("linkedin", "")} for h in ev["hosts"]][:6],
             "people_research": people_notes}
     msg = json.dumps(body, ensure_ascii=False)
     if avoid:
         msg += "\n\nYour why_go must read differently from these other listings: " + " | ".join(avoid[:3])
-    return as_json(llm([{"role": "system", "content": SYSTEM}, {"role": "user", "content": msg}], 450))
+    return as_json(llm([{"role": "system", "content": SYSTEM}, {"role": "user", "content": msg}], 650))
 
 
 def fingerprint(ev):
-    return hashlib.sha1(f"{ev['title']}|{ev['description'][:2000]}|{[h['name'] for h in ev['hosts']]}".encode()).hexdigest()[:12]
+    return hashlib.sha1(f"{PROMPT_VERSION}|{ev['title']}|{ev['description'][:2000]}|{[h['name'] for h in ev['hosts']]}".encode()).hexdigest()[:12]
 
 
 def main():
     cfg = json.load(open("config.json"))
     rel = cfg["relevance"]
     rows = load_jsonl("data/raw/latest.jsonl")
-    verdicts, people = load("verdicts.json", {}), load("people.json", {})
+    verdicts, people, orgs = load("verdicts.json", {}), load("people.json", {}), load("orgs.json", {})
     today = dt.date.today().isoformat()
     horizon = (dt.date.today() + dt.timedelta(days=cfg["days_ahead"])).isoformat()
 
@@ -222,17 +258,29 @@ def main():
         if ev["source"] == "luma" and not ev["description"]:
             from scraper.luma import add_description
             add_description(ev)                   # city-feed events: read the page before judging
+        spk = speakers_in_text(ev)
         if t == "maybe":                          # step 3 only where the people decide it
-            cands = [{"name": h["name"], "org": ""} for h in ev["hosts"] if h["name"]][:3] + speakers_in_text(ev)
+            cands = [{"name": h["name"], "org": ""} for h in ev["hosts"] if h["name"]][:3] + spk
             for p in cands[:5]:
                 r = research(p, people)
                 if r and r["results"]:
                     notes.append({"person": p["name"], "org": p.get("org", ""), "web": r["results"][:3]})
-        v = verdict(ev, notes, [])
+        # what do the named companies / funds do? (so the why-go can explain them)
+        onames = []
+        for o in [ev.get("organizer") or ""] + [p.get("org", "") for p in spk]:
+            o = (o or "").strip()
+            if o and o.lower() not in [x.lower() for x in onames] and len(o) < 80:
+                onames.append(o)
+        org_notes = []
+        for o in onames[:3]:
+            r = research_org(o, orgs)
+            if r and r["results"]:
+                org_notes.append({"org": o, "web": r["results"][:2]})
+        v = verdict(ev, notes, [], org_notes)
         if v and v.get("why_go"):
             near = [w for w in written if difflib.SequenceMatcher(None, w.lower(), v["why_go"].lower()).ratio() > 0.8]
             if near:                              # keep every description unique
-                v2 = verdict(ev, notes, near)
+                v2 = verdict(ev, notes, near, org_notes)
                 v = v2 or v
         if not v:
             continue                              # no LLM answer today: retry tomorrow
@@ -241,9 +289,9 @@ def main():
         if v.get("why_go"):
             written.append(v["why_go"])
         if len(written) % 10 == 0:              # save as we go, so a timeout never loses the day's work
-            save("verdicts.json", verdicts); save("people.json", people)
+            save("verdicts.json", verdicts); save("people.json", people); save("orgs.json", orgs)
         print(f"  {'KEEP' if v.get('relevant') else 'skip'} [{t}] {ev['title'][:60]}")
-    save("verdicts.json", verdicts); save("people.json", people)
+    save("verdicts.json", verdicts); save("people.json", people); save("orgs.json", orgs)
     print(f"llm calls {calls['llm']} (free cap {MAX_LLM_CALLS}/day), searches {calls['search']} "
           f"(this month {usage()['tavily']}/{TAVILY_MONTHLY_CAP}, free plan 1,000)")
 
