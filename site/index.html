@@ -580,6 +580,36 @@ body,button,input,select,textarea,#panel,#panel *,#picks,#picks *,.sugg li,.sugg
 .calbtn:hover .calstar{animation-duration:1s}
 @media(prefers-reduced-motion:reduce){.calstar,.calimg::after{animation:none}}
 .rstar{width:1.15em!important;height:1.15em!important;filter:drop-shadow(0 0 3px rgba(229,72,46,.45))}
+
+/* ---- v32: Luma-style event sheet; shiny moving pick star ---- */
+.rstar{animation:starshine 2.6s ease-in-out infinite;transform-origin:center;filter:drop-shadow(0 0 4px rgba(229,72,46,.6))!important}
+@keyframes starshine{0%,100%{transform:rotate(0) scale(1)}40%{transform:rotate(-14deg) scale(1.22)}55%{transform:rotate(8deg) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.rstar{animation:none}}
+.detail{padding:0 2px 28px!important}
+.dbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 16px}
+.dbr{display:flex;gap:6px}
+.pill{font:500 13px var(--luma)!important;color:#131517!important;text-decoration:none;background:rgba(255,255,255,.65);border:1px solid rgba(19,21,23,.08);border-radius:8px;padding:6px 10px;cursor:pointer;transition:background .2s}
+.pill:hover{background:#fff}
+#panel .dt{margin:0 0 6px!important;font-size:24px!important;line-height:1.2!important}
+.pickline{display:flex;align-items:center;gap:6px;margin:0 0 16px;font:500 13px var(--luma);color:#e5482e}
+.pickline .rstar{margin:0}
+.drow{margin:0 0 12px!important}
+.lcard{margin:18px 0 0;border-radius:14px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);box-shadow:0 1px 3px rgba(19,21,23,.06);overflow:hidden}
+.lhead{margin:0;padding:10px 14px;font:600 13px var(--luma);color:#737577;background:rgba(19,21,23,.03);border-bottom:1px solid rgba(19,21,23,.06)}
+.lsub{margin:12px 14px 12px;font:400 14px/1.45 var(--luma);color:#3a3c3f}
+.lbtn{display:block;margin:0 14px 14px;text-align:center;background:#131517;color:#fff!important;text-decoration:none;font:600 15px var(--luma);border-radius:10px;padding:12px}
+.lbtn:hover{background:#000}
+.lgo{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px solid rgba(19,21,23,.06)}
+.lgol{display:flex;align-items:center;gap:8px;font:400 13.5px var(--luma);color:#737577;min-width:0}
+.avs{display:flex}.av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:600 11px var(--luma);color:#fff;background:hsl(calc(var(--i)*67 + 10) 55% 55%);border:2px solid #fff;margin-left:-6px}.av:first-child{margin-left:0}
+.lgobtn{flex:none;font:600 13.5px var(--luma);border:1px solid rgba(19,21,23,.12);background:#fff;color:#131517;border-radius:8px;padding:7px 12px;cursor:pointer;transition:background .2s,color .2s}
+.lgobtn[aria-pressed=true]{background:#131517;color:#fff;border-color:#131517}
+.lcard .soc{padding:10px 14px}
+.labout{margin:18px 0 0}
+.labout .lhead{background:none;border:0;padding:0 0 8px;border-bottom:1px solid rgba(19,21,23,.08);margin-bottom:10px}
+.labout p:last-child{margin:0;font:400 15px/1.55 var(--luma);color:#131517}
+.detail .copy,.detail>.soc{display:none}
+.cgo{display:flex;align-items:center;gap:8px;margin:10px 0 0;font:400 13px var(--luma);color:#737577}
 </style>
 </head>
 <body>
@@ -978,22 +1008,32 @@ const isLive=e=>start(e)<=now&&now<end(e);
 function cardHTML(e,virt,past){const id=evId(e),tm=virt?(vt(e)||wtext(e)):wtext(e);
   return `<article class="evc${past?" past":""}" data-ev="${esc(id)}" tabindex="0" role="button" aria-label="${esc(e.t)}">
    <div class="cbody"><p class="ctime">${isLive(e)?`<span class="live">LIVE</span>`:""}${esc(tm||fd(e))}${e.r&&!past?` <span class="flag">check date</span>`:""}</p>
-   <h3>${picks[id]?`<svg class="rstar" viewBox="0 0 24 24" aria-label="Simrat&#39;s pick" role="img"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#e5482e"/></svg>`:""}${esc(e.t)}</h3>
+   <h3>${picks[id]?STARSVG:""}${esc(e.t)}</h3>
    ${!virt&&e.v?`<p class="cline">${PIN}<span>${esc(e.v)}</span></p>`:virt?`<p class="cline">${CLOCK}<span>Online</span></p>`:""}
    ${e.y?`<p class="cwhy">${esc(e.y)}</p>`:""}
-   ${social(e,past)}</div>${chip(e)}</article>`}
+   ${(()=>{const g=goingFor(id);return g.length?`<p class="cgo"><span class="avs">${g.slice(0,4).map((p,i)=>`<span class="av" style="--i:${i}">${esc(((p.name||"?").trim()[0]||"?").toUpperCase())}</span>`).join("")}</span>${g.length} going</p>`:""})()}</div>${chip(e)}</article>`}
 function listHTML(Ls,virt,past){const groups={};for(const e of Ls)(groups[dayKey(e)]=groups[dayKey(e)]||[]).push(e);
   return Object.keys(groups).map(k=>`<section class="dgrp"><h4 class="dhead">${dayLabel(k)}</h4>${groups[k].map(e=>cardHTML(e,virt,past)).join("")}</section>`).join("")}
-function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wtext(e)):wtext(e),d=ymd(e.s);
-  return `<div class="detail"><button type="button" class="back2" data-back>&larr; All events</button>
-   <h3 class="dt">${picks[id]?`<svg class="rstar" viewBox="0 0 24 24" aria-label="Simrat&#39;s pick" role="img"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#e5482e"/></svg>`:""}${esc(e.t)}</h3>
+function detailHTML(e,virt){const id=evId(e),past=end(e)<=now,tm=virt?(vt(e)||wtext(e)):wtext(e),d=ymd(e.s),link=/^https:\/\//.test(e.u)?e.u:"";
+  const g=goingFor(id),mine=!!(me&&goingAll[me]&&(goingAll[me].ids||[]).includes(id));
+  const av=g.slice(0,5).map((p,i)=>`<span class="av" style="--i:${i}">${esc(((p.name||"?").trim()[0]||"?").toUpperCase())}</span>`).join("");
+  const reg=past?`<section class="lcard"><p class="lhead">This event has ended</p>${social(e,true)}</section>`:
+   `<section class="lcard"><p class="lhead">Registration</p>
+     <p class="lsub">${link?"Registration happens on the organiser's page. Save your spot there, then let others here know you're going.":"Details are on the organiser's page."}</p>
+     ${link?`<a class="lbtn" href="${esc(link)}" target="_blank" rel="noopener">Register &nearr;</a>`:""}
+     <div class="lgo"><div class="lgol">${g.length?`<span class="avs">${av}</span><span>${g.length} going${esc(roleMix(g))}</span>`:`<span>Be the first to say you're going</span>`}</div>
+     <button type="button" class="lgobtn" data-go="${esc(id)}" aria-pressed="${mine}">${mine?"&#10003; Going":"I'm going"}</button></div></section>`;
+  return `<div class="detail">
+   <div class="dbar"><button type="button" class="back2" data-back>&larr; All events</button><span class="dbr">
+     ${link?`<button type="button" class="pill" data-copy="${esc(link)}">Copy link</button><a class="pill" href="${esc(link)}" target="_blank" rel="noopener">Event page &nearr;</a>`:""}</span></div>
+   <h3 class="dt">${picks[id]?STARSVG:""}${esc(e.t)}</h3>
+   ${picks[id]?`<p class="pickline">${STARSVG}One of Simrat's picks</p>`:""}
    <div class="drow">${chip(e)}<div><p class="dmain">${esc(d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}))}</p><p class="dsub">${esc(tm||"Time on event page")}${e.r?" · check date on event page":""}</p></div></div>
    <div class="drow"><span class="dicon">${virt?CLOCK:PIN}</span><div><p class="dmain">${virt?"Online":esc(e.v||"Venue on event page")}</p>${e.p?`<p class="dsub">${esc(e.p)}</p>`:""}</div></div>
-   ${e.y?`<div class="dwhy"><p class="dlabel">Why go</p><p>${esc(e.y)}</p></div>`:""}
-   ${/^https:\/\//.test(e.u)&&!past?`<a class="primary" href="${esc(e.u)}" target="_blank" rel="noopener">Register on the event page &nearr;</a>`:""}
-   ${social(e,past)}
-   <button type="button" class="copy" data-copy="${esc(e.u||"")}">Copy link</button>
+   ${reg}
+   ${e.y?`<section class="labout"><p class="lhead">About this event</p><p>${esc(e.y)}</p></section>`:""}
    ${isAdmin&&!past?`<button type="button" class="pk" data-id="${esc(id)}" aria-pressed="${!!picks[id]}">${picks[id]?"&#9733; picked":"&#9734; add to my picks"}</button>`:""}</div>`}
+const STARSVG='<svg class="rstar" viewBox="0 0 24 24" aria-label="Simrat&#39;s pick" role="img"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a6b"/><stop offset=".5" stop-color="#e5482e"/><stop offset="1" stop-color="#b8261a"/></linearGradient></defs><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="url(#sg)"/><path d="M8.5 7.2l1.6-.2" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".85"/></svg>';
 let curList=[];
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
