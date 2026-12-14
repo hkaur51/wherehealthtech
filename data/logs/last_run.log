@@ -1,4 +1,4 @@
-run 2026-12-13T18:29:15Z
+run 2026-12-14T02:30:23Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +37
@@ -6,40 +6,40 @@ run 2026-12-13T18:29:15Z
   luma nyc          medtech         +0
   luma nyc          biotech         +4
   luma nyc          life sciences   +39
-  luma nyc          clinical        +32
-  luma nyc          medicine        +13
+  luma nyc          clinical        +31
+  luma nyc          medicine        +10
   luma nyc          pharma          +0
-  luma nyc          city feed       +36
+  luma nyc          city feed       +37
   luma sf           health          +50
   luma sf           healthcare      +27
   luma sf           healthtech      +11
   luma sf           medtech         +13
   luma sf           biotech         +11
   luma sf           life sciences   +12
-  luma sf           clinical        +28
+  luma sf           clinical        +27
   luma sf           medicine        +22
   luma sf           pharma          +4
-  luma sf           city feed       +39
+  luma sf           city feed       +43
   luma boston       health          +50
   luma boston       healthcare      +12
   luma boston       healthtech      +12
   luma boston       medtech         +0
   luma boston       biotech         +2
-  luma boston       life sciences   +21
+  luma boston       life sciences   +30
   luma boston       clinical        +2
   luma boston       medicine        +0
   luma boston       pharma          +0
   luma boston       city feed       +12
   luma la           health          +50
-  luma la           healthcare      +34
-  luma la           healthtech      +2
+  luma la           healthcare      +33
+  luma la           healthtech      +1
   luma la           medtech         +1
   luma la           biotech         +0
   luma la           life sciences   +40
   luma la           clinical        +7
-  luma la           medicine        +12
+  luma la           medicine        +15
   luma la           pharma          +0
-  luma la           city feed       +22
+  luma la           city feed       +21
   luma sd           health          +34
   luma sd           healthcare      +1
   luma sd           healthtech      +2
@@ -49,8 +49,8 @@ run 2026-12-13T18:29:15Z
   luma sd           clinical        +3
   luma sd           medicine        +0
   luma sd           pharma          +0
-  luma sd           city feed       +7
-  luma chicago      health          +36
+  luma sd           city feed       +6
+  luma chicago      health          +35
   luma chicago      healthcare      +2
   luma chicago      healthtech      +34
   luma chicago      medtech         +0
@@ -59,19 +59,19 @@ run 2026-12-13T18:29:15Z
   luma chicago      clinical        +4
   luma chicago      medicine        +0
   luma chicago      pharma          +0
-  luma chicago      city feed       +18
-  luma austin       health          +29
+  luma chicago      city feed       +17
+  luma austin       health          +27
   luma austin       healthcare      +2
   luma austin       healthtech      +6
   luma austin       medtech         +0
   luma austin       biotech         +0
-  luma austin       life sciences   +38
+  luma austin       life sciences   +37
   luma austin       clinical        +1
   luma austin       medicine        +0
   luma austin       pharma          +0
-  luma austin       city feed       +11
-  luma atlanta      health          +32
-  luma atlanta      healthcare      +2
+  luma austin       city feed       +9
+  luma atlanta      health          +31
+  luma atlanta      healthcare      +0
   luma atlanta      healthtech      +1
   luma atlanta      medtech         +0
   luma atlanta      biotech         +1
@@ -79,13 +79,13 @@ run 2026-12-13T18:29:15Z
   luma atlanta      clinical        +1
   luma atlanta      medicine        +0
   luma atlanta      pharma          +0
-  luma atlanta      city feed       +8
+  luma atlanta      city feed       +9
   luma las-vegas    health          +50
   luma las-vegas    healthcare      +2
   luma las-vegas    healthtech      +6
   luma las-vegas    medtech         +0
   luma las-vegas    biotech         +0
-  luma las-vegas    life sciences   +7
+  luma las-vegas    life sciences   +8
   luma las-vegas    clinical        +1
   luma las-vegas    medicine        +0
   luma las-vegas    pharma          +0
@@ -99,9 +99,9 @@ run 2026-12-13T18:29:15Z
   luma dc           clinical        +0
   luma dc           medicine        +0
   luma dc           pharma          +1
-  luma dc           city feed       +13
+  luma dc           city feed       +12
   luma philadelphia health          +31
-  luma philadelphia healthcare      +4
+  luma philadelphia healthcare      +5
   luma philadelphia healthtech      +1
   luma philadelphia medtech         +0
   luma philadelphia biotech         +1
@@ -109,19 +109,19 @@ run 2026-12-13T18:29:15Z
   luma philadelphia clinical        +0
   luma philadelphia medicine        +0
   luma philadelphia pharma          +0
-  luma philadelphia city feed       +16
-  luma seattle      health          +41
+  luma philadelphia city feed       +15
+  luma seattle      health          +44
   luma seattle      healthcare      +1
-  luma seattle      healthtech      +9
+  luma seattle      healthtech      +25
   luma seattle      medtech         +0
   luma seattle      biotech         +2
-  luma seattle      life sciences   +26
+  luma seattle      life sciences   +25
   luma seattle      clinical        +1
   luma seattle      medicine        +0
   luma seattle      pharma          +0
-  luma seattle      city feed       +8
+  luma seattle      city feed       +9
   luma miami        health          +50
-  luma miami        healthcare      +24
+  luma miami        healthcare      +23
   luma miami        healthtech      +6
   luma miami        medtech         +0
   luma miami        biotech         +0
@@ -129,13 +129,13 @@ run 2026-12-13T18:29:15Z
   luma miami        clinical        +1
   luma miami        medicine        +0
   luma miami        pharma          +0
-  luma miami        city feed       +11
-  luma denver       health          +14
+  luma miami        city feed       +12
+  luma denver       health          +13
   luma denver       healthcare      +1
   luma denver       healthtech      +0
   luma denver       medtech         +0
   luma denver       biotech         +0
-  luma denver       life sciences   +11
+  luma denver       life sciences   +10
   luma denver       clinical        +0
   luma denver       medicine        +1
   luma denver       pharma          +0
@@ -145,7 +145,7 @@ run 2026-12-13T18:29:15Z
   luma houston      healthtech      +3
   luma houston      medtech         +0
   luma houston      biotech         +1
-  luma houston      life sciences   +31
+  luma houston      life sciences   +30
   luma houston      clinical        +1
   luma houston      medicine        +0
   luma houston      pharma          +0
@@ -162,8 +162,8 @@ run 2026-12-13T18:29:15Z
   luma calendar cal-xqT08yu6UzgH9fx    +1
   luma calendar cal-MpA9GMz5jRaKeJn    +2
   luma calendar cal-ftCm1tx0EOoXGtb    +4
-  luma: 1398 descriptions reused, 43 fetched
-   1654 events from luma
+  luma: 1402 descriptions reused, 94 fetched
+   1669 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -289,338 +289,55 @@ run 2026-12-13T18:29:15Z
   meetup Austin           digital health +4
   meetup Austin           biotech        +6
   meetup Atlanta          health tech    +6
-  meetup Atlanta          digital health +6
-  meetup Atlanta          biotech        +6
+  meetup Atlanta          digital health +5
+  meetup Atlanta          biotech        +5
   meetup Nashville        health tech    +6
   meetup Nashville        digital health +4
-  meetup Nashville        biotech        +1
+  meetup Nashville        biotech        +2
   meetup Washington DC    health tech    +6
   meetup Washington DC    digital health +5
   meetup Washington DC    biotech        +6
   meetup Philadelphia     health tech    +6
-  meetup Philadelphia     digital health +4
   meetup: time budget used
-   176 events from meetup
+   171 events from meetup
 == discover
-  discover: 9 candidate links
-  discover: 9 events read from links
-   9 events from discover
-saved 1879 raw events
-triage: {'health': 268, 'maybe': 141, 'no': 14, 'cached': 986} -> LLM queue 409
+  discover: 137 candidate links
+  ! gave up on https://www.eventmatch.co/en/events/health2tech-nyc-december-1-2026-20261201: HTTPSConnectionPool(host='www.eventmatch.co', port=443): Read timed out. (read timeout=30)
+  ! gave up on https://www.eventmatch.co/tr/events/health2tech-nyc-december-1-2026-20261201: 503 Server Error: Service Unavailable for url: https://www.eventmatch.co/tr/events/health2tech-nyc-december-1-2026-20261201
+  ! gave up on https://events.lsuite.co/2026digitalhealth: HTTP 403
+  ! gave up on https://www.luminik.io/events/rock-health-summit-san-francisco-9338b9ce68ef: 404 Client Error: Not Found for url: https://www.luminik.io/events/rock-health-summit-san-francisco-9338b9ce68ef
+  ! gave up on https://eventsfreeby.com/event/digital-health-ai-innovation-summit-2026: 404 Client Error: Not Found for url: https://www.eventsfreeby.com/event/digital-health-ai-innovation-summit-2026
+  ! gave up on https://www.emedevents.com/c/medical-conferences-2026/digital-health-ai-innovation-summit: HTTP 403
+  ! gave up on https://umcgresearch.org/w/digital-health-community-meetup-2026-from-dash: 404 Client Error: Not Found for url: https://umcgresearch.org/w/digital-health-community-meetup-2026-from-dash
+  ! gave up on https://api.lu.ma/url: 404 Client Error: Not Found for url: https://api.lu.ma/url?url=m4e2atpy
+  ! gave up on https://conferenceinusa.com/event-icadshi-los-angeles-us-202612-100985066: HTTP 403
+  ! gave up on https://wyrl.io/discover/health2tech-chicago-december-10-2026: 404 Client Error: Not Found for url: https://wyrl.io/discover/health2tech-chicago-december-10-2026
+  ! gave up on https://moments.community/event/70c026fc-ad89-491b-b39e-68913dc58308: HTTP 429
+  ! gave up on https://api.lu.ma/url: 404 Client Error: Not Found for url: https://api.lu.ma/url?url=cr280l2i
+  ! gave up on https://www.allconferencealert.com/conference/future-healthcare-medical-technology-and-adv: 410 Client Error: Gone for url: https://www.allconferencealert.com/conference/future-healthcare-medical-technology-and-advanced-clinical-devices-seattle-usa-dec-2026-3179435
+  ! gave up on https://www.wsgr.com/en/events/seattle-tech-week-2026.html: HTTP 403
+  discover: time budget used
+  discover: 56 events read from links
+   56 events from discover
+saved 1936 raw events
+triage: {'health': 246, 'maybe': 98, 'no': 58, 'cached': 1020} -> LLM queue 344
 tavily key: yes
+  KEEP [health] VA Hospital La Jolla (VA Certified Volunteer Teams only unti
+  skip [maybe] Faster Inference Without Silent Accuracy Regressions + NeurI
+  llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] Leverage AI for Business Growth
   llm quota hit on gemini-3.5-flash-lite
   llm quota hit on gemini-3.5-flash-lite
   skip [maybe] Doing More with Limited Resources: Prioritizing Public Secto
   llm quota hit on gemini-3.5-flash-lite
+  KEEP [health] IN-PERSON Pop-up Support Group - Mixed
   llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Philly Data & AI - Holiday Happy Hour
+  skip [maybe] Securing AI Agents with Microsoft Security Copilot, Defender
   llm quota hit on gemini-3.5-flash-lite
+  skip [maybe] When AI Agents Collaborate: Implications for Post-Quantum Cr
   llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Mental Health Technology + Innovation Hubinar: Q&A with Psyc
   llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] ResearchersConnect: Global Virtual Job & Networking Event fo
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] ResearchersConnect: Global Virtual Job & Networking Event fo
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Boston AI Professional Meetup Dec 2026
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI for Business, Alexandria
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Nashville Data and AI Holiday Party
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Nashville Data and AI Holiday Party (2026)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Nashville Data and AI Holiday Party (2026)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Nashville Data and AI Holiday Party
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Tech Networking Event by Startup Valley in San Francisco
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Party: Robots and AI Holiday Meetup-Angel Launch Partner
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] LA Tech Happy Hour - Venice / Marina
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Healthcare AI Thursday: From Pilot to Practice
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Military Spouses and Veterans - Remote Ready Careers and AI 
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Healthcare AI Thursday: From Pilot to Practice
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Show Me the Money: What Investors Want from Entrepreneurs
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Precision Pitch Practice (RECURRING)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Austin Startup Connections
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Chicago AI Collective: AI Strategy & Happy Hour
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Find a Cofounder, Help or Join a Tech Startup
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI for Sales: Build a Prospect Research Agent (No Coding)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Chicago Engineering, Energy, Transportation & Operations Net
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] mental health support & coping skills
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Women Tech Meetup: 2026 Wrapped
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Red Cell's Holiday Party
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Local AI Workshop: Private ChatGPT on Your Own Computer (in 
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Influence What Gets Built in Women's Health
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Mission Matters: Wellness Elevated Dialogue
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Ramp AI Eng Meetup #1 - Harnesses
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Find a Cofounder, Help or Join a Tech Startup - ATL Summit
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Find a Startup to Help or Join - ATL Summit
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Strong for the Second Half
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Edit your videos with Claude · Female founders in Miami
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Policy Lunch 12/18: Adam Krom, Amtrak
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Admin & Chill: Vol. 2
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Find a Cofounder, Help or Join a Startup - ATL Summit
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [health] Autonomous Agriculture: AI and Robotics for Autonomous Farmi
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Founders at Work: Adjuvia
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] The 2027 AI Playbook for CRO & CDMO Marketing Leaders
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Community Makers Holiday Market
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] fridays: a food crawl for philly's creatives and founders
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Get Warmed! A Cozy Gathering for Queer Asian Community & Fri
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] SF Health AI Forum: Year-End Demo Day
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI CHRISTMAS SUMMIT 2026 | 杭向硅谷 From Hangzhou to Silicon Val
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Happiness Therapy for SAD Creatures
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] An Update on US Healthcare - Medicare, Medicaid. ACA, Single
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Social Outdoors Holly Jolly Hollywood Hike w/ Longevity Citi
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Botox & Filler Hands-On Clinical Fellowship - San Diego, CA
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] ALO Wellness Club + 1 Hotel West Hollywood: Mindful Mat Pila
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Crazy Chemistry | Science Saturdays
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Monthly Meetup + Demo Night: December 2026
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Neiman Marcus x AWARE Hair: Rooted in Wellness
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Mothering the Mother: A Holiday Gathering for Moms | Un Resp
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI Drop-in Session: Hands-On Help With AI
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Hormones: The Missing Link - The science behind energy, slee
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [health] The Art of Scaling | Founders & Investors Private Dinner
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] A Swurl Night in Denver: tech, science and art in one room
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Forgot Machine · Science × Art Talk
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Yoga for Jensen
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Human Battery & Seasonal Living Salon: How to Live Well in W
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Pioneer Series: IVM and Women Health
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Read & Release
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Yoga in the Sanctuary: Vinyasa Flow with Dr. Jen Kurz
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [health] Breath is Life: Breathwork and Soundbath
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Learn Easy Ways to Earn Money with AI
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI & Tech Networking Event in Boston by Ascent Valley
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Houston 30s/40s Mixer at the Museum of Natural Science
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Sovereign AI Club Austin: Local AI & Open Models (Tentative)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Creating a Vision for your Health in 2027
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI & Tech Networking Event in New York by Ascent Valley
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Science, Technology & Sci-Fi - Pennsylvania
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AIDataTech Connect: Global Virtual Networking Event for AI, 
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Powerful Physics | Science Saturdays
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Seeking Growth Monthly Community Meetup!
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Yoga in the Sanctuary: Vinyasa Flow with Dr. Jen Kurz
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] What Actually Works in AI Income and How to Earn From it
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] DTLA Tech Happy Hour
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Brain Health and Neuro modulation BCI MiniSalon
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [maybe] Founder Dinner · Female Founders in Miami
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Looking Back, Stepping Forward: A Journey of Self-Study
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Angel Connection & Healing Session
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Principles of Brain Theory (2027)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] THE VOICE OF EVIDENCE NETWORK LIVE AT CES: A live innovation
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Brain Health and Neuro modulation BCI MiniSalon
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Mental Health Monday Open House
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] FREEDOM BELL | AI FOR LIFE CONFERENCE
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Biotech Fermenter: Chicago's Biotechnology Meetup!
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Launch of the Efficient Intelligence Lab
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] Founders & Friends: Welcome to Denver
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] CES 2027 Founders & Leaders Connect — Early Connect
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Mental Health Technology + Innovation Hubinar: Who Decides W
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Principles of Brain Theory (2027)
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Becoming: Conversation + Coffee
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI Anonymous
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] CNS repurposing in the age of AI
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] Where Health Meets Hardware: A Networking Happy Hour
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  KEEP [health] CNS repurposing in the age of AI
-  llm quota hit on gemini-3.5-flash-lite
-  llm quota hit on gemini-3.5-flash-lite
-  skip [maybe] AI Policy January Meetup
+  KEEP [maybe] Consumer Founder Poker World Cup | Valid × Slash
   llm quota hit on gemini-3.5-flash-lite
   llm quota hit on gemini-3.1-flash-lite
   llm HTTP 404 gemma-3-27b-it {
@@ -628,7 +345,7 @@ tavily key: yes
     "code": 404,
     "message": "models/gemma-3-27b-it is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avai
   free Gemini quota used up for today; remaining events wait for tomorrow's run
-llm calls 210 (free cap 220/day), searches 30 (this month 164/900, free plan 1,000)
-dropped: {'not healthtech': 1391, 'past': 1, 'too far out': 188, 'no US city match': 28, 'duplicate': 10}
-scored 1879; 261 pass the healthtech filter for the site
-site/index.html: 149 events (49 curated + scraped)
+llm calls 15 (free cap 220/day), searches 30 (this month 210/900, free plan 1,000)
+dropped: {'not healthtech': 1432, 'past': 15, 'too far out': 184, 'no US city match': 30, 'duplicate': 10}
+scored 1936; 265 pass the healthtech filter for the site
+site/index.html: 144 events (49 curated + scraped)

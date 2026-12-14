@@ -41217,5 +41217,691 @@
   "fp": "72c4b2e57f07",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-Hr2qYFyA9CvWyy4": {
+  "fp": "291480a93aa9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Z75AExfKzhgAn5x": {
+  "fp": "b470019d28b7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AEMYB5tbhXCAwhq": {
+  "fp": "dbee9a48365b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-aC6wyV8x8HnQto8": {
+  "fp": "54c4a862d85e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-QGl02B83MRzsqM5": {
+  "fp": "656c6055d8d5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-sZsbb7kDF6u8gSw": {
+  "fp": "bb02cd60247c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-23zy6lj91oEUHYP": {
+  "fp": "ae7c170b677f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9IDI24Ojn40Ffyx": {
+  "fp": "251f1fac74ea",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-47C777BsvLigXDg": {
+  "fp": "d4b2770eace8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BPomU755Q2CbTT6": {
+  "fp": "12fb782d4b7c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-tH8dO6PwAPrLks3": {
+  "fp": "fe0dfc22d164",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-sYLoy9lUfMLhmEq": {
+  "fp": "c0401e3aca32",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pY0zvuhmfQ9TskZ": {
+  "fp": "7b80c116fdda",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9AXFZgNDl6buSIl": {
+  "fp": "7725f8614e57",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DhZMeFY0AJfspDV": {
+  "fp": "28525a34a6e0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZvK99uh7XXlgk00": {
+  "fp": "ca7de0f0d0eb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-2b9EdLNdohrLw2s": {
+  "fp": "21d6544d4ca0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-5ShTEoV2PLyD52Q": {
+  "fp": "bbe8833d672f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-8zWNavO6bj80ndU": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-HfexqUZKVpgNQ6i": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-W9g0vC00J7oyAJE": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-uRUEizoBhYnJAqs": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-wmVzQRGHAgh7GCI": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-8O9Z8AtCk5VouHy": {
+  "fp": "2e5409839b99",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xw05C3ONweq9E7B": {
+  "fp": "32f311e7edf0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-FpY54ADbXeF8sK6": {
+  "fp": "d59a156a3824",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9LwmV3IIoIgaMM7": {
+  "fp": "bf46f6494eb3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lCTv8SFsgaPJcSZ": {
+  "fp": "72e071d79112",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-A0weYlGMkZbA5EV": {
+  "fp": "c153433ab3ff",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9xLTIEjvBkFGAc4": {
+  "fp": "12a90e30e500",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-hRHikFjLgKtfF6X": {
+  "fp": "66b79871df4c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Jgb71eZae9IKUfO": {
+  "fp": "9a5643012b33",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-OSnI1TcaLzef8c8": {
+  "fp": "277ec1b449fb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-6boVFDmbfb5BOUs": {
+  "fp": "e220590d3078",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-JcKpnEUJbKc3hOx": {
+  "fp": "4c0c0a3b84ca",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-4lg7c1xYTP3h6Pb": {
+  "fp": "2b794af4d3b4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-W15haNkwTkga3Eg": {
+  "fp": "036446f45a1c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Zvsr2AxEukKwDkO": {
+  "fp": "91fdf5e98899",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-5EGljAKdGbIkS92": {
+  "fp": "3fd75d7e5dd4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7ONz6e899kMxCrn": {
+  "fp": "350966aa3d5b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-cFlAiqldCmY3UfN": {
+  "fp": "9128baae5ea4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-TEDCDCtA7abo2WE": {
+  "fp": "fe2748d60be0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CRJAYMn8sCdItYw": {
+  "fp": "01162a0089c7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-yGJXhcIPfxixfcV": {
+  "fp": "01162a0089c7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-u64nvFY78ThTuDV": {
+  "fp": "2c99afd9063a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-LNVb9HDwTQZ3Ik4": {
+  "fp": "5b7361ed9766",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/holisticwellnessnyc/events/317619190/": {
+  "fp": "1129984910c2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/healing-clinic/events/317650084/": {
+  "fp": "82f1d5870ada",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/gist-irl/events/317317517/": {
+  "fp": "c6d28779be41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/santa-monica-new-tech/events/315457185/": {
+  "fp": "72c4e599b8ce",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dbsa-san-gabriel-valley/events/317624455/": {
+  "fp": "3b1e295154a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/webassembly-atx/events/317586802/": {
+  "fp": "7ca03ffcdb36",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/echo-ministries-christian-singles/events/317751522/": {
+  "fp": "68ec7c9ee625",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-social-30s-40s/events/313442126/": {
+  "fp": "d53984a31e26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashgamedev/events/316284747/": {
+  "fp": "cc7d722a376f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/pgparks-health-and-wellness/events/317703038/": {
+  "fp": "afcaf95428f5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/diversity-science-network/events/317611216/": {
+  "fp": "9641cecd979c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://allevents.in/san-francisco/dune-part-three-pre-release-screening-fireworks-x-langchain/4700031123835226": {
+  "fp": "040dd59f126d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/love-on-a-leash-san-diego-central-chapter/events/316613790/": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This volunteer session is coordinated by Love on a Leash - San Diego Central Chapter, which organizes pet-provided therapy visits for hospitals and veterans centers. It takes place at the VA Hospital La Jolla for certified volunteer teams. It suits healthcare volunteers, clinicians, and researchers interested in the therapeutic applications of pet therapy in veteran care settings.",
+  "evidence": [
+   "Organizer Love on a Leash - San Diego Central Chapter coordinates visits at hospitals and veterans centers",
+   "Event location: VA Hospital La Jolla"
+  ],
+  "fp": "621ee5431482",
+  "triage": "health",
+  "researched": []
+ },
+ "web:https://www.meetup.com/ai-performance-engineering-meetup-new-york/events/316554993/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "af0c1f61e234",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/digital-wealth-masters-new-york/events/317689880/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on general AI tools for business growth and income streams. It does not feature speakers or topics related to healthcare, life sciences, or health technology.",
+  "evidence": [
+   "Event description focuses on 'AI tools' for 'income streams'.",
+   "Organizer 'Digital Wealth Masters' is a general digital technology meetup group.",
+   "Speaker Joy Mallard (Coordinator of International Services or Retired) has no stated connection to health, biotech, or medtech."
+  ],
+  "fp": "a446340e3dc6",
+  "triage": "maybe",
+  "researched": [
+   "Joy Mallard"
+  ]
+ },
+ "web:https://www.meetup.com/los-angeles-city-business-and-technology-meetup/events/317671638/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "The event focuses on general public sector AI projects and resource management.",
+   "The organizer, Los Angeles City Business and Technology Meetup, focuses on general IT domains like Cloud, Networking, Security, and AI.",
+   "No speakers, hosts, or specific topics related to healthcare, health tech, or life sciences are mentioned in the provided evidence."
+  ],
+  "fp": "ff47357f5c05",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/dbsa-san-diego/events/317575041/": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Depression & Bipolar Support Alliance (DBSA San Diego), which runs free peer-led support groups for people with mental health challenges and their loved ones, hosts this in-person mixed support group. It suits individuals navigating mental health challenges, as well as family members and friends seeking community and guidance.",
+  "evidence": [
+   "Organizer Depression & Bipolar Support Alliance (DBSA San Diego): a network of free peer-led support groups for people with any type of mental health challenge and their family & friends",
+   "Event is an in-person pop-up support group for people with mental health challenges and family & friends"
+  ],
+  "fp": "920303b0f952",
+  "triage": "health",
+  "researched": []
+ },
+ "web:https://www.meetup.com/los-angeles-city-business-and-technology-meetup/events/317252663/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "509b68128283",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/quantum-computing-chicago-illinois-and-beyond/events/317359131/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "The event focuses on AI agents and post-quantum cryptography.",
+   "The organizer, Quantum Computing Chicago, Illinois, and Beyond, focuses on quantum computing infrastructure and development.",
+   "No speakers, hosts, or topics mentioned in the evidence relate to healthcare, health tech, or life sciences."
+  ],
+  "fp": "b9472f17f2ae",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-Nve46TCa2je4ueM": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.7,
+  "why_go": "This event features Rahul Bhardwaj, a Zonal Sales Manager at Biotech Healthcare, which develops medical devices and ophthalmic products. It offers an opportunity for founders and operators in consumer-facing industries to network in a casual, competitive environment. It is suitable for healthtech founders and life sciences professionals interested in cross-industry networking with peers building consumer-focused businesses.",
+  "evidence": [
+   "Panelist Rahul Bhardwaj: Zonal Sales Manager at Biotech Healthcare, which develops medical devices and ophthalmic products."
+  ],
+  "fp": "a9fc786eef97",
+  "triage": "maybe",
+  "researched": [
+   "Jacob Shrader",
+   "Julian Fainzaig",
+   "Rahul Bhardwaj"
+  ]
  }
 }
