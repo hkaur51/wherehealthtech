@@ -1163,11 +1163,12 @@ pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]"
   const li=u?"https://www.linkedin.com/in/"+u:"";
   if(!role){msg.textContent="Pick who you are.";return}
   if(li&&!/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(li)){msg.textContent="Paste your LinkedIn profile link (https://www.linkedin.com/in/…).";return}
+  if(f.dataset.sending||MYGO.includes(id))return;f.dataset.sending=1;
   const e=curList.find(x=>evId(x)===id);msg.textContent="Saving…";
   try{await fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({kind:"going",id,title:e?e.t:"",linkedin:li,role})});
     MYGO=[...new Set([...MYGO,id])];try{localStorage.setItem("whg_going",JSON.stringify(MYGO))}catch(x){}
     const r=RSVP[id]=RSVP[id]||{n:0,roles:{}};r.n++;r.roles[role]=(r.roles[role]||0)+1;showDetail(id)}
-  catch(x){msg.textContent="Couldn't save that. Try again in a moment."}});
+  catch(x){msg.textContent="Couldn't save that. Try again in a moment."}finally{delete f.dataset.sending}});
 let curList=[],listWhen="all";
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
@@ -1304,8 +1305,9 @@ sf.addEventListener("submit",async ev=>{
   if(miss.length){fm.innerHTML=`<div class="msg">Please add: ${esc(miss.join(", "))}.</div>`;return}
   if(document.getElementById("f-hp")?.value)return;   /* bots fill the hidden field */
   if((!db||!me)&&SUBMIT_URL){
+    if(sf.dataset.sending)return;sf.dataset.sending=1;   /* one tap = one submission */
     try{await fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(item)});
-      fm.innerHTML=`<div class="msg">Thank you! Simrat will review it, and approved events show up here.</div>`;sf.reset();fmt="in";return}catch(x){}
+      fm.innerHTML=`<div class="msg">Thank you! Simrat will review it, and approved events show up here.</div>`;sf.reset();fmt="in";delete sf.dataset.sending;return}catch(x){delete sf.dataset.sending}
   }
   try{
     if(!db||!me)throw 0;
