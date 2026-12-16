@@ -1,87 +1,87 @@
-run 2026-12-15T08:42:52Z
+run 2026-12-16T05:03:38Z
 == luma
   luma nyc          health          +50
-  luma nyc          healthcare      +40
-  luma nyc          healthtech      +13
+  luma nyc          healthcare      +42
+  luma nyc          healthtech      +12
   luma nyc          medtech         +0
   luma nyc          biotech         +3
   luma nyc          life sciences   +40
-  luma nyc          clinical        +30
-  luma nyc          medicine        +13
+  luma nyc          clinical        +32
+  luma nyc          medicine        +11
   luma nyc          pharma          +0
-  luma nyc          city feed       +37
+  luma nyc          city feed       +35
   luma sf           health          +50
-  luma sf           healthcare      +26
-  luma sf           healthtech      +10
-  luma sf           medtech         +11
-  luma sf           biotech         +10
-  luma sf           life sciences   +11
-  luma sf           clinical        +25
-  luma sf           medicine        +28
-  luma sf           pharma          +5
-  luma sf           city feed       +37
+  luma sf           healthcare      +28
+  luma sf           healthtech      +11
+  luma sf           medtech         +12
+  luma sf           biotech         +12
+  luma sf           life sciences   +9
+  luma sf           clinical        +23
+  luma sf           medicine        +26
+  luma sf           pharma          +6
+  luma sf           city feed       +36
   luma boston       health          +50
-  luma boston       healthcare      +14
-  luma boston       healthtech      +13
+  luma boston       healthcare      +4
+  luma boston       healthtech      +10
   luma boston       medtech         +0
   luma boston       biotech         +2
-  luma boston       life sciences   +29
-  luma boston       clinical        +2
+  luma boston       life sciences   +28
+  luma boston       clinical        +4
   luma boston       medicine        +0
   luma boston       pharma          +0
-  luma boston       city feed       +11
+  luma boston       city feed       +8
   luma la           health          +50
   luma la           healthcare      +37
   luma la           healthtech      +3
   luma la           medtech         +1
   luma la           biotech         +0
   luma la           life sciences   +40
-  luma la           clinical        +11
-  luma la           medicine        +14
+  luma la           clinical        +10
+  luma la           medicine        +12
   luma la           pharma          +0
-  luma la           city feed       +22
+  luma la           city feed       +21
   luma sd           health          +41
   luma sd           healthcare      +1
-  luma sd           healthtech      +2
+  luma sd           healthtech      +1
   luma sd           medtech         +0
-  luma sd           biotech         +1
-  luma sd           life sciences   +14
+  luma sd           biotech         +0
+  luma sd           life sciences   +16
   luma sd           clinical        +3
   luma sd           medicine        +1
   luma sd           pharma          +0
-  luma sd           city feed       +6
-  luma chicago      health          +36
+  luma sd           city feed       +5
+  luma chicago      health          +37
   luma chicago      healthcare      +3
-  luma chicago      healthtech      +34
+  luma chicago      healthtech      +35
   luma chicago      medtech         +0
   luma chicago      biotech         +1
-  luma chicago      life sciences   +38
-  luma chicago      clinical        +4
+  luma chicago      life sciences   +41
+  luma chicago      clinical        +3
   luma chicago      medicine        +0
   luma chicago      pharma          +0
-  luma chicago      city feed       +16
-  luma austin       health          +29
+  luma chicago      city feed       +15
+  luma austin       health          +30
   luma austin       healthcare      +2
-  luma austin       healthtech      +6
+  luma austin       healthtech      +5
   luma austin       medtech         +0
   luma austin       biotech         +0
-  luma austin       life sciences   +37
+  luma austin       life sciences   +36
   luma austin       clinical        +1
   luma austin       medicine        +0
   luma austin       pharma          +0
-  luma austin       city feed       +10
-  luma atlanta      health          +32
+  luma austin       city feed       +5
+  luma atlanta      health          +33
   luma atlanta      healthcare      +0
   luma atlanta      healthtech      +1
   luma atlanta      medtech         +0
   luma atlanta      biotech         +1
-  luma atlanta      life sciences   +19
+  luma atlanta      life sciences   +22
   luma atlanta      clinical        +0
   luma atlanta      medicine        +0
   luma atlanta      pharma          +0
   luma atlanta      city feed       +7
   luma las-vegas    health          +50
-  luma las-vegas    healthcare      +3
+  luma las-vegas    healthcare      +4
   luma las-vegas    healthtech      +6
   luma las-vegas    medtech         +0
   luma las-vegas    biotech         +0
@@ -89,19 +89,19 @@ run 2026-12-15T08:42:52Z
   luma las-vegas    clinical        +1
   luma las-vegas    medicine        +1
   luma las-vegas    pharma          +0
-  luma las-vegas    city feed       +9
-  luma dc           health          +39
+  luma las-vegas    city feed       +8
+  luma dc           health          +36
   luma dc           healthcare      +2
-  luma dc           healthtech      +5
+  luma dc           healthtech      +4
   luma dc           medtech         +0
   luma dc           biotech         +1
   luma dc           life sciences   +48
   luma dc           clinical        +0
   luma dc           medicine        +0
   luma dc           pharma          +1
-  luma dc           city feed       +14
+  luma dc           city feed       +13
   luma philadelphia health          +32
-  luma philadelphia healthcare      +6
+  luma philadelphia healthcare      +5
   luma philadelphia healthtech      +1
   luma philadelphia medtech         +0
   luma philadelphia biotech         +1
@@ -109,27 +109,27 @@ run 2026-12-15T08:42:52Z
   luma philadelphia clinical        +0
   luma philadelphia medicine        +0
   luma philadelphia pharma          +0
-  luma philadelphia city feed       +14
-  luma seattle      health          +40
-  luma seattle      healthcare      +1
-  luma seattle      healthtech      +8
+  luma philadelphia city feed       +15
+  luma seattle      health          +45
+  luma seattle      healthcare      +0
+  luma seattle      healthtech      +21
   luma seattle      medtech         +0
   luma seattle      biotech         +2
   luma seattle      life sciences   +26
   luma seattle      clinical        +1
   luma seattle      medicine        +0
   luma seattle      pharma          +0
-  luma seattle      city feed       +11
+  luma seattle      city feed       +8
   luma miami        health          +50
-  luma miami        healthcare      +24
-  luma miami        healthtech      +5
+  luma miami        healthcare      +8
+  luma miami        healthtech      +7
   luma miami        medtech         +0
   luma miami        biotech         +0
-  luma miami        life sciences   +19
-  luma miami        clinical        +1
+  luma miami        life sciences   +18
+  luma miami        clinical        +0
   luma miami        medicine        +0
   luma miami        pharma          +0
-  luma miami        city feed       +14
+  luma miami        city feed       +13
   luma denver       health          +18
   luma denver       healthcare      +1
   luma denver       healthtech      +0
@@ -140,30 +140,30 @@ run 2026-12-15T08:42:52Z
   luma denver       medicine        +1
   luma denver       pharma          +0
   luma denver       city feed       +11
-  luma houston      health          +37
+  luma houston      health          +36
   luma houston      healthcare      +0
-  luma houston      healthtech      +3
+  luma houston      healthtech      +2
   luma houston      medtech         +0
   luma houston      biotech         +1
-  luma houston      life sciences   +31
-  luma houston      clinical        +1
+  luma houston      life sciences   +33
+  luma houston      clinical        +0
   luma houston      medicine        +0
   luma houston      pharma          +0
-  luma houston      city feed       +5
+  luma houston      city feed       +6
   luma calendar cal-uKHgmFwHhKWFLgw    +7
-  luma calendar cal-6ZC3MNq0bZibMEZ    +0
+  luma calendar cal-6ZC3MNq0bZibMEZ    +1
   luma calendar cal-ykUA1PWvaNsHwNk    +0
   luma calendar cal-f5rqxRI7RoRpTur    +0
-  luma calendar cal-ptWDeBF7Fr8JBZy    +1
+  luma calendar cal-ptWDeBF7Fr8JBZy    +2
   luma calendar cal-15KY95h8ZEyBj82    +5
   luma calendar cal-SJzaHl9rp50tyQJ    +12
   luma calendar cal-EIv9SaFWoqiBqv5    +10
   luma calendar cal-TX7EOzAD2OJswUs    +0
   luma calendar cal-xqT08yu6UzgH9fx    +1
   luma calendar cal-MpA9GMz5jRaKeJn    +2
-  luma calendar cal-ftCm1tx0EOoXGtb    +3
-  luma: 1419 descriptions reused, 158 fetched
-   1713 events from luma
+  luma calendar cal-ftCm1tx0EOoXGtb    +2
+  luma: 1468 descriptions reused, 122 fetched
+   1686 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -258,14 +258,14 @@ run 2026-12-15T08:42:52Z
   eventbrite online             life-sciences   +0
    0 events from eventbrite
 == localist
-  localist calendar.mit.edu             +18
+  localist calendar.mit.edu             +20
   localist calendar.northeastern.edu    +0
   localist events.stanford.edu          +7
   localist events.cornell.edu           +0
   localist events.weill.cornell.edu     +5
   localist calendar.utexas.edu          +2
   localist calendar.gwu.edu             +5
-   37 events from localist
+   39 events from localist
 == meetup
   meetup New York City    health tech    +6
   meetup New York City    digital health +6
@@ -274,7 +274,7 @@ run 2026-12-15T08:42:52Z
   meetup San Francisco Bay Area digital health +3
   meetup San Francisco Bay Area biotech        +6
   meetup Boston           health tech    +6
-  meetup Boston           digital health +4
+  meetup Boston           digital health +3
   meetup Boston           biotech        +6
   meetup Los Angeles      health tech    +6
   meetup Los Angeles      digital health +6
@@ -286,140 +286,162 @@ run 2026-12-15T08:42:52Z
   meetup Chicago          digital health +6
   meetup Chicago          biotech        +6
   meetup Austin           health tech    +6
-  meetup Austin           digital health +5
+  meetup Austin           digital health +4
   meetup Austin           biotech        +6
   meetup Atlanta          health tech    +6
-  meetup Atlanta          digital health +5
+  meetup Atlanta          digital health +6
   meetup Atlanta          biotech        +6
   meetup Nashville        health tech    +6
-  meetup Nashville        digital health +3
+  meetup Nashville        digital health +2
   meetup Nashville        biotech        +3
   meetup Washington DC    health tech    +6
   meetup Washington DC    digital health +4
   meetup Washington DC    biotech        +6
   meetup: time budget used
-   165 events from meetup
+   163 events from meetup
 == discover
   discover: 9 candidate links
   discover: 9 events read from links
    9 events from discover
-saved 1924 raw events
-triage: {'health': 269, 'maybe': 137, 'no': 67, 'cached': 954} -> LLM queue 406
+saved 1897 raw events
+triage: {'health': 233, 'maybe': 115, 'no': 63, 'cached': 989} -> LLM queue 348
 tavily key: yes
-  skip [maybe] Community Tuesdays at Refraction
-  skip [maybe] FREE Dec 15-16: Capital & Wealth Protection for Real Estate 
-  KEEP [health] Poseida Therapeutics De-Stress (Two Teams in Training may at
+  skip [maybe] AI TECH & Startup Night — Manhattan, New York
+  KEEP [maybe] QS LA Hangout with Gary Wolf (Quantified Self)
+  KEEP [maybe] Matcha Morning with Designer Fund and Alumni Ventures
+  skip [maybe] raid 11: talks on research, ai, and design
+  skip [maybe] Founder Fireside with Sami (MyDeen)
+  skip [maybe] Build Exchange: Tacoma's AI Builders Gathering
+  skip [maybe] Leap Trace Consulting Happy Hour: Spotlight on DataHowz
+  KEEP [maybe] Biohack Miami × SelfDecode
+  skip [maybe] Post-Quantum Hackathon
+  KEEP [maybe] The Village Hour
+  skip [maybe] Watch 50 AI Agents Hunt Bugs Live!
   skip [maybe] Free Startup Fundraising Office Hours Expert AMA with Angel 
-  skip [maybe] Boston | Claude Build Day for Startups & Small Businesses
-  skip [maybe] LA Tech Startups, Investors, Innovators Networking with Elev
-  skip [maybe] AI That Works: Grok Bot workflows
-  skip [maybe] (CS)²AI Symposium: AI in OT Cybersecurity: Governing, Defend
-  skip [maybe] ResearchersConnect: Global Virtual Job & Networking Event fo
-  skip [maybe] ResearchersConnect: Global Virtual Job & Networking Event fo
-  skip [maybe] AI Tech & Startup Night,Pitch & Networking — Boston
-  skip [maybe] REEF Citizen Scientist for local Inverts/Algae
-  skip [maybe] NuVert Invites You To Davos
-  skip [maybe] Plural x Kubernetes December Meetup, with speakers Nathaniel
-  skip [maybe] vision board night | planning your 2027
-  skip [maybe] Manifestation and Mindfulness NYC
-  skip [maybe] Emergent Holiday Mixer
-  KEEP [health] [Virtual] NVIDIA FLARE Webinar - Federated Learning in Drug 
-  KEEP [health] [Virtual] NVIDIA FLARE Webinar - Federated Learning in Drug 
-  KEEP [health] Well Played NYC: Games & Wellness Night (Free)
-  skip [maybe] Data Salon: Agents and Stakeholders
-  KEEP [maybe] Austin Sports Business Meetup
-  skip [maybe] Energy Is Your Edge: Clear the Stress, Start 2027 Ready to G
-  skip [maybe] Brits in Tech - Coffee Meet
-  skip [health] Mental Health Support Group
-  skip [maybe] AI Coworking + Happy Hour @ Stoup Capitol Hill
-  skip [maybe] Open House / Open Build / Open Repair Projects Workshop
-  skip [maybe] Founders Gingerbread Competition
-  skip [maybe] AI Kickback
-  KEEP [maybe] Live Painting with Scott Snibbe
-  KEEP [health] Exploring the Mind: Principles and Practice of Meditation
-  skip [maybe] How to Build an AI-Powered Side Business in 2027 (Without Qu
-  KEEP [health] (Cookie Exchange) IN-PERSON Pop-up Support Group - Mixed
-  skip [maybe] Founders, Investors & Talent Networking Mixer NYC
-  skip [maybe] Find a Cofounder / Help or Join a Tech Startup
-  KEEP [health] Feyza Altun ile Söyleşi ve İmza Günü
-  KEEP [maybe] Synthetic Bio, Biohacking and Cheese - Real Vegan Cheese Onl
-  KEEP [maybe] Synthetic Biology, Biohacking & Cheese - Real Vegan Cheese S
-  skip [maybe] Create Consistent Income with AI (No Tech Skills Needed)
-  skip [health] Swarm Raskin's office and demand AI safety now!
-  KEEP [health] I.M.P.A.C.T.
-Innovation in Medtech, Pharma, AI, Clinical Tri
-  KEEP [maybe] The Creator Night @ CES 2027
-  skip [maybe] Tech Networking Event by Startup Valley in Boston
-  skip [maybe] HER Founders Circle // Chicago Women Entrepreneurs & Founder
-  skip [maybe] The Media & Creator Mansion: Red Carpet Edition | CES 2027
-  skip [maybe] LAS VEGAS · CES – Investor Dinner – Vertical AI, Consumer/B2
-  skip [maybe] Eminence CES Night｜AI Meets the Physical World
-  KEEP [health] UNION @ CES "When AI Gets Physical: The Next Wave of Opportu
-  KEEP [health] Hardware Founders Breakfast @ CES 2027
-  skip [health] When the Smoke Clears: Labor and State Power at China’s Daqi
-  KEEP [health] Healthspan Lunch with AgeTech Connect @ CES
-  KEEP [health] Investment in Life Sciences Companies with Bill Maughan
-  skip [maybe] AI Security Meetup: LLM Jacking + Happy Hour
-  skip [maybe] NoMi Tech AI Workshop
-  KEEP [health] Destiny Romelia Wellness X Muse Medicine Presents : Sculpt &
-  KEEP [health] HCBA x Buerk Center: Health Innovation Challenge Team Mixer
-  KEEP [maybe] Building Campuses That Flourish | NASPA Strategies Dinner
-  KEEP [health] Consciousness, Neuroscience, Philosophy & AGI Happy Hour
-  skip [maybe] RayNeo in Global Hardware Festival 2027
-  skip [maybe] LA Tech 2027 Kickoff
-  skip [maybe] Bring Your Task: Free Hands-On AI Automation Workshop for Pr
-  KEEP [maybe] FOUNDERS + FRIENDS AT CES 2027
-  skip [health] Micro-Moments for Stress Resilience
-  KEEP [health] Micro-Moments for Brain Health
-  skip [maybe] When Product Adds Scope — A Guided Conversation for People i
-  KEEP [health] Principles of Brain Theory (2027)
-  KEEP [health] Physical & Digital Breakfast @ CES2027 (Friday)
-  KEEP [health] MIS Lab on Tour | Manhattan: The Private MIS Foot Surgery La
-  KEEP [health] Lactation Support. Feeding Together
-  KEEP [health] Clinical Connections- Issaquah
-  skip [maybe] OTTO AI Maker Workshop @ CES 2027
-  KEEP [health] Physician Medical Weight Loss Training - Las Vegas, NV
-  KEEP [maybe] Meet Korea's Next Movers: 1:1 Private Meetings with Hwaseong
-  KEEP [health] Sipping Session: A Blind Wine Tasting for Black Psychotherap
-  skip [maybe] CES 2027 Afterparty&Demo Day
-  KEEP [health] New Year, New You, Same Fatigue? — A Holistic Wellness Pop-U
-  skip [maybe] Choosing Good Quests: Trae Stephens (Founders Fund) and Mark
-  llm error gemini-3.5-flash-lite HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-  skip [maybe] Beyond Borders: Deep Tech Go-Global Night | 无界出海：Deep Tech 创
-  KEEP [health] ⚕️ HealthTech Week 2027 Passport & Expo Hall Access (1/13-15
-  skip [health] Volunteering Untapped NYC: City Relief (January Event)
-  skip [maybe] Boston | Claude Gov AI Impact Lab
-  KEEP [health] re:AGENT II – The Virtual Biotech
-  KEEP [health] Practitioner Education · Fire Cupping & Gua Sha
-  KEEP [health] Clearing Energetic Boundaries Workshop
-  skip [maybe] Ladies 4-Week Tennis Clinic & Social (Jan/Feb) 🎾❄️
-  KEEP [maybe] A Workout Fueled by Cookies
-  KEEP [health] Bay Area Life Science Hikers- January 2027 Edition
-  KEEP [health] BIOSeedin Winter Innovation Partnering Summit @JPM Spotlight
-  KEEP [health] SF Pre-JPM Networking Run | Bio-Health Athletic Club
-  KEEP [health] J.P. Morgan 2027 Kick Off/ Brunch Networking by Reciprocal S
-  KEEP [health] Annual Healthcare Investor Brunch @JPM Week - Investor-Only 
-  KEEP [health] Persian Bioconnect at JPM
-  KEEP [health] JPM Kick-Off: Funding Early Technical Risk
-  KEEP [health] Duke Alumni in Health JPM 2027 Meetup
-  KEEP [health] The Future of Psychedelics: A Conversation with Rick Doblin,
-  KEEP [health] BioTools Innovator & 3DHeals
-  KEEP [health] Biotech Barbell Club JPM Lift Off
-  KEEP [health] Biomixer @JPM2027
-  KEEP [health] BLPN | JPM Healthcare Week
-  KEEP [health] Sip & Spark: JPM Week Biotech Reception
-  KEEP [health] 🇧🇪 Belgian Mixer | JPM Week 2027
-  KEEP [health] Principles of Brain Theory (2027)
-  KEEP [health] Hlx Biopharma Leadership Breakfast 2027 🧬
-  KEEP [health] ABD Capital Connect @ JPM Healthcare Week
-  KEEP [health] Coffee & Conversations with age1: JPM 2027 Kickoff
-  KEEP [health] Lux Capital x Benchling Executive JPM Breakfast
-  KEEP [health] Japan as a Strategic Partner for Global Drug Development
-  KEEP [health] JPM Healthcare Breakfast by Alterra Labs
-  KEEP [maybe] INNOPOLIS 바이오 프로그램 안내
+  skip [health] The Evening Ritual ⊹ Community Series ⊹ Las Vegas
+  KEEP [maybe] AI Walks - DCA - New Year Edition
+  skip [maybe] CereLeap Spot: Al Tennis Experience | CES 2027
+  skip [maybe] Beyond the Accessibility Prompt: What Testing Reveals About 
+  skip [maybe] KWEX Thursday Think Tank presents Own Your Schedule: Time Bl
+  skip [health] Physical AI Meets America’s Top Chains
+  skip [maybe] Reframe Systems Factory Tour
+  KEEP [health] Treehub AI in Health Founders Lunch with Henri Fernandez of 
+  skip [maybe] Mission Control Hackathon
+  KEEP [health] Step into JPM | A Coastal Walk with Winston Taylor
+  skip [health] The Deployment Room: 6 Active Funds, Funding Founders (Seed 
+  KEEP [health] Actuated Medical Private Investor Briefing - San Francisco
+  KEEP [health] Astia Investor Reception
+  KEEP [health] Uncovr at JPM 2027
+  KEEP [health] JPM Healthcare Week 2027 – VC & Startup Founder Mixer | San 
+  KEEP [health] NYC MedTech, BioTech, Pharma Pitch & Networking Event
+  KEEP [health] BioTech and Pharma Startups, Investors & Professionals Netwo
+  KEEP [health] BioTech and Pharma Startups, Investors & Professionals Netwo
+  KEEP [health] LA BioTech and Pharma Startups, Investors & Professionals Ne
   KEEP [health] BioTech, Pharma, MedTech Networking & Pitch Mixer
+  KEEP [health] BioTech and Pharma Startups, Investors & Professionals Netwo
+  KEEP [health] Healthcare Cybersecurity Lunch | JPM Week 2027
+  KEEP [health] JPM Healthcare Lunch by Alterra Labs
+  KEEP [health] Present to Lifesciences CVC's/VC's/angels during JP Morgan
+  KEEP [maybe] Global Innovation in Women's Health Pitch Showcase
+  KEEP [health] Women's Health Innovators @ JPM 2027
+  KEEP [health] Springboard Longevity Demo Day
+  KEEP [health] Scaling Healthcare Startups to $1Billion
+  KEEP [health] The Next Age of Cures: Barry Werth on Turning Science Into M
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] Women's Health Founder High Tea
+  KEEP [health] Beyond the Breakthrough: Where Biopharma, Healthcare & Capit
+  skip [maybe] B2B AI Mixer
+  KEEP [health] The ROI of AI in Regulatory Submissions: Peer AI × Tufts CSD
+  KEEP [health] [JPM2027] Rethinking IVF: New Biotechnologies for Better Out
+  KEEP [health] 2027 K-Bio Global Partnership @ JPM Week
+  KEEP [health] ⚕️ HealthTech Week ⚕️ VIP Reception @ Equinox Sports Club SF
+  KEEP [health] Rock Health JPM Happy Hour 2027
+  KEEP [health] Third Coast Foundry Midwest Biotech Startup Showcase
+  KEEP [health] Pharma in silica Private Investor Briefing - San Francisco
+  KEEP [maybe] Medicine Women
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] Sovereign Table San Francisco | Beyond the Exit
+  KEEP [health] NRF Founders & Funders Breakfast With Microsoft and NEA
+  KEEP [health] Stanford Cancer Institute Breakthroughs in Cancer: Daphne Ha
+  KEEP [health] CSO Breakfast ☕️🍳 | JPM 2027
+  KEEP [health] JPM Health Breakfast with Kindred Ventures
+  KEEP [health] 2027 Omios Breakfast & Breakthroughs - Novel Approaches to T
+  KEEP [health] Robotics & AI4S investment breakfast, Insights from CES and 
+  KEEP [health] Funding HealthTech (mini-summit) & Startup Pitch Semi-finals
+  KEEP [health] The CEO of Your Own Health: Building for the Consumer Who Do
+  KEEP [health] just people mingling
+  KEEP [health] JPM Innovation Networking Lounge
+  skip [maybe] Climate Working Group: What capital beyond venture needs to 
+  KEEP [health] 10th Future & Health Summit: Investment in the Age of AI
+  KEEP [health] JPM Week 2027 Health Tech Speaker Meetup in San Francisco
+  KEEP [health] Biotech & AI Coffee with Cycore
+  skip [maybe] Fireworks and Microsoft for Startups present GATHER: The Fou
+  skip [maybe] Data Science Lightning Talks
+  KEEP [maybe] Startup Pitch & Networking in Atlanta
+  KEEP [health] Entrepreneurs Roundtable 221 - New York City’s Longest-Runni
+  KEEP [maybe] Startup Pitch & Networking in Atlanta
+  KEEP [health] AI in Healthcare: From Pilot to Production — An Executive Di
+  KEEP [health] Cocktails & Capital™ | MedTech & HealthTech Innovation Night
+  KEEP [health] The Spotlight: A Celebration of MBC BioLabs Founders
+  KEEP [health] Center for Innovation Launch @ JPM (ACEP x EMIC)
+  KEEP [health] From Models to Medicine: Shaping the Future of Drug Discover
+  KEEP [health] Healthcare Investment Banking & Corporate Development Mixer 
+  KEEP [health] Healthcare VC Mixer during JPM Week 2027 | San Francisco
+  KEEP [health] The BioMed Summit - JPM 2027
+  KEEP [health] 🩺 Health Tech Breakthrough Summit | JPM Week SF | DEMO TABLE
+  KEEP [health] Apollo House 2027
+  KEEP [health] Proof over Promise: AI-Driven Scientific Discovery, Measured
+  KEEP [health] ⚕️ HealthTech Week ⚕️ Startup Pitch Competition (@JPM) with 
+  KEEP [health] JPM 2027 | Autonomous Healthcare Operations Summit
+  KEEP [health] The Self-Driving Lab: When AI Agents Meet the Wet Lab (JPM H
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] 🩺 Health Tech Breakthrough Summit | JPM Week SF
+  KEEP [health] JPM WEEK 2027 : HOW INDIA CAN FIX WOMEN'S HEALTH AT SCALE, A
+  KEEP [health] Robots on the surgical team
+  KEEP [health] JPM 2027 Amplify Funding Summit - Special Invitation For Inv
+  KEEP [health] Longitude Labs AI × Drug Discovery Happy Hour
+  KEEP [health] Multiplayer AI for Healthcare | JPM 2027
+  KEEP [health] ONE·SF at JPM Week: Oxonians in Health & Life Sciences
+  KEEP [health] > the programmable brain @ JPM Healthcare 2027
+  KEEP [health] The U.S. Healthcare Playbook: Navigating Regulation, Distrib
+  KEEP [health] The Next Frontier in Women's Brain Health
+  KEEP [health] Executive Dinner: Leveraging AI Agents
+  KEEP [health] Healthcare Founders Dinner at J.P Morgan Healthcare Conferen
+  KEEP [health] AI to Advance Medicine - Dean's Lecture Series
+  KEEP [health] Principles of Brain Theory (2027)
+  KEEP [health] The Healthcare Revolution Roundtable (STATION DC MEMBERS ONL
+  KEEP [health] SOPE Colorado Chapter meeting - January 2027
+  KEEP [health] Outrun the JPM Chaos: San Francisco Run & Walk hosted by Sti
+  KEEP [health] From Incubator to Independent Lab: Making Capital-Efficient 
+  KEEP [health] Silicon Valley Applied Longevity Translation Symposium@Stanf
+  KEEP [health] JPM Health TechBio Breakfast with Kindred Ventures
+  KEEP [health] ⚕️HealthTech Summit 2027⚕️(@JPM)
+  KEEP [health] Physical AI Meets Bio & Health | SOSV × First Citizens (JPM 
+  skip [maybe] Global Studies Internship Program Information Session
+  KEEP [health] The Next Innovation Economy: Evaluating AI and Emerging Tech
   daily LLM budget reached; the rest wait for tomorrow
-llm calls 220 (free cap 220/day), searches 30 (this month 240/900, free plan 1,000)
-dropped: {'not healthtech': 1390, 'past': 1, 'too far out': 204, 'no US city match': 32, 'duplicate': 10}
-scored 1924; 287 pass the healthtech filter for the site
-site/index.html: 177 events (49 curated + scraped)
+llm calls 220 (free cap 220/day), searches 30 (this month 270/900, free plan 1,000)
+dropped: {'not healthtech': 1354, 'past': 6, 'too far out': 205, 'no US city match': 33, 'duplicate': 10}
+scored 1897; 289 pass the healthtech filter for the site
+site/index.html: 232 events (49 curated + scraped)
