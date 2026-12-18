@@ -49677,5 +49677,2328 @@
   "fp": "873200dd1a62",
   "triage": "health",
   "researched": []
+ },
+ "luma:evt-YBrBtWCmTNQlXuh": {
+  "fp": "f7824e0d121a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RqM2wUOoplMu34b": {
+  "fp": "d38ad314fe6c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-t3FmkhmbQnUGH0h": {
+  "fp": "a842496816bc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-a9Z4BS8V7KaYCMK": {
+  "fp": "6deea31c6aa3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-FcvkIYg0SZlcHI2": {
+  "fp": "dbd4a9cbcca2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-nOVIEiKQbphlsg1": {
+  "fp": "0dcc8582e125",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-qTtmEHcRGRZeGsR": {
+  "fp": "77e0b2b98e48",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CnIn8Yj6CzWZqA0": {
+  "fp": "bc9aafeb5bb8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7qyG8goBiEtmiIl": {
+  "fp": "861446c75a95",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-vCbxNYuVFY7ECfd": {
+  "fp": "76d6a5b32773",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CtA3B7BI8q8AS9Q": {
+  "fp": "80165285bbd6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Q42gvm7h7nvOopB": {
+  "fp": "5b69033367b4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jpto6xfSVhKy3HZ": {
+  "fp": "3b0eb5e817c6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AAINxeIT9FTSnzY": {
+  "fp": "c2e0583eead1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-flHS5vRTadKV2N5": {
+  "fp": "0f077e982f4b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9rK0WZVynumry24": {
+  "fp": "929b52a26612",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-eZCGwq4uqiFknXC": {
+  "fp": "d787d3581416",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jvVsQzGbAClUyST": {
+  "fp": "abe70f1e4045",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DbwGeeJwytAfC1q": {
+  "fp": "f7d59a880c80",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bZlaeuAaA3ifNAz": {
+  "fp": "2e214d050d6c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-1VqmBOEMnVVzVvx": {
+  "fp": "e6fcf03caf90",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AMxtBRDiAHg46dV": {
+  "fp": "a84ef7e4178d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pCN9c5RNYJMKVMn": {
+  "fp": "51213b14a0c6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-gyocRBGXL5y2IFm": {
+  "fp": "b7b9fe59620a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pkigkNjjKk3fBmX": {
+  "fp": "e85bc0f146a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-E3GUIbrtANfL4nx": {
+  "fp": "805bdef13f8e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bT4ozlCH7JlA3WT": {
+  "fp": "3e224a2eb2bd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-p8bhGc1a0zETpbe": {
+  "fp": "89cb531b03ce",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-tFq37nBl202oMyh": {
+  "fp": "d904c78c040e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-VTfrYMhS2F1YyLp": {
+  "fp": "719862453b54",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-TPyXOZuORJDIj8g": {
+  "fp": "d1b93558b85e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-KPO0KLtKYqNc0ss": {
+  "fp": "10ff11e5d849",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-KvFLNjKzIaTvEcS": {
+  "fp": "ec1ecfe9467d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-n8oamE1AQz89AKz": {
+  "fp": "f16dbe5b612c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-s17e6tDRMCHmKbX": {
+  "fp": "d5e96b845afe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-rolWqWSTNGbdMpr": {
+  "fp": "9593937b5435",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-En1HrwrTrWYcLRu": {
+  "fp": "73acf2668803",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BBjFRA6XB0hetCx": {
+  "fp": "a343cc30c166",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ypnITlNIAQqRvjw": {
+  "fp": "17968eb624d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-5WEc7sEyJ7xT24Y": {
+  "fp": "0c6efd4c9762",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-y3V1POYoFUrTm0u": {
+  "fp": "c30e19c5210e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-MO1r6mdjDVGo92t": {
+  "fp": "ad2d115e0de3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CiMRVgagLNcvHnN": {
+  "fp": "9f63d7771897",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-j9weBM6fiN1ovy5": {
+  "fp": "4842eee926c1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-YwngUr2fXOiOm5c": {
+  "fp": "133bf894ecdb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-oYhzj2cJwCStDS4": {
+  "fp": "2f50d8614319",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-hpHGEyCc2cUou6Q": {
+  "fp": "bd68889ef794",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-5Xhkt4avncEmrM1": {
+  "fp": "39b32ff9f9aa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-n1oOoa6OdYHXJHs": {
+  "fp": "79e70c9c14c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-HH4Voo7T4k9PnYW": {
+  "fp": "670492bca33b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZBZGNjV98T9NjvD": {
+  "fp": "670492bca33b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-nFaTZ6nG42GDBrH": {
+  "fp": "a0e175440d9a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-8ItgpLi79UZrxGB": {
+  "fp": "f51432546611",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-qHmOm7xTQIg7FEq": {
+  "fp": "9ee0220ac82c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ANulbkHI484MtHA": {
+  "fp": "9e1c66482971",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZboK8a4DZJSZNG6": {
+  "fp": "e25a2f49cad2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RfFIvEx52TIhZ0r": {
+  "fp": "9ac06bcf7f86",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RtpOuqVwVX1GPrW": {
+  "fp": "b3a2cd5967f5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-95lDFmBWgDTDDos": {
+  "fp": "12f17e6c510e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/indras-awarehouse-nyc-ecstatic-dance-n-energy-technology/events/317868008/": {
+  "fp": "e53a87e9da97",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/new-york-software-tech-group/events/317785478/": {
+  "fp": "0bd8dabb2ea9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/baychi/events/317682506/": {
+  "fp": "dd2353fc5ebf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/bay-area-hiking-walking-wellness-club/events/317732671/": {
+  "fp": "670c122020d4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/smartrecoverysf/events/317624474/": {
+  "fp": "7b35758c7d75",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/gist-irl/events/317317848/": {
+  "fp": "e7ac6eedf717",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/bostongamedev/events/317553427/": {
+  "fp": "064c86b4bf32",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/lets-laugh-today-based-on-laughter-yoga/events/317123802/": {
+  "fp": "586c62c62e0b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/heal-one-world-films-yoga-mindfulness-and-social-justice/events/317794555/": {
+  "fp": "33067a038811",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/healing-movements-healthy-living-meetup/events/317589752/": {
+  "fp": "f5b703e3eda7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/long-beach-digital-storytelling-meetup-group/events/317707498/": {
+  "fp": "6172458506de",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/shannonrawls/events/317713370/": {
+  "fp": "9f1a0944b8c2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/northern-san-diego-photography-meetup/events/317646154/": {
+  "fp": "10635abeb3f5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/anti-social-media-club/events/317852510/": {
+  "fp": "c17d60ca18f7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/cannabiswellnessparty/events/317682602/": {
+  "fp": "79ed572a061e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/meetup-group-xyenvfym/events/317682239/": {
+  "fp": "113f54ca9606",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/digital-marketing-training/events/317619099/": {
+  "fp": "24da13071fbf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/chi4n6/events/317854839/": {
+  "fp": "836d5048b493",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/big-city-pickle/events/317647864/": {
+  "fp": "e830fc0903ef",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/iwanttodothatchicago/events/316360852/": {
+  "fp": "d8dd1d994f32",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/chicagoismyoyster/events/317191954/": {
+  "fp": "333d9e4c5e69",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-test-tribe-chicago/events/317739793/": {
+  "fp": "790405afabb2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/austin-fitness-wellness-events-with-sweatpals/events/317734985/": {
+  "fp": "ac5d006684c6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/communities-for-recovery/events/317696479/": {
+  "fp": "928ffa7e0651",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/roswell-energy-healing/events/317849416/": {
+  "fp": "a55e2e36e242",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/atlssn/events/316686743/": {
+  "fp": "c4f23aa46f80",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-open-mind-center-health-wellness/events/317751567/": {
+  "fp": "a5627c4b1dcb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-hike-meditation/events/317690855/": {
+  "fp": "a44e68030d69",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dc-metro-yoga-therapy/events/317664470/": {
+  "fp": "5115cb2e3a88",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dc-filmmakers/events/317567013/": {
+  "fp": "f030f7f0a3e8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dmv-pcos-support-group/events/317654578/": {
+  "fp": "05047446eb52",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/pgparks-health-and-wellness/events/317733752/": {
+  "fp": "38a700977507",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/atlanta-startup-founder-101/events/317497482/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c5506dfec978",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-ENk8sy5Uib0T42S": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This community gathering focuses on public health information and hosts COVID-safer events, centering people excluded from health spaces. Food, drink, and a shared television watch party are included. It suits community members, public health advocates, and individuals seeking accessible, COVID-conscious spaces.",
+  "evidence": [
+   "Host Health Stellium focuses on public health info that shapes culture and centers people excluded from health spaces, running COVID safer events since 2022."
+  ],
+  "fp": "99dcefc83dd6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-s1iSknXN1KEP8Nl": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Discover live product demos from early-stage builders, including Jason Lu, co-founder of AllyMD, which deploys AI agents inside clinics, and Neo Zhang, co-founder of DaoBrew AI, which builds an AI-native service platform where agents prepare regulated filings like FDA INDs for independent licensed expert review. Co-hosted by VentureDock / VC Nest, a founder-first Silicon Valley startup hub and early-stage fund backing startups in areas including health tech. This event suits founders, engineers, and health tech investors looking to see working AI products built by former Meta researchers and operators.",
+  "evidence": [
+   "Jason Lu: AllyMD, deploying AI agents inside clinics",
+   "Neo Zhang: DaoBrew AI, AI-native service platform where agents prepare regulated filings including FDA IND",
+   "VentureDock / VC Nest: founder-first Silicon Valley startup hub and early-stage fund backing startups in areas including health tech"
+  ],
+  "fp": "bcfef92663e2",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Oca9cWPOhU90ZOj": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a holiday workshop and networking mixer for AI filmmakers, designers, and digital storytellers hosted by PixVerse and DHgate, focused on creative video generation and digital commerce with no healthcare, health tech, or life sciences topics or participants mentioned."
+  ],
+  "fp": "ab3ce7590678",
+  "triage": "maybe",
+  "researched": [
+   "PixVerse"
+  ]
+ },
+ "luma:evt-csxiCcL60nQPff2": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8796d05f41cf",
+  "triage": "maybe",
+  "researched": [
+   "ash",
+   "jonathan w. y. gray",
+   "Jonathan W. Y. Gray"
+  ]
+ },
+ "luma:evt-g6V9pV68KZXSKAH": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.85,
+  "why_go": "This holiday gathering features a talk by Yiran Zhao, CEO of SomaBeats Health, which builds convenient and effective anti-anxiety and tension-relief technology. It suits founders, researchers, and students interested in health tech, behavioral health, and robotics.",
+  "evidence": [
+   "Yiran Zhao: CEO of SomaBeats Health, which is dedicated to bringing convenient and effective anti-anxiety and tension-relief technology to more people"
+  ],
+  "fp": "78d30a830e58",
+  "triage": "maybe",
+  "researched": [
+   "GELA Global",
+   "Antonio Gai",
+   "Chelsea Shi",
+   "Yiran Zhao",
+   "Andrew Zhang"
+  ]
+ },
+ "luma:evt-T2JF8OxwMHSiDkT": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "04df97727272",
+  "triage": "maybe",
+  "researched": [
+   "Arshi Chadha"
+  ]
+ },
+ "meetup:https://www.meetup.com/ac-aus/events/317707995/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general AI, data science, and tech networking hosted by Analytics.Club Austin, with no health, biotech, medtech, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "327f1a23c362",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/finding-hope-peer-support/events/317602657/": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This online gathering focuses on peer-led mental health support and coping skills, utilizing evidence-based therapeutic interventions like cognitive behavioral therapies and mindfulness-based stress relief. It suits individuals looking for mutual support and practical strategies to navigate mental health challenges. The event is relevant for anyone interested in community-based mental healthcare approaches.",
+  "evidence": [
+   "Event name: mental health support & coping skills",
+   "Description/Org research: Peer led mental health support & coping skills group utilizing evidence-based therapeutic interventions such as cognitive behavioral therapies and mindfulness-based stress"
+  ],
+  "fp": "d54598240ff6",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/entrepreneurs-chicago/events/317699740/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "427bc7c5025f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/new-york-artificial-intelligence-for-good-meetup-group/events/317830972/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "53986d5c261e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/austin-3dprinting/events/317810996/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about a citizen science astronomical observatory project.",
+   "No hosts, speakers, or topics related to health, health tech, tech-for-health, or life sciences are mentioned in the evidence."
+  ],
+  "fp": "a50e6008dc0a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/desi-outdoors-atl-nature-adventure-experience/events/317636212/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a 10K running meetup organized by DESI OUTDOORS (ATL), an outdoor recreation and hiking group.",
+   "No healthcare, health tech, biotech, pharma, or medtech topics, hosts, speakers, or sponsors are mentioned in the evidence."
+  ],
+  "fp": "5e3d103d29f0",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-g5c3EMjPFDmQAcV": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "This event focuses on mindfulness, communication, and platonic touch exercises. While one of the organizers, CJ Du Trieux, is active in the healthcare and life sciences investment community, the event itself is a community-building workshop unrelated to health tech, medicine, or research. It is best suited for individuals interested in personal wellness and community connection.",
+  "evidence": [
+   "The event is a workshop on communication, boundaries, and platonic cuddling.",
+   "CJ Du Trieux, a community builder, is linked to content regarding biotech, medtech, and health funding, but the event content is not professional or industry-related."
+  ],
+  "fp": "ea20ecced7db",
+  "triage": "maybe",
+  "researched": [
+   "fwb social",
+   "CJ Du Trieux"
+  ]
+ },
+ "localist:events.stanford.edu:54807503796719:2027-01-04": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear Liam Rose, health economist at Health Economics Resource Center (HERC) at VA Palo Alto, a government agency supporting VA economic research, discuss causal inference with observational data and AI. The talk explores how healthcare access and insurance shape patient behavior and outcomes. This suits researchers, health economists, and clinicians interested in healthcare policy and data methods.",
+  "evidence": [
+   "Event organizer: Stanford · Department of Surgery",
+   "Speaker Liam Rose: Health Economist, Health Economics Resource Center (HERC), VA Palo Alto Healthcare System",
+   "Talk Title: ' Causal Inference with Observational Data (and AI) '"
+  ],
+  "fp": "27956b234b5f",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/austin-langchain-ai-group/events/317417532/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d9db32fb83c3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/austin-startup-meetup/events/317741731/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ae756182f65f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-jXBA7WvyIsXWdyc": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.6,
+  "why_go": "Discover emerging tech including digital health and wellness solutions from Korean startups showcasing at the CES Korea Pavilion. Connect with international investors, corporate leaders, and startup partners during reverse pitching and networking sessions. This event suits founders, investors, and ecosystem partners interested in international health tech and digital solutions.",
+  "evidence": [
+   "K-STARTUP NIGHT @ CES 2027 features startups spanning Digital Health & Wellness, AI & Digital Solutions, and other industries",
+   "Hosted in conjunction with the CES 2027 Korea Pavilion featuring 108 innovative Korean startups"
+  ],
+  "fp": "bf94cf5929fc",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/startups-and-tech-events-in-san-francisco/events/316775659/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech networking event with no mentioned healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or participants in the evidence."
+  ],
+  "fp": "c02e50557647",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-sUkIedPyLdGeDEq": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Hear from David Hogan, Managing Director, and Dr. Emily Finley, Au.D., Audiologist at ELEHEAR, an AI hearing company, on the future of AI-driven hearing care and remote devices. You will explore how artificial intelligence is moving hearing tools beyond simple amplification and changing the landscape of home-based care. It suits founders, industry professionals, and clinicians interested in the intersection of artificial intelligence and audiology.",
+  "evidence": [
+   "Event topic is hearing care and AI hearing devices",
+   "David Hogan: Managing Director, ELEHEAR (AI hearing company)",
+   "Dr. Emily Finley, Au.D.: ELEHEAR Audiologist"
+  ],
+  "fp": "65fd9198f789",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-Pcr9oyJdd0XBSqO": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a book club discussing 'The Barakah Effect' by Mohammed Faris",
+   "No healthcare, health tech, or life sciences topics, hosts, or participants mentioned"
+  ],
+  "fp": "cada40ece124",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-3LJ6xYASa1bopvm": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "df7b3d5d1cc9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/nyc-web-accessibility-meetup/events/317566365/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about web accessibility and AI-assisted frontend development with no healthcare, health tech, or life sciences context or participants given."
+  ],
+  "fp": "3d7a4de34015",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/chicago-tech-exchange/events/317387941/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1e804f195ec0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-wunjiqwfdYlov7Z": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9cb423a48e11",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-bMsB1IvwopNx2Zs": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0a8f6d0b96c2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-bOxIBqYP7FqEHcE": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This invitation-only evening brings together enterprise AI and R&D leaders, biotech executives, founders, and investors during JPM Healthcare Week to discuss biological models and research practice. Attendees can join discussions on infrastructure, capital decisions, and emerging workflows in scientific AI. It suits researchers, founders, and investors building at the intersection of biology, AI, and healthcare.",
+  "evidence": [
+   "Event takes place during JPM Healthcare Week",
+   "Topics include biological models, enterprise R&D, pharma and biotech executives, scientific AI founders, and healthcare researchers"
+  ],
+  "fp": "46f493075a59",
+  "triage": "health",
+  "researched": []
+ },
+ "localist:events.stanford.edu:54807816107362:2027-01-11": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear Liam Rose, health economist at the Health Economics Resource Center, VA Palo Alto Healthcare System, a government agency supporting economic research to increase healthcare efficiency and value, discuss smart cohort and cross-sectional analyses using AI. The session is organized by Stanford · Department of Surgery, the Department of Surgery at Stanford University School of Medicine. It suits researchers, health economists, and clinicians interested in healthcare access, policy improvement, and the practical application of AI in health research.",
+  "evidence": [
+   "Event organizer: Stanford · Department of Surgery",
+   "Speaker Liam Rose, PhD: Health Economist, Health Economics Resource Center (HERC), VA Palo Alto Healthcare System"
+  ],
+  "fp": "153431595fd2",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-R6VuTgdmGRsLPXz": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "03a934817573",
+  "triage": "maybe",
+  "researched": [
+   "Tori Hanson"
+  ]
+ },
+ "luma:evt-bJrNTcX4Oi0vdol": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "50d64c68c76c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-grpFItWAhXryP73": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Teams build practical local tools, with health-focused examples like an allergy calendar tracking cedar fever explicitly encouraged as project themes. It suits builders, developers, and tech enthusiasts interested in applying automation tools to everyday problems, including public health and environmental tracking in Austin. Expect a hands-on evening of rapid prototyping and local networking.",
+  "evidence": [
+   "Event description suggests building an allergy calendar that warns you when cedar fever is about to hit as a project idea."
+  ],
+  "fp": "3893f7312ff8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-L6xaIQ2MBY72bjA": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with biotech founders, health system innovation leaders, and investors from the Midwest ecosystem during J.P. Morgan week. Nader Elrashidy, founder and chief advisor at Viper Advisors, which works in biotech and pharma business development, finance, and venture, helps host the gathering alongside J.P. Morgan Life Sciences Commercial Banking and Cooley. It suits biotech founders, executives, and investors looking for informal networking within the Midwest life sciences community.",
+  "evidence": [
+   "Event topic: Midwest biotech ecosystem gathering during J.P. Morgan week",
+   "Host Nader Elrashidy: Founder & Chief Advisor, Viper Advisors, with 25 yrs in biotech/pharma BD, finance & venture",
+   "Co-hosted by J.P. Morgan Life Sciences Commercial Banking and Cooley"
+  ],
+  "fp": "286e27bc66e6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-kSlqhJHQA587vMs": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with leaders from Protege, a data and evaluation platform for AI in healthcare, and Evidation, which collects wearable, survey, and clinical data to build AI-ready cohorts and insights. Discussions center on real-world health data, drug discovery, and predictive models during the J.P. Morgan Healthcare Conference. This evening suits health tech founders, biopharma data leaders, and investors looking to explore how frontier AI and real-world health data intersect.",
+  "evidence": [
+   "Protege is the data and evaluation platform for AI in healthcare",
+   "Evidation collects wearable, survey, and clinical data over time and turns it into AI-ready cohorts, evidence, and insights",
+   "Event held during the 45th Annual J.P. Morgan Healthcare Conference"
+  ],
+  "fp": "09342b01f095",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-G8Y5DDtac1eRmT0": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This event focuses on the critical challenge of ensuring AI agents provide safe, accurate medical guidance to patients. You will hear from experts like Dr. Paul R. Billings, CMO at Basion (a company that helps healthcare innovators make AI agents safe for patients), and Charlene Son Rigby, CEO at Global Genes (a patient advocacy organization for rare diseases). It is well-suited for healthtech founders, AI developers, and clinical researchers interested in the practical safety guardrails required for deploying patient-facing AI tools.",
+  "evidence": [
+   "Basion: a patient safety company that helps healthcare innovators make AI agents safe for patients.",
+   "Dr. Paul R. Billings: CMO at Basion.",
+   "Charlene Son Rigby: CEO at Global Genes.",
+   "David Apple: Founder and CEO at Shark Tooth Bio.",
+   "Merage Ghane: Director of Responsible AI in Health at CHAI.",
+   "Dr. Alex Fay: Assistant Professor of Neurology at UCSF Benioff Children's Hospital.",
+   "Mohsen Hejrati: Founder and CEO at Basion.",
+   "Event topic: Building safe AI agents for patient health journeys."
+  ],
+  "fp": "b95443682f45",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-HWAPj5txZIIloPN": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Discover five emerging French TechBio companies presenting breakthroughs in AI-powered diagnostics, precision oncology, genomic medicine, predictive surgery, and brain health during JPM Healthcare Week. Connect with investors, pharmaceutical executives, and business development leaders over breakfast while exploring licensing, investment, and partnership opportunities. This session suits biotech founders, healthcare investors, and pharma executives looking for early-stage transatlantic innovation.",
+  "evidence": [
+   "Event topic: AI, Drug Discovery, Precision Medicine, startup pitches from 5 TechBio companies in JPM Healthcare Week",
+   "Co-organized by Cathay Innovation, a global venture capital firm investing in healthcare and life sciences"
+  ],
+  "fp": "bd2b1c4cf727",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-WXYw4aP3CP0Fx5q": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.85,
+  "why_go": "Connect with local founders and builders exploring artificial intelligence applications, including host Lyla, an AI governance and quality engineering leader with experience in healthcare technology. It suits NYC-based founders, builders, and professionals interested in general AI who want to network with peers across various sectors, including health tech.",
+  "evidence": [
+   "Host Lyla has 15 years of experience across insurance, finance, and healthcare technology, focusing on trustworthy GenAI and Agentic AI systems.",
+   "Event is an informal afterwork meetup for entrepreneurs, founders, and builders working with AI."
+  ],
+  "fp": "853cf7463bd7",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-SNrJND5nw1czN88": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f27669ac4a60",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-iGnhYdGoddKQGMS": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "SuperDial, which hosts this event, brings together owners and operators across health tech and the broader healthcare industry to celebrate a recent funding milestone and connect over a meal. It suits founders, operators, and investors in healthcare and health tech looking to network during JPM week in the San Francisco Bay Area.",
+  "evidence": [
+   "Event title: Agent Resolutions: A HealthTech Happy Hour",
+   "Organizer: SuperDial, which announced its Series B in December",
+   "Description: happy hour with owners and operators across health tech and the broader healthcare industry during JPM week"
+  ],
+  "fp": "58e1d8f907ca",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-9OtaWjArbREWGaI": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "The event description focuses on a general women's networking and community-building group called The Commwell.",
+   "There is no mention of health, health tech, life sciences, or any specific professional focus on those sectors in the provided description or host information."
+  ],
+  "fp": "48e336ffdaec",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-2xBUx2L9IM5lqmI": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "Chalk it Up! is a research seminar series hosted by UC San Diego that features short, accessible chalk talks on biological sciences research by graduate students, followed by networking coffee hours. It suits undergraduate and graduate students, as well as researchers looking to explore interdisciplinary biological research or hone science communication skills in a low-stakes setting.",
+  "evidence": [
+   "Chalk it Up is a research seminar series aimed at providing a platform for graduate students to present their research in the biological sciences",
+   "hosted by UC San Diego"
+  ],
+  "fp": "7eed70755a6c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-vyh17Hghdi4wK3b": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "Flavio Valencia, founder of Quickshots, an operating system that transforms film and TV IP into AI-ready data for unlimited media AI workflows, showcases how content scales across formats. It suits founders and technologists interested in AI-driven data pipelines and media transformation workflows. The event is relevant as it explores advanced AI data processing techniques applicable to complex media datasets.",
+  "evidence": [
+   "Host Flavio Valencia: founder of Quickshots, operating system that transforms film and TV IP into AI-ready data for unlimited media AI workflows"
+  ],
+  "fp": "2e66c79cd2df",
+  "triage": "maybe",
+  "researched": []
+ },
+ "localist:events.cornell.edu:54813953037890:2027-01-20": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "This virtual information session covers Cornell University's Chemical Engineering M.Eng. program, which includes a specific focus area in Medical and Industrial Biotechnology alongside data science, energy, and engineering topics. Attendees will learn about admissions, the flexible curriculum, immersive team capstone projects, and career outcomes. It suits prospective graduate students and STEM professionals looking to transition into careers in medical biotechnology and related fields.",
+  "evidence": [
+   "Cornell University runs a one-year Chemical Engineering Master of Engineering program.",
+   "The program includes Medical and Industrial Biotechnology as one of its three focus areas."
+  ],
+  "fp": "293e59b10f7f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-2ZR3KTMmb4OCDGM": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "09216a0a6410",
+  "triage": "maybe",
+  "researched": []
+ },
+ "localist:events.weill.cornell.edu:54813730662384:2027-01-22": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Hear Dr. Thomas Keane, Assistant Secretary for Technology Policy in the US Department of Health & Human Services, discuss the integration of artificial intelligence into imaging. Weill Cornell Medicine, an academic medical center, hosts the session. This suits clinicians, researchers, and health tech founders interested in policy shifts and AI applications in radiology.",
+  "evidence": [
+   "Dr. Thomas Keane: Assistant Secretary for Technology Policy in the US Department of Health & Human Services",
+   "Organizer: Weill Cornell Medicine"
+  ],
+  "fp": "8f836622b9c5",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-fFQ261GVko7wIUP": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 1.0,
+  "why_go": "This hackathon focuses on applying AI to pediatric care, covering tracks like chronic disease and adolescent mental health. It brings together clinicians, engineers, and families to solve real-world challenges in pediatric healthcare. This event suits clinicians, researchers, and students interested in the intersection of artificial intelligence and pediatric medicine.",
+  "evidence": [
+   "PLAiGround is the Pediatric Lab for AI, which focuses on using AI to advance pediatric care.",
+   "The hackathon tracks include early childhood, chronic disease, and adolescent mental health.",
+   "The event is designed for clinicians, engineers, data scientists, and students."
+  ],
+  "fp": "85ddda06f952",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-7X0Madmzdfb7y3n": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This summit focuses on the intersection of health and sports innovation, featuring experts like Robin McIntosh of Avela Health, which builds digital mental health solutions, and Noël Pugh of Lōvu Health, which develops maternal health technology. Attendees will hear from representatives of Kaiser Permanente, a large integrated healthcare provider, and participate in a pitch competition centered on health and sports technology. It is well-suited for founders, investors, and clinicians interested in the latest advancements in digital health and performance monitoring.",
+  "evidence": [
+   "Event title: Health & Sports Innovation Summit",
+   "Presenting sponsor: Kaiser Permanente, a large integrated healthcare provider",
+   "Speaker Robin McIntosh: Avela Health, which builds digital mental health solutions",
+   "Speaker Noël Pugh: Lōvu Health, which develops maternal health technology",
+   "Pitch competition focus: HealthTech and SportsTech"
+  ],
+  "fp": "e5e02398057e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-G6nBvll9Rpgho6Z": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Hear from Katrine Bosley, venture partner at Advent Life Sciences, a fund backing life sciences, and former CEO of Editas Medicine, which builds CRISPR-based genome editing, and Avila Therapeutics, which develops covalent small molecule medicines. Moderated by William Chin, professor emeritus at Harvard Medical School and former senior vice president at Eli Lilly, which discovers and develops prescription medicines. This suits biotech founders and CEOs looking to learn from experienced leaders who have taken drug candidates into the clinic.",
+  "evidence": [
+   "Katrine Bosley: Venture Partner at Advent Life Sciences, former CEO of Editas Medicine (CRISPR-based genome editing) and Avila Therapeutics (covalent small molecule medicines)",
+   "Prof. William Chin: Bertarelli Professor of Translational Medical Science and Professor of Medicine Emeritus at Harvard Medical School, former Senior Vice President for Discovery Research and Clinical Investigation at Eli Lilly"
+  ],
+  "fp": "137a93930e67",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Axtue0FDYTAZht3": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Hear from Anne Wintemute and Anne Sallaska, co-founders of Aimee Says, a private AI-powered tool that empowers victims of intimate partner violence by turning confusing experiences into actionable clarity. This session suits technologists, founders, and community members interested in how AI can be applied to vulnerable populations and personal safety within health and social support contexts.",
+  "evidence": [
+   "Anne Wintemute and Anne Sallaska, co-founders of Aimee Says, developed a private AI-powered tool that empowers victims of intimate partner violence.",
+   "Event organized by Boulder WiMLDS focusing on data science and AI applications."
+  ],
+  "fp": "0b145065f3b6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-Co7zn4IRGE5BLNL": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cde043afb6ba",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-kGySFym6FHgQCwe": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "99537006ba06",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-9inOdXJQxGBWKTY": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.95,
+  "why_go": "This mixer at the David Geffen School of Medicine connects UCLA students to find teammates, form groups, and pitch tech solutions for prize money. It is co-hosted by DGSOM MedTech for All, DGSOM Business in Healthcare, the Healthcare Business Association (HBA), and the Easton Technology Management Center. It suits UCLA students, especially founders and builders looking to team up across disciplines for a health-focused innovation challenge.",
+  "evidence": [
+   "Event name: Innovation Challenge Health-Tech Mixer",
+   "Co-hosted by DGSOM MedTech for All, DGSOM Business in Healthcare, the Healthcare Business Association (HBA) and the Easton Technology Management Center",
+   "Location: David Geffen School of Medicine, UCLA",
+   "Target audience: UCLA students looking to develop a tech solution and pitch it for prize money"
+  ],
+  "fp": "45abf3cb5367",
+  "triage": "health",
+  "researched": []
+ },
+ "localist:events.weill.cornell.edu:54808822651922:2027-01-28": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Discover early-stage university spinouts and venture teams presenting across therapeutics, digital health, and software tracks from Weill Cornell Medicine, an academic medical center. Hear insights on pre-seed and translational investment from Howard Morgan, Co-Vice Chair of the Cornell University Board of Trustees, alongside Alice Li, Executive Director of CTL, the technology licensing office. Suits investors, founders, and industry partners looking for licensing opportunities, sponsored development, or early-stage health and biotech investments.",
+  "evidence": [
+   "Event organizer: Weill Cornell Medicine",
+   "Presenting teams from Weill Cornell Medicine and CTL's Ignite program",
+   "Tracks include Therapeutics and Digital Health",
+   "Fireside chat with Howard Morgan, Co-Vice Chair of the Cornell University Board of Trustees, moderated by Alice Li, Executive Director of CTL"
+  ],
+  "fp": "3e6d1b2ea6ab",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-bXoAmoerWGlxveJ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5cd35d3a3a76",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-clbfE9IkjQN68oL": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "da123bacaef4",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-ZcEUzAxfvkr9KD2": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on general community-building, personal commitments, and co-working for women, with no specific connection to healthcare, health tech, or life sciences in the provided evidence. It suits individuals looking for general peer support, networking, and co-working spaces.",
+  "evidence": [
+   "Event topic is 'Commitments, Not Resolutions' for general community and peer support",
+   "Organizer The Commwell is described as a women-built network for wealth, community, and support with no health-specific focus mentioned in the text"
+  ],
+  "fp": "25435787a6d0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-G88GU3Yphi6UVjN": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Discover emerging global biomanufacturing and industrial biotech startups during a pitch session featuring six Japanese companies, including bitBiome, which uses a proprietary gene database and AI for enzyme development, and Fermelanta, which produces high-value natural compounds. You will also hear insights on scaling from Coppelia Marincovic, partner at Syensqo Ventures, a venture fund, and Alex Hall-Daniels, principal at SOSV NY, an office of a venture capital firm. It suits investors, corporate partners, and startup founders interested in cross-border biotech collaborations and biomanufacturing commercialization.",
+  "evidence": [
+   "Coppelia Marincovic: Partner at Syensqo Ventures",
+   "Alex Hall-Daniels: Principal at SOSV NY",
+   "bitBiome: leverages its proprietary database of 4B+ microbial genes and AI to develop novel enzymes, microbial strains, and industrial products",
+   "Fermelanta: produces high-value natural compounds for food, nutraceutical, and cosmetic applications"
+  ],
+  "fp": "7b18068d5ecb",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-oxTeVw2NJyAoKOy": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "af53e2533950",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-ANvDsmLblTWA7qJ": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Hear experienced executives share practical lessons on scaling a growing company, navigating fundraising milestones, and building scalable financial and operational infrastructure. The discussion features Benjamin Pascal, chief business officer at Allergen Alert; Todd Johnson, MD, MBA, CEO of Kashi Clinical Laboratories; and Tiffany Wilson, a medtech executive and board director. It suits life sciences founders, executives, finance and operations leaders, and investors preparing for their next stage of growth.",
+  "evidence": [
+   "Event is part of BioBuzz’s Insights to Impact Series for life sciences industry leaders",
+   "Focuses on scaling a life sciences company and preparing for Series A and beyond",
+   "Benjamin Pascal, Chief Business Officer, Allergen Alert",
+   "Todd Johnson, MD, MBA, CEO, Kashi Clinical Laboratories",
+   "Tiffany Wilson, CEO, Medtech Executive, Board Director"
+  ],
+  "fp": "684512dab85b",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-NamT0qoinaH3MQd": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with local founders, clinicians, operators, and investors at this monthly gathering focused on healthcare and health tech. It suits professionals, builders, and investors in the Miami area looking to expand their local network in the sector. The event offers a casual space to meet others working across health and technology.",
+  "evidence": [
+   "Event name: Miami Health Tech Meetup: Health Tech Flock",
+   "Description: Miami's go-to monthly happy hour for healthcare and health tech — founders, clinicians, operators, investors, and everyone in between.",
+   "Organizer: Health Tech Flock"
+  ],
+  "fp": "d5710189ce7d",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-c4M2SOxNnUWvCLX": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with local doctors to learn about their patient care philosophy and approaches to helping injured workers return to work. Network over dinner with fellow local professionals, risk managers, adjusters, and nurses in the workers' compensation community. It suits healthcare professionals, risk managers, and nurses working in workers' compensation who want to build local clinical relationships.",
+  "evidence": [
+   "Event description: 'meet our doctors... how they're helping injured workers return to work, and network with fellow local professionals'",
+   "Target audience: 'local risk managers, adjusters, and nurses in the workers' compensation community'"
+  ],
+  "fp": "6f26935b0b75",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-wuzGC7aF6qkNGV3": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Discuss a live-simulated AI agent attack and machine-speed incident response in a private executive dinner setting. Features Christopher Frenz, CISO at Rectangle Health, which provides healthcare technology and payment solutions. Suited for healthcare and health tech CISOs, technology leaders, and executives looking to harden their security postures against advanced AI threats.",
+  "evidence": [
+   "Moderator Christopher Frenz is CISO at Rectangle Health, which provides healthcare technology and payment solutions."
+  ],
+  "fp": "a303fed437e5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-BFOakzjgn35Rsy3": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Tour the Chicago space of Inner Method, which provides personalized neuro-wellness and mental health care, and see technologies like TMS, PRISM EEG neurofeedback, and vagus nerve stimulation in action. Meet Vivek Yanamadala, MD, co-founder and chief medical officer, and James Dy, PharmD, co-founder and chief operating officer, as they walk through personalized care plans. This suits clinicians, founders, researchers, and prospective clients interested in advanced mental health technologies and personalized brain wellness.",
+  "evidence": [
+   "Event description for Inner Method, which offers personalized neuro-wellness and mental health care including TMS, PRISM EEG neurofeedback, EEG brain mapping, and vagus nerve stimulation",
+   "Host Vivek Y. listed as Vivek Yanamadala, MD, Co-Founder & Chief Medical Officer",
+   "Host James D. listed as James Dy, PharmD, Co-Founder & Chief Operating Officer"
+  ],
+  "fp": "40f5359e2a65",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-kP3qZstU0QOdb45": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "aca6851c0cab",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-UhXNxExeBk2GjmL": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Hear from founders and builders tackling deep tech, with targeted scope for biotechnology among fields like defense, space, and energy. Mat Vogels, investor at Harpoon Ventures and Black Flag, which invests in critical technologies, helps host the evening. This gathering suits aspiring and current founders, engineers, and researchers exploring hard tech ventures.",
+  "evidence": [
+   "Event targets current founders in bio alongside defense, space, energy, robotics, compute, and advanced manufacturing",
+   "Mat Vogels: investor at Harpoon Ventures and Black Flag"
+  ],
+  "fp": "8f6d40b8faec",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-3P4bMpBq18mgIpT": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.85,
+  "why_go": "Explore enterprise AI governance and automation use cases that directly touch healthcare alongside other sectors. Discuss best practices for running an AI strategy with StackAI, an organizer offering a no-code platform for building and deploying AI agents with HIPAA compliance. Suits technology leaders, digital transformation directors, and IT executives looking to safely scale enterprise automation.",
+  "evidence": [
+   "Organizer StackAI specializes in enterprise AI solutions with HIPAA compliance",
+   "Key topics include AI applications in health care",
+   "Event covers secure AI agent governance and enterprise operations"
+  ],
+  "fp": "812485b476cc",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-7AtMZkunqikzXvv": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fcccf41f0cda",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-IpUm1KrStEtLJ2P": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Ten early-stage startups present their AI and healthcare projects on the Stanford campus, featuring judges from Pear VC, a venture capital firm. Attendees can hear live feedback and network with founders, researchers, and investors. This event suits early-stage founders, investors, and researchers looking to connect within the health AI ecosystem.",
+  "evidence": [
+   "Event topic: 'Treehub x Pear VC AI in Health Pitch Night'",
+   "Ten early-stage AI and health startups pitch to Eddie Eltoukhy and Andrew Parambath of Pear VC",
+   "Treehub invests in early AI and health companies"
+  ],
+  "fp": "42ff251ad707",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-GQXyUjxuEhBUGPj": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "Hear Nina Beguš, researcher at the Center for Science, Technology, Medicine & Society, UC Berkeley, discuss her work on AI and humanities alongside pairings of writers and artists exploring human-machine interaction. This evening suits researchers, writers, and technologists curious about the cultural and philosophical dimensions of artificial intelligence. It offers a creative perspective on how we communicate and build meaning alongside computational systems.",
+  "evidence": [
+   "Nina Beguš: Researcher at the Center for Science, Technology, Medicine & Society, UC Berkeley, and editor of First Encounters with AI"
+  ],
+  "fp": "72724306edc2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-TFek5NpdokEYwuV": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f5509f3ef0f5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-dwThO7UXs7tSJH5": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local peers over lunch for informal conversation and referral-building in direct patient care. Hosted by Page Crane with OCD Anxiety Centers. It suits clinicians and mental health practitioners looking to share clinical perspectives and build a supportive professional network in the Seattle area.",
+  "evidence": [
+   "Event is a Clinicians Only Lunch hosted by Page Crane with OCD Anxiety Centers and Janelle Jensen with Orca Counseling",
+   "Targeted at clinicians working in direct patient or client care"
+  ],
+  "fp": "baeeec1efe19",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-oMjSRuyT8FV7fxz": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Empire Medical Training, which provides continuing medical education for physicians and other healthcare professionals, hosts a one-day workshop on non-surgical hair restoration using PRP and PDO threads. Attendees learn scalp anatomy, clinical evaluation of various types of alopecia, and hands-on injection and thread placement techniques. It suits licensed medical professionals like MDs, DOs, NPs, and RNs wanting to add regenerative and aesthetic hair-loss treatments to their clinical practice.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education for physicians and other healthcare professionals",
+   "Event topic: non-surgical hair restoration training covering PRP and PDO threads",
+   "Target attendees: MDs, DOs, NPs, RNs, and other licensed healthcare professionals"
+  ],
+  "fp": "dcc950d58dec",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-lJxRYFAHDmK4MRW": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Explore gut health, digestion, hormonal changes, perimenopause, and chronic pain management in an open, candid setting. The event features experts including Erica Chen, founder of Unicorn Dynasty, which hosts the gathering, and Dr. Timaree, a human sexuality educator, consultant, and sexologist. This evening suits women and individuals curious about body literacy, holistic wellness, and self-advocacy.",
+  "evidence": [
+   "Event topic covers gut health, digestion, hormonal changes, and pain",
+   "Erica Chen: founder of Unicorn Dynasty, host of the event",
+   "Dr. Timaree: human sexuality educator, freelance writer, and consultant in Human Sexuality"
+  ],
+  "fp": "e5c4d0c9db65",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-iI2itbZigTiWYsn": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This small, casual get-together brings together healthcare and digital health professionals to network, share experiences, and play games in Washington DC. It suits local clinicians, digital health founders, researchers, and professionals working in healthcare who want to connect with peers in a relaxed setting.",
+  "evidence": [
+   "Event title: Healthtech Mindscape: Greet & Meet",
+   "Description: a small, casual get-together for healthcare and digital health professionals"
+  ],
+  "fp": "30f45fa4d57f",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-kbURbtUvgZ1B8vM": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This hackathon includes a dedicated track focused on teen health and wellbeing, encouraging participants to build solutions for real-world health challenges. It is a practical opportunity for students interested in health tech to prototype new ideas and receive mentorship from engineers and founders. This event is well-suited for high school students interested in health innovation and those looking to apply technical skills to the healthcare sector.",
+  "evidence": [
+   "Event description explicitly lists 'Health: teen health and wellbeing' as one of the three challenge tracks.",
+   "Event encourages participants to build a company around a health problem they deal with themselves."
+  ],
+  "fp": "e7956089c98e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-0fknVFImiHkv7uv": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Gain hands-on clinical training in botulinum toxin procedures, covering facial anatomy, precision injection techniques, and safety protocols. Learn from Empire Medical Training, which provides continuing medical education and procedural training for healthcare professionals. This session suits physicians, nurses, dentists, and other licensed clinicians looking to expand their practice's aesthetic and therapeutic offerings.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Event is Botulinum Toxin Training for physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "1461cbcaecde",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-DxeTPZMr0Xwi0To": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers working on therapeutics, diagnostics, and clinical trials during a casual walk along the Contra Costa Canal Trail. It suits professionals and researchers in the biopharma space looking for local, low-pressure networking.",
+  "evidence": [
+   "Organized by Diablo Valley Bio Pharma Networking Group",
+   "If you have experience in developing Therapeutics or Diagnostics or being involved in clinical trials"
+  ],
+  "fp": "dde35e879ab4",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-7kRM5aEAKaiuSwG": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a women-only beginner golf clinic by The Fairway Social Club with no healthcare, health tech, or life sciences topics or participants mentioned."
+  ],
+  "fp": "beca19c28166",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-fvTsEvWwTHkBqnN": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn hands-on facial rejuvenation and dermal filler techniques through a clinical curriculum focused on facial anatomy, injection methods, and complication management. Led by Empire Medical Training, a provider of continuing medical education for healthcare professionals. This suits physicians, nurses, dentists, and other licensed healthcare professionals looking to expand their clinical practice into aesthetic medicine.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals.",
+   "Stephen Cosentino: founder of Empire Medical Training."
+  ],
+  "fp": "85e143e11e68",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-SZHEsdXomF6UFw9": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is a general social and wellness gathering focused on breathwork and conversation for women. It does not feature healthcare, health tech, or life sciences topics, hosts, or speakers based on the provided text.",
+  "evidence": [
+   "Event description: 'An evening for women who are ready to exhale' involving breathwork on the sand and food.",
+   "No healthcare, health tech, or life sciences topics or participants mentioned in the evidence."
+  ],
+  "fp": "fd60975992ac",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-GXzMvGOTXiDCs48": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Lyla Sulaiman, an international brand strategist and certified LEGO Serious Play facilitator who has guided leadership teams across healthcare, leads this hands-on workshop using the LEGO Serious Play method. Through a 3D planner canvas, participants design a roadmap for 2027 to turn priorities into actionable plans. This session suits healthcare executives, entrepreneurs, and professionals seeking strategic clarity and alignment for the year ahead.",
+  "evidence": [
+   "Lyla Sulaiman: international brand strategist, workshop designer, and certified LEGO Serious Play facilitator who has guided leadership teams across healthcare"
+  ],
+  "fp": "5d5026160b65",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Iw1KLHQChkAA7MX": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "50a40c1d09f3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-g0ymnxp87KQb7vj": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about AI, Web3, and real-world assets (RWA tokenization, stablecoin payments, digital asset infrastructure)",
+   "No healthcare, health tech, or life sciences topics, hosts, speakers, or participants mentioned"
+  ],
+  "fp": "6941135d1c08",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-icU7VBMF7Ly7fhc": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is an internal sales kickoff for Sollis Health employees and team members, not a public event for health tech professionals or external attendees."
+  ],
+  "fp": "da91a4ca3b36",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-j4o1MLFOypSHOA7": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is an internal sales kickoff for Sollis Health employees, not a public event for attendees in healthcare or health tech."
+  ],
+  "fp": "7bea2f30e445",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-zt2FGUSvqQb3TUa": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Hear details on Pharma in silica, a preclinical-stage oncology company developing precision chemotherapy using a silica-based nanocarrier. Learn about its lead product candidate, OpPacli, which is advancing toward an IND filing, alongside three novel prototypes for licensing. It suits direct and active accredited investors looking to fund oncology therapeutics and drug delivery platforms.",
+  "evidence": [
+   "Event for Pharma in silica, a preclinical-stage oncology company developing precision chemotherapy: a novel treatment designed to poison the tumor and spare the patient",
+   "Lead candidate OpPacli advancing toward an IND application"
+  ],
+  "fp": "40036330d46b",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-YDUtZbuBAFDFVNp": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This lunch and learn features platform updates and a game show hosted by the Viant Pharma and Healthcare team, with contributions from Randy Doerr, account director for pharma and healthcare at Viant. It suits pharmaceutical and healthcare professionals looking to connect with peers and learn about industry updates in a relaxed setting. It is relevant for those working in the pharma and health sectors.",
+  "evidence": [
+   "Event hosted by the Viant Pharma and Healthcare team",
+   "Host Randy Doerr: Account Director, Pharma/Healthcare at Viant"
+  ],
+  "fp": "380e85835846",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-OnMHNA8XSj3wchF": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This invitation-only investor day at Stanford brings together emerging life sciences entrepreneurs, institutional investors, family offices, and strategic capital for pitches and underwriting conversations. It suits early-stage life sciences founders seeking funding, as well as investors and capital providers looking to discover new university-backed biotech and healthcare ventures.",
+  "evidence": [
+   "Stanford's next generation of Life Sciences founders",
+   "One-day, invitation-only investor day at Stanford bringing together Life Sciences students, CRE Titans, family offices, institutional investors, and strategic capital"
+  ],
+  "fp": "74c6f79fb5b6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-QHW3j5WmrEd8eUd": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about Letter AI, a revenue enablement platform powered by generative AI, with no mention of healthcare, health tech, or life sciences in the evidence."
+  ],
+  "fp": "1b238ddb2ac9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-aq0LvEFNUXNCcMU": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Learn how to secure insurance reimbursement and plan for commercial acquisition beyond initial FDA clearance. Chris Hanna, founder and CEO of Walnut Hill Medical, which works with medical device companies on reimbursement and market access, shares practical strategies for navigating commercialization. It suits early-stage founders, researchers, and university innovators developing medical devices who need to plan their market path early.",
+  "evidence": [
+   "Event topic covers medical device reimbursement, market access, and acquisition",
+   "Chris Hanna: founder and CEO of Walnut Hill Medical, a firm that works with medical device companies on reimbursement and market access"
+  ],
+  "fp": "d6ee83233cb2",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-FZEH2J11V6EJksu": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general networking gathering for entrepreneurs, investors, and tech enthusiasts from the French and NYC startup ecosystems with no health, biotech, pharma, or medtech focus specified in the description or organizers."
+  ],
+  "fp": "143e347daaea",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-fWJMPnk5U0kRuTk": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "StackAI, which offers a no-code platform for building and deploying AI agents with HIPAA and GDPR compliance, hosts this executive dinner on enterprise AI strategies. Discussions specifically cover AI applications in health care alongside finance and insurance, offering a practical look at secure automation and governance. It suits digital transformation leaders, operations executives, and IT professionals in the healthcare sector looking to evaluate enterprise-grade AI agents.",
+  "evidence": [
+   "Organizer StackAI: offers a no-code platform for building, deploying, and optimizing AI Agents with HIPAA compliance",
+   "Event topic: AI Applications in Health Care, Finance, Insurance, and more",
+   "Event topic: How to properly Govern AI Agents and automate back-office operations"
+  ],
+  "fp": "3c1fa24c20dd",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-vq5pDACiv3pn4qT": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "This showcase features categories dedicated to real-world AI deployment, including AI Innovation in Healthcare, alongside enterprise case studies and networking. Yuliya Thorne, venture partner at Broadline Capital, helps host the event. It suits healthcare founders, enterprise AI leaders, and data practitioners looking to examine production-ready artificial intelligence models and measurable deployments.",
+  "evidence": [
+   "Event includes award categories such as 'AI Innovation in Healthcare'",
+   "Host Yuliya Thorne is a venture partner with Broadline Capital"
+  ],
+  "fp": "e121a864a3a7",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Bv7br5jVsgzH27Z": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general meetup for women entrepreneurs and founders with no health, healthtech, or life sciences focus in the description or host background."
+  ],
+  "fp": "ae6234e6e3a3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-Mkfd3tpiruvkvPG": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This salon focuses on the challenges of building credible, trust-based brands within the longevity sector, where science and consumer expectations often intersect. Attendees will hear from Mishal Reja, a physician who moderates discussions on navigating the complexities of health marketing and clinical credibility. This event is well-suited for founders, clinicians, and investors looking to understand how to communicate scientific value effectively in the health and longevity space.",
+  "evidence": [
+   "Event description explicitly focuses on 'building a health brand' and 'longevity-curious individuals'.",
+   "Moderator Mishal Reja is identified as an MD, indicating a clinical background relevant to the health sector."
+  ],
+  "fp": "549b1b58e248",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-R9RFi1b6oAG71qu": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Hear from Jason Miller, Head of People Intelligence and AI at Natera, a company that focuses on molecular testing and diagnostics. The panel explores how AI agents automate workflows within enterprise tech stacks, touching on data quality and IT security. It suits HR and operations leaders in health tech and biotech looking to scale internal systems.",
+  "evidence": [
+   "Panelist Jason Miller: Head of People Intelligence and AI at Natera, which focuses on molecular testing and diagnostics"
+  ],
+  "fp": "dc1847655966",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-mKVS7eAZIB21DKW": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 1.0,
+  "why_go": "This dinner series focuses on the intersection of AI and life sciences, specifically covering programmable RNA therapeutics and cell-state sensing. You will engage in a technical, research-focused discussion led by Aaran Vijayakumaran, a postdoctoral scholar at Stanford University who develops genetic therapies for human diseases. It is well-suited for computational biologists, drug-discovery teams, and founders or investors working at the frontier of AI and biotechnology.",
+  "evidence": [
+   "Event topic: Programmable RNA therapeutics, cell-state sensing, and AI-driven life sciences",
+   "Host Aaran Vijayakumaran: Postdoctoral Scholar at Stanford University, where he develops genetic therapies for human diseases",
+   "Target audience includes computational biologists, experimental biologists, and drug-discovery teams from biotechnology and pharmaceutical companies"
+  ],
+  "fp": "f4fd01cfeb9b",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-UcXZpfZIYGyrAm6": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "This gathering features pharma and healthcare specialists from Viant, an organization active in the pharma and healthcare space. It suits professionals and teams working in pharma and healthcare marketing who want to connect with peers and learn about platform updates over lunch. The session offers a lighthearted break with a prize-filled game show centered around industry teams.",
+  "evidence": [
+   "Event hosted by the Viant Pharma and Healthcare team",
+   "Host Randy Doerr: Account Director, Pharma/Healthcare at Viant"
+  ],
+  "fp": "48b9aac29aed",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-IT5VUXAPqZtXHCw": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This intimate dinner addresses critical IP, patent, and ownership questions for early-stage builders, explicitly welcoming biotech founders alongside software and SaaS creators. You will discuss how intellectual property impacts investor diligence, AI-generated work, and long-term company value with peers navigating similar growth hurdles. It suits early-stage biotech and tech founders looking to protect their assets before facing costly legal cleanup.",
+  "evidence": [
+   "Event targets biotech, AI, SaaS, software, and marketplace founders",
+   "Covers patents, trademarks, AI-generated work, and investor diligence"
+  ],
+  "fp": "f285f25ea66e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-PWeSolwn92uill9": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with investors and entrepreneurs shaping the future of food and human health at this intimate evening hosted by Food & Health Angels, an early-stage angel network investing in food, health, and medicine innovations. Hear insights from Dr. Jonna Mazet, founding Executive Director of the One Health Institute at UC Davis, and get an inside look at emerging investments in health technologies. Suits early-stage founders, angel investors, and health tech enthusiasts looking to network within the food and health sector.",
+  "evidence": [
+   "Event name: Food & Health Angels Investor Social",
+   "Organizer: Food & Health Angels, an early-stage angel network investing in food, health, and medicine innovations",
+   "Speaker: Dr. Jonna Mazet, founding Executive Director of the One Health Institute"
+  ],
+  "fp": "1f671151a3e4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-x2GVSX9K1jxjPMo": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Rohan Garg from Stanford, which focuses on the future of biological research, speaks alongside Matt Shaffer from CoreWeave at this hands-on workshop hosted by Voxel51, which develops computer vision dataset tools. Attendees will build physical AI applications, working with robotics datasets, embeddings, and vision models like YOLO11n. It suits engineers, researchers, and technical founders working at the intersection of AI, robotics, and biological research.",
+  "evidence": [
+   "Rohan Garg, Stanford: Future of biological research",
+   "Matt Shaffer, CoreWeave",
+   "Voxel51 Events"
+  ],
+  "fp": "6b96f363b46d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-PtckPJ5WLNdCv2P": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Merve Isler, founder and CEO of Marvelous, hosts this gathering focusing on healthcare, biotech, and clinical data for AI-designed drugs. Attendees can hear discussions evaluating post-JPM announcements and watch a startup showcase featuring companies building AI for discovery, diagnostics, and care. It suits founders, biotech R&D leaders, clinicians, and health-tech investors looking to connect with peers in the space.",
+  "evidence": [
+   "Event topic: AI Insiders Healthcare & Biotech: After JPM, focusing on healthcare, biotech, clinical data for AI-designed drugs, and AI for discovery, diagnostics and care",
+   "Host Merve Isler: founder and CEO of Marvelous, creator of AI Insiders"
+  ],
+  "fp": "b113a5fc986f",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-0u4LMhNr0R9xCDd": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, researchers, and engineers building solutions in mental health and neurotechnology. Ishika Agrawal, founder of Nocturnal Neuro and student in the MTM program at UCSF/Berkeley, and Anya Bekhtel, bioengineering student at UCB/UCSF MTM '27 working in regulatory for medical device startups, host the evening. This mixer suits students, early-stage founders, engineers, and researchers looking for collaborators or co-founders in health tech, biotech, and medtech.",
+  "evidence": [
+   "Event topic: mental health and neurotech mixer",
+   "Host Ishika Agrawal: founder of Nocturnal Neuro, MTM student at UCSF/Berkeley",
+   "Host Anya Bekhtel: UCB/UCSF MTM '27 student with a bioengineering background working on regulatory for medical device startups"
+  ],
+  "fp": "b94f691a37f6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-vcFX8qD1lzcGw69": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This event features lightning talks from innovators applying a needs-driven approach to global health challenges. You will hear from Justin Larkin, CPO of Sprinter Health, which addresses social drivers of health, and Susan Gitau, CTO of U-von Health, which uses AI to reduce maternal and newborn mortality in East Africa. It is well-suited for healthtech founders, clinicians, and researchers interested in how biodesign methodologies can be applied to improve health equity and patient outcomes.",
+  "evidence": [
+   "Justin Larkin: CPO of Sprinter Health, which narrows care gaps and addresses social drivers of health.",
+   "Susan Gitau: CTO at U-von Health, which uses AI to address newborn and maternal deaths in East Africa.",
+   "Event features the Stanford Biodesign community, which focuses on needs-driven innovation in healthcare."
+  ],
+  "fp": "ce3f7123e3eb",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-YBWwqveGBlruFTq": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local behavioral health and healthcare professionals over a complimentary lunch at Spada Farmhouse Brewery. Build a trusted referral network and discuss community well-being with peers across behavioral health and healthcare. Suits clinicians, behavioral health providers, and community healthcare workers seeking local professional collaboration.",
+  "evidence": [
+   "Event for professionals across behavioral health, healthcare, education, public safety, and community services",
+   "Hosted by Page Crane with OCD Anxiety Centers, Colleen Cary Verhey with Turnstone Psychiatry, and Nikki Mizumori with Evolving You Psychotherapy"
+  ],
+  "fp": "5a4b782848c4",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-YMWUmNVDGRgOORt": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local mental health and wellness professionals over lunch for casual networking and clinical discussions. The gathering brings together practitioners to share knowledge and build community. It suits clinicians and mental health counselors looking to expand their local referral network and peer community.",
+  "evidence": [
+   "Event for mental health & related professionals",
+   "Organized by OCD Anxiety Centers",
+   "Hosts and speakers include Jenni Scharf, Danielle Miyazaki, Erin Desrochers, Clacy Albert, and Lauren Williams"
+  ],
+  "fp": "fe82e3a7f497",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-nlZEhMwFE3V9YDe": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Learn about the Stanford HAILS hybrid program and the new HAILS Online course, both focused on healthcare artificial intelligence. Get details on the curriculum, structure, and application process directly from the organizers. Suits students, clinicians, and researchers looking to build expertise in AI applications for healthcare.",
+  "evidence": [
+   "Stanford HAILS Info Session #2 about Stanford HAILS (hybrid) and HAILS Online course",
+   "Event mentions free ARISE healthcare AI colloquia and future events"
+  ],
+  "fp": "a1bbd74e4c7c",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-8KBg6TyTNUcAiCD": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with medical professionals and patients discussing the realities of providing and receiving care within current health systems. Share perspectives on going against the grain in a closed-door salon setting. This suits medical professionals and healthcare practitioners looking for a trusted community to discuss the personal and structural challenges of modern medicine.",
+  "evidence": [
+   "Event topic: vigilante or transgressive medicine, providing or better care in our current environment",
+   "Target attendees: medical professionals, doctors, patients",
+   "Hosts: Grace Kay Matelich and Jenny Yu"
+  ],
+  "rip": {},
+  "fp": "538d5424a7dc",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Z6GLEuwa5asc4aW": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear Dr. Brett Kessler, former president of the American Dental Association, discuss the future of dentistry, oral health, and health technology alongside DDS Founders Fund, which invests in dental startups. Connect with dental professionals, founders, healthcare leaders, and investors over food and drinks in Beverly Hills. Suited for dental entrepreneurs, clinicians, and health tech investors interested in oral health innovation.",
+  "evidence": [
+   "Dr. Brett Kessler: 161st President of the American Dental Association (2024–2025) and advisor to DDS Founders Fund",
+   "DDS Founders Fund: fund focused on dental founders",
+   "Organized by DDS Founders Fund"
+  ],
+  "fp": "6a79c3a1eeb6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-ASmRWCyUHoUMPht": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "This event features the Longevity Investing Forum held alongside the sports programming, exploring where capital is going regarding longevity and health-related tech. It suits investors, founders, and researchers focused on longevity and health innovation looking to connect before Big Game Week.",
+  "evidence": [
+   "held together with the Longevity Investing Forum on Sunday, February 7",
+   "welcome and opening keynote: AI, sports and longevity"
+  ],
+  "fp": "d5439e8c4685",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-DSwLPfIYrIIMXzj": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "Connect with investors, longevity physicians, and founders exploring frequency-based wellness technologies, functional nutrition brands, and longevity biotech. Discover presentations from organizations like Malibu-based Gula World, which blends traditional and naturopathic wellness with holistic products. It suits investors, startup founders, longevity clinicians, and researchers looking to engage with the growing longevity and wellness economy.",
+  "evidence": [
+   "Event focuses on longevity investing, longevity biotech, longevity physicians, and frequency-based wellness technologies",
+   "Presenting company Gula World described as a Malibu-based wellness and holistic product brand"
+  ],
+  "fp": "af7a3bc56079",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-acUHaCsVhp3d1bn": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "Gather with others to share lived experiences, resources, and wisdom around women's health, illness, burnout, and healing, acknowledging how the medical system often falls short. It suits women looking to explore health, somatic wellbeing, and community support in a facilitated space focused on matrescence and body wisdom.",
+  "evidence": [
+   "Event description focuses on women's health, illness, burnout, and healing in a space acknowledging that women's health is chronically understudied and overlooked",
+   "Host Lauren Korshak: relationship therapist and founder of Lovewell and The Well weaving depth psychology and somatics"
+  ],
+  "fp": "557f2e13aa44",
+  "triage": "maybe",
+  "researched": []
  }
 }

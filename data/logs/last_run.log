@@ -152,11 +152,13 @@ run 2026-12-18T16:48:09Z
   luma houston      city feed       +3
   luma calendar cal-uKHgmFwHhKWFLgw    +7
   luma calendar cal-6ZC3MNq0bZibMEZ    +0
+  ! gave up on https://api.lu.ma/calendar/get-items: HTTP 429
   luma calendar cal-ykUA1PWvaNsHwNk    +0
+  ! gave up on https://api.lu.ma/calendar/get-items: HTTP 429
   luma calendar cal-f5rqxRI7RoRpTur    +0
   luma calendar cal-ptWDeBF7Fr8JBZy    +2
   luma calendar cal-15KY95h8ZEyBj82    +5
-  luma calendar cal-SJzaHl9rp50tyQJ    +11
+  luma calendar cal-SJzaHl9rp50tyQJ    +17
   luma calendar cal-EIv9SaFWoqiBqv5    +9
   luma calendar cal-TX7EOzAD2OJswUs    +0
   luma calendar cal-xqT08yu6UzgH9fx    +0
