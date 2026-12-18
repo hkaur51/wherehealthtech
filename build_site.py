@@ -9,12 +9,47 @@ def norm(t):
     return re.sub(r"[^a-z0-9]", "", t.lower())[:40]
 
 
+def approved_submissions():
+    """Events Simrat approved in her submissions sheet (Status = Approved). Fetched at every build,
+    so an approval goes live with the next hourly publish. If the sheet can't be reached, skip."""
+    import urllib.request
+    try:
+        cfg = json.load(open("config.json"))
+        url = cfg.get("submit_url")
+        if not url:
+            return []
+        with urllib.request.urlopen(url + "?kind=approved", timeout=30) as r:
+            items = json.load(r).get("approved", [])
+    except Exception as x:  # noqa: BLE001
+        print("  approved submissions: couldn't fetch", str(x)[:80])
+        return []
+    from model import bucket
+    out = []
+    for a in items:
+        day = str(a.get("date", ""))[:10]
+        if not re.match(r"\d{4}-\d{2}-\d{2}$", day) or not str(a.get("u", "")).startswith("https://"):
+            continue
+        online = str(a.get("fmt", "")).lower().startswith("online")
+        city = str(a.get("city", ""))
+        metro = bucket({"online": online, "city": city, "address": city, "country": "US"}, cfg)
+        if not metro:
+            print("  approved submission skipped (city not recognised):", a.get("t"), city)
+            continue
+        tm = str(a.get("time", ""))
+        hhmm = tm if re.match(r"^\d{2}:\d{2}$", tm) else "00:00"
+        out.append({"t": str(a.get("t", ""))[:200], "s": f"{day}T{hhmm}", "e": "", "w": tm if hhmm != "00:00" else "",
+                    "m": metro, "v": "Online" if online else city, "p": "", "y": str(a.get("why", ""))[:600],
+                    "u": a["u"], "r": 0})
+    print(f"  approved submissions: {len(out)}")
+    return out
+
+
 def main():
     tpl = open("site/template.html", encoding="utf-8").read()
     m = re.search(r"const LIGHT=(\{.*?\});", tpl)
     on_ring = set(json.loads(m.group(1))) | {"Virtual"} if m else None
 
-    curated = json.load(open("data/curated.json"))
+    curated = json.load(open("data/curated.json")) + approved_submissions()
     scraped = json.load(open("data/model/events.json"))
     # Only publish scraped events the AI has checked (name -> description -> people). Keyword-only
     # matches stay in the CSVs for review but never reach the public site.

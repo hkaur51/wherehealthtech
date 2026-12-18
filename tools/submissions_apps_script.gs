@@ -2,7 +2,10 @@
 /**
  * wherehealthtech.com: saves event submissions and "I'm going" RSVPs into this Google Sheet.
  * Tab 1 = event submissions. Tab "Going" = RSVPs (LinkedIn + role). Only counts and roles are public (doGet).
+ * Review: set a submission's Status to "Approved" and the site picks it up within the hour
+ * (doGet?kind=approved returns approved events only, never the submitter's email).
  */
+const STATUSES = ["To review", "Approved", "Rejected"];
 const HEADERS = ["Received", "Event name", "Link", "Format", "Date", "Start time", "City", "Why it's healthtech", "Submitter email", "Status"];
 const GOING_HEADERS = ["Received", "Event id", "Event name", "Role", "LinkedIn"];
 const ROLES = ["Clinician", "Founder", "Investor", "Engineer", "Public health", "Operator", "Researcher", "Student", "Patient advocate", "Other"];
@@ -34,11 +37,13 @@ function doPost(e) {
     new Date(), clip(d.t, 200), clip(d.u, 500), d.fmt === "in" ? "In person" : "Online",
     clip(d.date, 20), clip(d.time, 20), clip(d.city, 80), clip(d.why, 1000), clip(d.email, 200), "To review"
   ]);
+  statusDropdown_(sheet.getRange(sheet.getLastRow(), 10));
   return out({ ok: true });
 }
 
 /** Public: how many people are going to each event, by role. No names or LinkedIn links. */
-function doGet() {
+function doGet(e) {
+  if (e && e.parameter && e.parameter.kind === "approved") return approved_();
   const cache = CacheService.getScriptCache();
   const hit = cache.get("going");
   if (hit) return ContentService.createTextOutput(hit).setMimeType(ContentService.MimeType.JSON);
@@ -55,6 +60,33 @@ function doGet() {
   const txt = JSON.stringify(res);
   cache.put("going", txt, 300);
   return ContentService.createTextOutput(txt).setMimeType(ContentService.MimeType.JSON);
+}
+
+/** Public: approved submissions only (what goes on the site). */
+function approved_() {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  const list = [];
+  if (sheet.getLastRow() > 1) {
+    sheet.getRange(2, 1, sheet.getLastRow() - 1, 10).getValues().forEach(r => {
+      if (String(r[9]).trim().toLowerCase() !== "approved") return;
+      const day = r[4] instanceof Date ? Utilities.formatDate(r[4], "America/New_York", "yyyy-MM-dd") : String(r[4]);
+      const time = r[5] instanceof Date ? Utilities.formatDate(r[5], "America/New_York", "HH:mm") : String(r[5]);
+      list.push({ t: r[1], u: r[2], fmt: r[3], date: day, time: time, city: r[6], why: r[7] });
+    });
+  }
+  return out({ approved: list });
+}
+
+/** Run once from the editor: adds the To review / Approved / Rejected dropdown to the Status column. */
+function setupStatusDropdown() {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  if (sheet.getLastRow() < 1) sheet.appendRow(HEADERS);
+  sheet.getRange(1, 10).setValue("Status");
+  statusDropdown_(sheet.getRange(2, 10, Math.max(sheet.getMaxRows() - 1, 1), 1));
+}
+
+function statusDropdown_(range) {
+  range.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(STATUSES, true).build());
 }
 
 function out(o) {

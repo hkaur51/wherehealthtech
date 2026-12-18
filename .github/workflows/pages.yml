@@ -1,12 +1,15 @@
 name: publish website
 
 # Publishes the site right away when the design (site/template.html) or picks change,
-# without waiting for the daily scrape. Uses the same switch as the daily job.
+# without waiting for the daily scrape, and every hour so events approved in the
+# submissions sheet go live. Uses the same switch as the daily job.
 on:
   push:
     branches: [main]
     paths: ["site/template.html", "data/picks.json", "data/curated.json", "build_site.py"]
   workflow_dispatch: {}
+  schedule:
+    - cron: "23 * * * *"   # hourly: picks up submissions approved in the sheet
 
 permissions:
   contents: read
