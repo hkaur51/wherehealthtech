@@ -7,7 +7,10 @@
  */
 var LINK = /https:\/\/(?:lu\.ma|luma\.com|(?:www\.)?eventbrite\.[a-z.]+\/e|partiful\.com\/e|(?:www\.)?meetup\.com\/[^\/\s"]+\/events)\/[^\s"'<>)]+/i;
 
-function doGet() {
+var KEY = "(set in the live script only, never in this repo)";   // the private secret ends with ?k=KEY
+
+function doGet(e) {
+  if (!e || !e.parameter || e.parameter.k !== KEY) return ContentService.createTextOutput("{}").setMimeType(ContentService.MimeType.JSON);
   var now = new Date();
   var from = new Date(now.getFullYear(), now.getMonth() - 1, 1);           // calendar page shows last month too
   var to = new Date(now.getTime() + 90 * 864e5);
