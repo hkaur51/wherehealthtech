@@ -52000,5 +52000,8140 @@
   "fp": "557f2e13aa44",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-zKMmLMgMos6G0pb": {
+  "fp": "90a91e9d1c89",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RR7svTWMuwZfhrA": {
+  "fp": "b6ab9539880a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xXxFZAFZ88ILUD5": {
+  "fp": "49407e4b9867",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-wPaNJ9DZhnF4YlX": {
+  "fp": "5efce875251b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bA9GBuCYVmsO8gM": {
+  "fp": "739181869a33",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-A9tCbN5rpf30Gga": {
+  "fp": "a56c1350408b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-vRKf7HTGCkfWkJD": {
+  "fp": "a56c1350408b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Dt9n3cn9mjLGBxE": {
+  "fp": "067cb05eec75",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Sm7sBZD4RxB5F5B": {
+  "fp": "e1d6bd7724e2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-p2rreO2OJOn8APg": {
+  "fp": "886cae9bac26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xz7uBbPn1T08AEJ": {
+  "fp": "26b495c83fa6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-sC1eDgQKiRbsFCl": {
+  "fp": "6f82dfab011f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-I1WJYtGZ51JpYXb": {
+  "fp": "7548d3861dd4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9A3nDvKqI73ekAD": {
+  "fp": "9626d08bc7d3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-LIDwhM1C7n0u7kw": {
+  "fp": "41c57a27a449",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jIffKCl3ExFDNa0": {
+  "fp": "a347ba6caf21",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-SW7l5lxAmDIKUH3": {
+  "fp": "bd607f57a79d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-aoS8ILy1yPDg1sd": {
+  "fp": "6c2916f53e9f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AK8yNYMPxSzaxAi": {
+  "fp": "9c12f2239d34",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-piuyWAf3kL2S7LG": {
+  "fp": "fb05b2a1c1d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1988041246886": {
+  "fp": "a240743999a5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997487554045": {
+  "fp": "b242293634df",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006343555584": {
+  "fp": "9033b12cfb6a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2000056902034": {
+  "fp": "56aa58cd8c22",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007135515357": {
+  "fp": "acc5ca7e2f4c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004893167434": {
+  "fp": "66526c7cd10f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006400848950": {
+  "fp": "bfa3f3e3a48e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004134580480": {
+  "fp": "f2b3d6ad2a50",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1224235995819": {
+  "fp": "874724cf8cae",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006355976736": {
+  "fp": "e2580a318a8e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006737077619": {
+  "fp": "f5e594d03996",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003616392566": {
+  "fp": "f4b03d72dcac",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006515566072": {
+  "fp": "5eba5dd9cfdb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005660440368": {
+  "fp": "c2c25ae80c24",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005279852018": {
+  "fp": "689e016da332",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006814816137": {
+  "fp": "dcccc5d4b87a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006597776967": {
+  "fp": "712474ef636d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006135061974": {
+  "fp": "1675a9108e39",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007167604336": {
+  "fp": "689e016da332",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004956197960": {
+  "fp": "4e306a0308b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004732174901": {
+  "fp": "89c40f1765c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006820073863": {
+  "fp": "8e93ba6d5303",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005097561783": {
+  "fp": "58c552261825",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006048847103": {
+  "fp": "59fc0a7f5dd1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006595768961": {
+  "fp": "83f4adce8868",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1999800716777": {
+  "fp": "b93e29e7de64",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006475519291": {
+  "fp": "56698182bbf6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002655264807": {
+  "fp": "cfbe073671a9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006925243428": {
+  "fp": "43a077227741",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005321891760": {
+  "fp": "6f417e9b1d71",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006053477954": {
+  "fp": "279a61219b71",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005598955465": {
+  "fp": "31c8878e0391",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006598635535": {
+  "fp": "b49220d91bf3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006599683670": {
+  "fp": "8871ef8528b7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004930569304": {
+  "fp": "a2a39c502a62",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004245058924": {
+  "fp": "c6fa3b3dccd0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006074857902": {
+  "fp": "67ff2b38d743",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005496816966": {
+  "fp": "1d7b78922d55",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005983765442": {
+  "fp": "6ad1e6bb5069",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005587233404": {
+  "fp": "557de4980c97",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006598938441": {
+  "fp": "fbd395ca2698",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005226134347": {
+  "fp": "0a0c2c448f6c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995953891820": {
+  "fp": "b2c73f90545c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006895759240": {
+  "fp": "849685b468a6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005230278743": {
+  "fp": "260799eebbfd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006895318923": {
+  "fp": "efec832ef913",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006895289836": {
+  "fp": "c69f77e74f69",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006897099248": {
+  "fp": "a6302b1e67bc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006897118305": {
+  "fp": "a1baa311cbc7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006036120036": {
+  "fp": "d73bef023898",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003828007512": {
+  "fp": "1f76a62ee59b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1979114146689": {
+  "fp": "d268ea58243e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006132239532": {
+  "fp": "bb88f1da58dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006669191570": {
+  "fp": "8ceee4a94e92",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007178505943": {
+  "fp": "a5d7636c04dd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007244340857": {
+  "fp": "c34c4b47f7d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005906748081": {
+  "fp": "058ffb6c9f0f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004325116378": {
+  "fp": "aa7351e5e97d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004389094739": {
+  "fp": "f883e09f2b94",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006753011277": {
+  "fp": "1ac91de19b57",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006669549641": {
+  "fp": "5aa4980f2976",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006586240461": {
+  "fp": "79be8cdeafaf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007042484098": {
+  "fp": "39c7babc3216",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006669298891": {
+  "fp": "10bb067acfd8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006323095387": {
+  "fp": "31dd50f5a07b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006669452350": {
+  "fp": "f4fb16a3a38a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997973759298": {
+  "fp": "b7cf0f7720b6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006568997888": {
+  "fp": "caf340d91416",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006340881586": {
+  "fp": "3d4e1dcbfdfa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006010668911": {
+  "fp": "1b592a041915",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006340528530": {
+  "fp": "1d31cb5e5d6b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006134322763": {
+  "fp": "3cfb6d814042",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006559659958": {
+  "fp": "9caf9a148756",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006342439245": {
+  "fp": "6cdf3fc31294",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807075986": {
+  "fp": "0fc21d82a2a2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006341182486": {
+  "fp": "04fea5686941",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807044893": {
+  "fp": "e0a5612c61d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807486213": {
+  "fp": "c60c5e171bd9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807309685": {
+  "fp": "3df7056db57f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807307679": {
+  "fp": "8c473d853ba2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807305673": {
+  "fp": "a709bd5ce1c1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807055926": {
+  "fp": "db46737a3c64",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807538369": {
+  "fp": "ad8a9b7d923f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807525330": {
+  "fp": "171b127f07df",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807501258": {
+  "fp": "ddf8ed9469cd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807193337": {
+  "fp": "a30afd6a27a4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806986719": {
+  "fp": "42c401264a6c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807034863": {
+  "fp": "1fb458809405",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006343464311": {
+  "fp": "fce219d4899b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006343355987": {
+  "fp": "64decefff599",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006343367020": {
+  "fp": "32b27d16d25d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007119128343": {
+  "fp": "604555605006",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006829197151": {
+  "fp": "8e93ba6d5303",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006815839197": {
+  "fp": "60b728fe58b7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006815944512": {
+  "fp": "610048e249ea",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004043104874": {
+  "fp": "863b834a1114",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006808885398": {
+  "fp": "ea1c5e48b628",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006816796059": {
+  "fp": "c1728bae1ffc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005934294473": {
+  "fp": "02ac8179b9bf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003610293323": {
+  "fp": "bcab2bec8237",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005307749460": {
+  "fp": "993295466e48",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1618570661419": {
+  "fp": "f7bb9ace1245",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003384566167": {
+  "fp": "f6bd426220cb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1993498628060": {
+  "fp": "4d729d9e48e6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005173170932": {
+  "fp": "d741c918d49f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005939627424": {
+  "fp": "aa70238c8fa3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004671657893": {
+  "fp": "db4578516712",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006812336721": {
+  "fp": "629afad8a8e8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005822085854": {
+  "fp": "d7a4370b4368",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007053158024": {
+  "fp": "62eab7ad5cdb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006633699412": {
+  "fp": "e32d4cb26227",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004696892370": {
+  "fp": "c2015e32c9ff",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006659975003": {
+  "fp": "a0f602235e00",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006075412561": {
+  "fp": "bde7e20cd30d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005914090041": {
+  "fp": "f097c1337c02",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006224517538": {
+  "fp": "ce75a6cec656",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1984112743627": {
+  "fp": "9a4aab42eeee",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003959082561": {
+  "fp": "839598cd3d1a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1992177428316": {
+  "fp": "82b60ec8bd16",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005305411467": {
+  "fp": "1bebaedb3716",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004974946036": {
+  "fp": "feb9ec22f9f6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2000668622707": {
+  "fp": "9a1ec6752e96",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006640482701": {
+  "fp": "edce0e025b32",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006891923768": {
+  "fp": "f655725f9c44",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006009763202": {
+  "fp": "f3533d36b521",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006887848579": {
+  "fp": "ac7bd402f548",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005235416109": {
+  "fp": "d2cc9c4967fc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004551628883": {
+  "fp": "a0627b7f8f8a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994991398978": {
+  "fp": "dcabc558c2c5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002181248010": {
+  "fp": "889c9d9730a7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003945441761": {
+  "fp": "4f18481b7a27",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006821995611": {
+  "fp": "fc28287267d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005736258141": {
+  "fp": "201625e2ad30",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1999310764316": {
+  "fp": "d32d321486ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005926754922": {
+  "fp": "4b4ffa2d2087",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006628017417": {
+  "fp": "0d8ea13ff953",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006822419880": {
+  "fp": "57eb27c30d2b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005402235069": {
+  "fp": "95732b2b0607",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005995615887": {
+  "fp": "13149580c0f2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006100998088": {
+  "fp": "9c977f18c9ee",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006909224515": {
+  "fp": "40341732d94a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005488238307": {
+  "fp": "528fad33f151",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1978468942867": {
+  "fp": "60ad7f8f8302",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005906921600": {
+  "fp": "65fbf3ac1cb6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004793747065": {
+  "fp": "c21f4beac313",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006772928851": {
+  "fp": "2f234855cf6b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998253914249": {
+  "fp": "9fb5999cc927",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994585625298": {
+  "fp": "b7cf0f7720b6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994585635328": {
+  "fp": "b2c73f90545c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1999593847024": {
+  "fp": "2a80b6d7e345",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005286908123": {
+  "fp": "507ab7754510",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004010739067": {
+  "fp": "78a6806827fa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006897117302": {
+  "fp": "bf0e934a6733",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006896676985": {
+  "fp": "39bb9a623210",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006897110281": {
+  "fp": "0e8363437782",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006896964846": {
+  "fp": "efd253717cc1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006753023313": {
+  "fp": "3fc9bd96bfd8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006616417722": {
+  "fp": "83c57e5c5414",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005205000134": {
+  "fp": "67bea9efdf9a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006617094747": {
+  "fp": "b7163e941b41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1984158006008": {
+  "fp": "4b0058fc4a20",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006983281020": {
+  "fp": "7c9859a76180",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005677449242": {
+  "fp": "f1a2064eabc2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005796815269": {
+  "fp": "de9214ff6837",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004583031810": {
+  "fp": "ab121970a79f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2000213743150": {
+  "fp": "a6c8312be353",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006792341916": {
+  "fp": "71017847b53f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004797161277": {
+  "fp": "ea82adb71d62",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006616918219": {
+  "fp": "5f70905afe59",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004076119622": {
+  "fp": "d13b8ccbccb9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005824857143": {
+  "fp": "e36f939781d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005106022088": {
+  "fp": "1bd016496701",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002071310183": {
+  "fp": "47916b18fb96",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006726794863": {
+  "fp": "2ac43b78c7ab",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005778409216": {
+  "fp": "3936228a7641",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994909061705": {
+  "fp": "ed3329a605f3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002158493952": {
+  "fp": "cef598e16fc5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005645937991": {
+  "fp": "1ed6203d5b37",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006668604815": {
+  "fp": "241dee37ae20",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006072013394": {
+  "fp": "cc4539c25563",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006755246964": {
+  "fp": "08e72c96b648",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006237189440": {
+  "fp": "82c313ccb68e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005054713623": {
+  "fp": "7bc0f94a77e7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006670299885": {
+  "fp": "dcc093ff8c3a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806505279": {
+  "fp": "5e62449e8698",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005933578331": {
+  "fp": "072ce48bf275",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006453116283": {
+  "fp": "53181528e0e1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005971560938": {
+  "fp": "a12043b77367",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006670063177": {
+  "fp": "0a735f784b32",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006454190496": {
+  "fp": "20fd71a9610d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005789082139": {
+  "fp": "03f6688fadec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004546655006": {
+  "fp": "b1112fd4cc53",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004934859135": {
+  "fp": "39a8cc38a888",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007185019425": {
+  "fp": "5ec29a270bb6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004663922757": {
+  "fp": "3f9f2b870d4e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006752856815": {
+  "fp": "5a731a18957f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004929685661": {
+  "fp": "eedc644b91e4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006226928750": {
+  "fp": "f1ea7d330d86",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003551429259": {
+  "fp": "4885fc66da9e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006155861185": {
+  "fp": "c18c4a98fb77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005720804920": {
+  "fp": "d729c28d2071",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005232796273": {
+  "fp": "fcbf0e9dd59c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007324875739": {
+  "fp": "6fe828663da4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006616665463": {
+  "fp": "5495031ad600",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004402340357": {
+  "fp": "379428867ee7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006791341925": {
+  "fp": "2f3556a970f2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005204304052": {
+  "fp": "1d3f1e2184ac",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006610628406": {
+  "fp": "7ef9dd12dc07",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004389391627": {
+  "fp": "fe0c79a1ac25",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005415116598": {
+  "fp": "e2f9106d7afd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1996642436275": {
+  "fp": "4667e14c3553",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1996645875562": {
+  "fp": "28253a0db744",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005109206613": {
+  "fp": "c8e10adcdf09",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005109285850": {
+  "fp": "e01b16a74eb9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998882741087": {
+  "fp": "397fbf8fd391",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005109259772": {
+  "fp": "f95089394223",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006892156464": {
+  "fp": "cb97c317d59c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007317445515": {
+  "fp": "4addeda4db87",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007316961066": {
+  "fp": "8bfbffafccb1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005999942829": {
+  "fp": "d4cb65f50b12",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007040165162": {
+  "fp": "b840de5b61b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002839440682": {
+  "fp": "634953931e6f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007039101982": {
+  "fp": "8dd9620a23a6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006621318380": {
+  "fp": "ce3c0f4e6e4d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006893030077": {
+  "fp": "92b1de4dcc2c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006131584573": {
+  "fp": "b28bb251d288",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006958900096": {
+  "fp": "0f61c24298d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005825815008": {
+  "fp": "0c5a1095b796",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005470937560": {
+  "fp": "0bd118292662",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806267568": {
+  "fp": "84eb2440719d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006898313881": {
+  "fp": "feee265444cc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006600360695": {
+  "fp": "05093ff101a6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006907904567": {
+  "fp": "d777a45df2c2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006898912672": {
+  "fp": "0f03c09a66ea",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006900722084": {
+  "fp": "9f5a279ae681",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006893045122": {
+  "fp": "7bfb10cea522",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006900727099": {
+  "fp": "57c269830e75",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006893889648": {
+  "fp": "87a8e7eaade2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006893072203": {
+  "fp": "7c7b2e1a182a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006900133323": {
+  "fp": "98a86c892220",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006901061098": {
+  "fp": "c651663c2107",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006546714237": {
+  "fp": "169d4104c80b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005285063606": {
+  "fp": "81f5f367ac3e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005921241431": {
+  "fp": "7e9c9e5f9f77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005623900075": {
+  "fp": "5254d732f1f7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006359937583": {
+  "fp": "f0cedc30f3ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005799293682": {
+  "fp": "c67b4f1b34b7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1979742377745": {
+  "fp": "10751d53154a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004854347322": {
+  "fp": "dc7ff442f9d5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005997927802": {
+  "fp": "b40d2a630b7c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003944846982": {
+  "fp": "5fdcb52e53ca",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003213097299": {
+  "fp": "f1c1e604e9b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004505372529": {
+  "fp": "b220ede1bc41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995977087198": {
+  "fp": "46b46c00e3e3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005605122912": {
+  "fp": "b5cfebd8414c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995976559620": {
+  "fp": "dfd564cf92f3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006303569986": {
+  "fp": "a4201fac2492",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005202398352": {
+  "fp": "0cfd212214f4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006834885164": {
+  "fp": "3890ec7d4839",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001251458986": {
+  "fp": "a7c19291aa98",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005822918344": {
+  "fp": "eb5c91d6aa3f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004865798573": {
+  "fp": "e6d4d773ab26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006554420286": {
+  "fp": "3369064f80ea",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006144878335": {
+  "fp": "27462527fecf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005669491440": {
+  "fp": "de83f299074b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005468508294": {
+  "fp": "d0030743c9b1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007317460560": {
+  "fp": "fd03638f63e3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005707580365": {
+  "fp": "b1d59f2d462f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006626755643": {
+  "fp": "58b0108fa288",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005550505550": {
+  "fp": "74b21a9d3fc4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006340089216": {
+  "fp": "c48518a3bd23",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004852708420": {
+  "fp": "36734d80b95b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2000876763261": {
+  "fp": "527943880808",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005300589043": {
+  "fp": "2cdaacf8d560",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006330159516": {
+  "fp": "bed2d1f1931f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006807282604": {
+  "fp": "1304c86254e5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005978861775": {
+  "fp": "3c96b79c10af",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005982176690": {
+  "fp": "0a4780fe8f7c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006911748063": {
+  "fp": "9ab47d895358",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005417020292": {
+  "fp": "ddd435476fdf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003990999024": {
+  "fp": "5d660ed36ac7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005084496705": {
+  "fp": "00734fb41153",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002966017276": {
+  "fp": "9e164c046215",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005575550460": {
+  "fp": "6cfb54dbb535",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001692222321": {
+  "fp": "bc52f8804884",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998961827637": {
+  "fp": "7ea3d5355ce5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005290467770": {
+  "fp": "a4d4be0b6219",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006253447067": {
+  "fp": "873f2665811b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005315093426": {
+  "fp": "fc7628c3e49c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007215365190": {
+  "fp": "52d3ea8e56f5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007320954009": {
+  "fp": "29e45276779d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005949546091": {
+  "fp": "bf8316a27ef2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007217626955": {
+  "fp": "989287d0f999",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005290986321": {
+  "fp": "a4d4be0b6219",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004920670697": {
+  "fp": "2896473d618c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006669230687": {
+  "fp": "968dca83f9b3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006771891749": {
+  "fp": "1ec0a8f4ae21",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002099722164": {
+  "fp": "11f52394ffc1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005655900790": {
+  "fp": "ff873bbf7a2f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005661190612": {
+  "fp": "e3b8e5f8ba83",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007212710249": {
+  "fp": "3528022e0f83",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006910854390": {
+  "fp": "9ab47d895358",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006851718513": {
+  "fp": "c38de476e224",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899502436": {
+  "fp": "f48ba833a90d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006897855510": {
+  "fp": "8511c3fe5faa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007178335433": {
+  "fp": "3b2c88024e15",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1996265323320": {
+  "fp": "97a41f74097f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006882436391": {
+  "fp": "854316433813",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006679555569": {
+  "fp": "ebb7909a46c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1108975167579": {
+  "fp": "a91eea607b10",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004273072714": {
+  "fp": "1990d3f1a20e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004691282591": {
+  "fp": "2ab425ececf0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806528348": {
+  "fp": "15f83323f1ed",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006926055858": {
+  "fp": "d87ca0e38c6f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006906400067": {
+  "fp": "2af9c017f8cc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899913666": {
+  "fp": "a643040a1d3f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006024737992": {
+  "fp": "687e52c4d91f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006675601743": {
+  "fp": "b574e7069c02",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006816076908": {
+  "fp": "928642f4d35f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003348843319": {
+  "fp": "738afd6a0118",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005427401342": {
+  "fp": "47bfb28f2f2a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006890826486": {
+  "fp": "ad8cf87f5de5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006728513002": {
+  "fp": "6ee6b3abbf34",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006401814839": {
+  "fp": "683ae252ef9f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007026478224": {
+  "fp": "c64e97ab6790",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006890888672": {
+  "fp": "9c6adf8c1108",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006626950225": {
+  "fp": "2a10c3fd2088",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005996531626": {
+  "fp": "03e6e57b25fd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006906403076": {
+  "fp": "75add53353be",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006633401521": {
+  "fp": "f1fd904dae77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006100500600": {
+  "fp": "8249dfc3e8a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006853109674": {
+  "fp": "05a3c79d2fdb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005109820449": {
+  "fp": "0caa7eefc994",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005484578360": {
+  "fp": "169416037bdb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005484489093": {
+  "fp": "5d6d1ce6ae0a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005484534228": {
+  "fp": "b5e4bd8161a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006828738780": {
+  "fp": "9321ed33c586",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007244290707": {
+  "fp": "ea3fec7f81ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005426180691": {
+  "fp": "096a1e605183",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006821998620": {
+  "fp": "3c7907e984cd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004485906305": {
+  "fp": "0d07b1965107",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004169516976": {
+  "fp": "0ea65bb72755",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005790388045": {
+  "fp": "1216e47e828f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007026698884": {
+  "fp": "0ea65bb72755",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006794277706": {
+  "fp": "73525eeab2b1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002664488395": {
+  "fp": "0efe10a7ef55",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006908317803": {
+  "fp": "7dfd0bf0b794",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006681081132": {
+  "fp": "b290dbc2ff2c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006850553027": {
+  "fp": "1ad6c220d9d4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806667765": {
+  "fp": "dd0ec977c907",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003971689268": {
+  "fp": "2fd75992499f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1993474125773": {
+  "fp": "699db44a10bb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004265006588": {
+  "fp": "d9e3e0c25c67",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005484928407": {
+  "fp": "89c193a75153",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1993474122764": {
+  "fp": "f655f815fe16",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006081265066": {
+  "fp": "30d539b88a76",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006454327907": {
+  "fp": "4345b1a403a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001718017475": {
+  "fp": "2e9c9454c251",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006086269033": {
+  "fp": "87cdf92462ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007033223399": {
+  "fp": "45fc86f38690",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005719336528": {
+  "fp": "868203cef48f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006979088480": {
+  "fp": "7bcddaaa58b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006894613814": {
+  "fp": "6f2f809b2281",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995024327468": {
+  "fp": "6ab3d35a590d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001026631521": {
+  "fp": "c2c9c18a9df7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002180154740": {
+  "fp": "3f3fc123c8c5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003369315552": {
+  "fp": "55080d70a857",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005657753331": {
+  "fp": "743db4a8233e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004789715005": {
+  "fp": "9cba195328a8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006898452295": {
+  "fp": "6f8d7a4be6c3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006651232855": {
+  "fp": "612f1782ca13",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006438198664": {
+  "fp": "34a3e2ebc390",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007243200446": {
+  "fp": "7dc8f620ea1e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004075661251": {
+  "fp": "827903a36e73",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995971077222": {
+  "fp": "527224ace5b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004390937250": {
+  "fp": "5f47768fd08c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005735037490": {
+  "fp": "e6af6e19463c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006754861812": {
+  "fp": "0d0cf336a874",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004375706695": {
+  "fp": "5b33315ff0ef",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006466178352": {
+  "fp": "6f48b5edfee5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006856600114": {
+  "fp": "00df71ae0e21",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007258551361": {
+  "fp": "87a9dd77afa8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006440014094": {
+  "fp": "d6992acad14a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005085395393": {
+  "fp": "9ec3c93cfce2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806571477": {
+  "fp": "45a64f938ed6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005222886633": {
+  "fp": "2cc9b7205916",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007250449127": {
+  "fp": "8ed207558444",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004244178290": {
+  "fp": "b8066a544a4a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003669467314": {
+  "fp": "03309d2abfc5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994892479106": {
+  "fp": "3744114cfb84",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006316309089": {
+  "fp": "ad8ba453e408",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006690876430": {
+  "fp": "26a8cf91d6ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004658263831": {
+  "fp": "e067e2b97466",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005299021354": {
+  "fp": "802b922be858",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002893198473": {
+  "fp": "c951cfdcae0c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005168115812": {
+  "fp": "3639770bfe69",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004087852716": {
+  "fp": "7988304b01e1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004257241362": {
+  "fp": "cc2494e0df77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006890954870": {
+  "fp": "c6c161883ada",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806915506": {
+  "fp": "c142bacd15d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005107071226": {
+  "fp": "979f25d010dd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006861391445": {
+  "fp": "d5735b0bfcb9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005826755822": {
+  "fp": "8a2f582afab8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005832048653": {
+  "fp": "6c20f4f6f545",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006890762294": {
+  "fp": "0501992e9096",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005166167986": {
+  "fp": "b443ee905ac5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006895975888": {
+  "fp": "bafc3ef4ce8d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806595549": {
+  "fp": "10a73bbd4e29",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006898695021": {
+  "fp": "b8cb9880f394",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899149380": {
+  "fp": "0700b8dc3911",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899035038": {
+  "fp": "98d536bfc8a1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899045068": {
+  "fp": "356af99945b9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005599827072": {
+  "fp": "43557a0264dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995954346179": {
+  "fp": "f655f815fe16",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006816011713": {
+  "fp": "55ff8713d9aa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006773622927": {
+  "fp": "0f89e823ed9b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005094849671": {
+  "fp": "5d7515e66bd5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006673574680": {
+  "fp": "3fb24b4064fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004201279980": {
+  "fp": "8e258313bda8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006813714843": {
+  "fp": "9b4703a2664c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007019427134": {
+  "fp": "50f871f4a202",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006748099586": {
+  "fp": "50f61083a795",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004407408516": {
+  "fp": "767e6d884a0d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006774474474": {
+  "fp": "058062cb6677",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005735083628": {
+  "fp": "47fd415c451d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006610615367": {
+  "fp": "c025ac0f37fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006912422079": {
+  "fp": "b8c7d145f7e7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1708715296449": {
+  "fp": "f368763ff016",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997339867310": {
+  "fp": "7f064ca6f34f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1994389657152": {
+  "fp": "e45d6ec7a291",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005485270430": {
+  "fp": "108f0332c819",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005485285475": {
+  "fp": "b1d586822442",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007178275253": {
+  "fp": "8d52a137e3a4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005989077330": {
+  "fp": "ebdab8957327",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003246187272": {
+  "fp": "c994f36b1fb9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005228509451": {
+  "fp": "92ea4f35794a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1755010005169": {
+  "fp": "4e87cd399023",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005413409492": {
+  "fp": "9bd38deb94a0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004256135053": {
+  "fp": "c3c7a52c9e0e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005426208775": {
+  "fp": "ff35fcf77ce9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006191831774": {
+  "fp": "13296331073f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006119044064": {
+  "fp": "7d0984b1e54a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005947600271": {
+  "fp": "4f64e3b44937",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997974463404": {
+  "fp": "699db44a10bb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005333900679": {
+  "fp": "0c3d111cb94e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005566856456": {
+  "fp": "a8da3787eab6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997974461398": {
+  "fp": "f655f815fe16",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007040000670": {
+  "fp": "0328163bbfa7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006132093094": {
+  "fp": "dbb1d17278b6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1997974460395": {
+  "fp": "7bb37d4261f1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006668730190": {
+  "fp": "c5d3ce74f584",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006836392673": {
+  "fp": "f7702e11ed2f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004235763120": {
+  "fp": "9e6296a53b99",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007163537171": {
+  "fp": "2bd8bd714ea3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006634041435": {
+  "fp": "317561ba7963",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003302692280": {
+  "fp": "9f4c456a1053",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006633083570": {
+  "fp": "c362928082d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004491381682": {
+  "fp": "f09537016a26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005924469085": {
+  "fp": "3d61138eceef",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006473211388": {
+  "fp": "b7f8cc543c21",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1979764545048": {
+  "fp": "c02c2131bce1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003793297694": {
+  "fp": "6d407f7cbf40",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006827578309": {
+  "fp": "d40a3313ae73",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1995024913220": {
+  "fp": "aa1e72af050c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1989808726465": {
+  "fp": "b612113cae62",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005487453961": {
+  "fp": "fc136a9d1268",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006814090968": {
+  "fp": "f967a2ec52e7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006021320771": {
+  "fp": "0ea65bb72755",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005927065852": {
+  "fp": "de9f2130cdcf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006024985733": {
+  "fp": "0ea65bb72755",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004979547800": {
+  "fp": "441d718d7e3d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005983515695": {
+  "fp": "0b86b998a670",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006809361823": {
+  "fp": "62524ffca99d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006812310643": {
+  "fp": "e7243261ecdf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006759489654": {
+  "fp": "e71cb3af0cb1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004718442828": {
+  "fp": "850c61caf1c1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2000644112396": {
+  "fp": "7491166d5d39",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006438701167": {
+  "fp": "cdda95d9a3f4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005403345390": {
+  "fp": "3d8968e532cd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006806506282": {
+  "fp": "b4e979fd20ed",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006091875803": {
+  "fp": "cb1989128665",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1992177318989": {
+  "fp": "1d39a564015f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003488474961": {
+  "fp": "1b6c7676ec24",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007025059982": {
+  "fp": "40c710752e6d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1999813330505": {
+  "fp": "8b1c017b160e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006132635717": {
+  "fp": "e90344666ee7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005929185191": {
+  "fp": "e77bce4a9405",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006469959662": {
+  "fp": "9273a02b495f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006362997736": {
+  "fp": "90bb14eeb2d4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007242550502": {
+  "fp": "293e61d6c566",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006465963710": {
+  "fp": "9b85e6e64185",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007110217691": {
+  "fp": "0bdd75db8655",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004024728911": {
+  "fp": "58f4ff8cfcf9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005662874649": {
+  "fp": "c333bad6225c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006623701508": {
+  "fp": "92e1a2a5ba53",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003981685166": {
+  "fp": "a2eab97fa4e9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1979377583636": {
+  "fp": "1bb39cb478fb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004747368345": {
+  "fp": "7693d9eabd15",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006468325775": {
+  "fp": "608fc87c8003",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005292682394": {
+  "fp": "982733fbf57f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005430304024": {
+  "fp": "3c7261c116b3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1665725944139": {
+  "fp": "20ec0bf58fbb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1996832639177": {
+  "fp": "c7a6a718078f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006674154414": {
+  "fp": "8934f4501bfb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003535953972": {
+  "fp": "09e483d8f1e2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005565292779": {
+  "fp": "2be9e9307fcf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005734817833": {
+  "fp": "44fc8b01cd2b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005565429187": {
+  "fp": "7f605f997024",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1984397357916": {
+  "fp": "45c81773c4f4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003321035144": {
+  "fp": "7065b5269d63",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005822516141": {
+  "fp": "8ec63e315eb1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006821018689": {
+  "fp": "a09cc09f73be",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006629751604": {
+  "fp": "070550963e95",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007325051264": {
+  "fp": "661e1e62068a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005822895275": {
+  "fp": "505c107b0e6f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005824552231": {
+  "fp": "c58f48370584",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007178204040": {
+  "fp": "7ec76e46697e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006601007630": {
+  "fp": "bce75dd23d25",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005459709978": {
+  "fp": "323b9d4765c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005418474642": {
+  "fp": "29ddd3d3dda2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004176065563": {
+  "fp": "9088972f2077",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1996102389982": {
+  "fp": "1b0d29e59b48",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998509103527": {
+  "fp": "1280f55543e2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004779915695": {
+  "fp": "78ade776dbbb",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998736488642": {
+  "fp": "e2746ea81b91",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1990311405993": {
+  "fp": "b5bfc4b00ace",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004480486093": {
+  "fp": "545023ee3b22",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006136950623": {
+  "fp": "9a2e0e370bd0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005467344814": {
+  "fp": "358ffabb606b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1989551705709": {
+  "fp": "e1e49dc8f61e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003441315907": {
+  "fp": "e1d1c26cb23c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001190248905": {
+  "fp": "e18c92fa52c4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005978376323": {
+  "fp": "699fc529c045",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004476079914": {
+  "fp": "910bc221a85e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004545987008": {
+  "fp": "58663c473f86",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1998449772065": {
+  "fp": "82623fc89b63",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006709342663": {
+  "fp": "8f4b60bd6099",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1370757355149": {
+  "fp": "6e4b722c1859",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:1999506190842": {
+  "fp": "c59dfbb3fab5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005604899243": {
+  "fp": "991e88b9c06a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003208139470": {
+  "fp": "2b39e6d71d7b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004396717539": {
+  "fp": "2a2057078148",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/alternative-health-nyc/events/317714931/": {
+  "fp": "d04bb27add09",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/holisticwellnessnyc/events/317714930/": {
+  "fp": "1129984910c2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/digital-wealth-masters-new-york/events/317878145/": {
+  "fp": "8f4b3fada176",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nycwellness/events/317714934/": {
+  "fp": "1129984910c2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/advertising-marketing-analysts/events/317127881/": {
+  "fp": "876925004463",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/gist-irl/events/317851667/": {
+  "fp": "4dec1d4df477",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/heal-one-world-films-yoga-mindfulness-and-social-justice/events/317667304/": {
+  "fp": "5e99706a904d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/atlantavegetarians/events/317645146/": {
+  "fp": "2ef128d307fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-board-walks-nashville/events/317103255/": {
+  "fp": "d0b757b8cc2b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/https-108community-org/events/317695598/": {
+  "fp": "3ba94665e1e7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dcmediamakers/events/317567001/": {
+  "fp": "957ecb7efb41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006366115060": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about a Winter Bird Count at Battery Kemble Park",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned"
+  ],
+  "fp": "704cf69020c7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1991113136992": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Share your perspective on artificial intelligence tools used for health information in a 45-to-60-minute Zoom interview and receive $50 for your time. This session suits young adults aged 18 to 25 living in North or South Carolina who want to help shape the future of digital health tools. It is relevant for anyone interested in consumer health technology and how young users interact with medical information online.",
+  "evidence": [
+   "Event topic: AI tools for health information",
+   "Format: 45-60 minute Zoom interview, $50 compensation",
+   "Eligibility: 18-25 years old, live in North or South Carolina"
+  ],
+  "fp": "5dda43c3161a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006346038009": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Explore mental wellness through the lens of the anime Welcome to the N.H.K. in a workshop led by a Licensed Clinical Social Worker. This session suits clinicians, mental health advocates, and fans interested in the intersection of popular media and psychological well-being. It is relevant as it directly addresses mental health and wellness topics.",
+  "evidence": [
+   "Event topic: mental wellness workshop using the anime Welcome to the N.H.K.",
+   "Led by a Licensed Clinical Social Worker"
+  ],
+  "fp": "e32a62757c54",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1316559638319": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "76f49ff859a0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1316569076549": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ab3ef556a358",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1316577481689": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a basic BLS CPR and AED training class for general certification and does not focus on healthcare innovation, health tech, or life sciences research."
+  ],
+  "fp": "88d2d185a8af",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1320350787749": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a basic CPR and AED training class in Houston/Kansas City.",
+   "No health tech, tech-for-health, life sciences, or relevant industry speakers/hosts mentioned."
+  ],
+  "fp": "4c75732262f3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005056299366": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "324c34c723f3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005056523035": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Red Cross First Aid/CPR/AED training class with no healthcare, healthtech, or life sciences industry focus, speakers, or hosts."
+  ],
+  "fp": "7dc43f91e2e6",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005056563155": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Red Cross CPR/First Aid training class without healthcare industry, health tech, or life sciences focus or speakers."
+  ],
+  "fp": "1059a518f44c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006334999994": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Boost your energy with a cardio dance class and a wellness talk focused on women's health and learning about your body. It suits women looking to support a healthier lifestyle during the holiday season. It is relevant as a community wellness event centred on women's health.",
+  "evidence": [
+   "Event name: Women's Health Saturday: Holiday Edition",
+   "Description: A cardio dance class and wellness talk designed to help women boost energy, learn about their bodies, and support a healthier lifestyle."
+  ],
+  "fp": "198b2564dd6e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007147868305": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5b76fb5616f8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000684385855": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7125f874a96c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005718256297": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This session focuses on breath awareness and embodiment using the Somatic Experiencing Trauma Recovery framework, alongside anatomy, physiology, and psychoeducation. It suits healthcare practitioners, mental health clinicians, and researchers interested in somatic approaches to trauma recovery and nervous system regulation. The event explores body-based healing methods relevant to clinical care and therapeutic practice.",
+  "evidence": [
+   "Event focuses on Somatic Experiencing Trauma Recovery framework, anatomy physiology, and psychoeducation"
+  ],
+  "fp": "7c880e4c0461",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005949882096": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "343c36daace4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1321177961849": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c9fc4633efd2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005056427750": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Red Cross First Aid/CPR/AED community training class with no specific health tech, life sciences, or healthcare industry focus or speakers."
+  ],
+  "fp": "ece4b5adbd3e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004676791247": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e1123d63cad0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006351920604": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This session delivers training in basic life support, including CPR and automated external defibrillator (AED) use. It suits healthcare professionals and clinical providers seeking certified life support instruction in Denver.",
+  "evidence": [
+   "Event is intended for care professionals providing training in basic life support including CPR and AED use."
+  ],
+  "fp": "8797e9aa0ee8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005238669841": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This in-person gathering brings together professionals working across the pharmaceutical and biotech sectors for networking and connection. It suits industry practitioners, researchers, and specialists looking to meet peers in the life sciences space. The event provides a dedicated forum for annual community building within pharma and biotech.",
+  "evidence": [
+   "Event is an in-person annual meeting for pharmaceutical or biotech professionals to connect and network."
+  ],
+  "fp": "115e392ce6d7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005058514993": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Earn your Red Cross Basic Life Support certification in a hands-on session tailored for healthcare professionals. Review essential resuscitation skills and readiness protocols to prepare for critical patient care moments. Best suited for clinicians and healthcare workers needing current certification.",
+  "evidence": [
+   "Event name: Red Cross Basic Life Support class in Redondo Beach",
+   "Description: Healthcare professionals, step forward with confidence. Earn your Red Cross BLS certification and be ready when every second matters."
+  ],
+  "fp": "376f02fefc9b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005995238759": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This in-person forum centers on mental wellness and preventive health, making it a practical session for exploring lifestyle-based health practices. It suits clinicians, researchers, and individuals interested in the preventative side of mental well-being and meditation. The event connects directly to health and preventive care topics.",
+  "evidence": [
+   "Event name: World Meditation Day 2026 - Mental Wellness & Preventive Health Forum",
+   "Description: An in-person forum for the general public focused on mental wellness and preventive health for World Meditation Day 2026."
+  ],
+  "fp": "edf7bbdcc647",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1578688292179": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 1.0,
+  "why_go": "This weekly virtual gathering brings together professionals and innovators specifically focused on the intersection of technology and healthcare. It provides a casual setting to network, discuss new developments, and connect with peers across the sector. It suits health tech founders, developers, and industry professionals looking to expand their network in a collaborative environment.",
+  "evidence": [
+   "Event description: 'Networking with Professionals and Innovators in Tech and Healthcare'"
+  ],
+  "fp": "c1553821e21e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1979527198137": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn essential Basic Life Support (BLS) skills in this hands-on, in-person training course in Washington DC. This session suits clinicians, healthcare students, and medical staff looking to build or renew their foundational emergency response capabilities. It provides practical, direct instruction on critical life-saving techniques.",
+  "evidence": [
+   "Event name: Basic Life Support (BLS) Provider Course",
+   "Description: Get ready to learn the essential skills of Basic Life Support (BLS) in our in-person Provider Course."
+  ],
+  "fp": "6a78c77f1517",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005525930044": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "21cee23a0727",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006081508795": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This open house offers a welcoming space for talent who feel overlooked or underserved in the biotech and pharma sectors to connect and explore opportunities. It suits students, researchers, and professionals looking to build networks within the life sciences community in Boston. The event is relevant for discovering pathways and support in biotech and pharma.",
+  "evidence": [
+   "Event name: Open House to the Biotech & Pharma Institute for Overlooked and Underserved",
+   "City: Boston"
+  ],
+  "fp": "85d252f066e8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005341391083": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cb935f9413bf",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005056438783": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "General first aid and CPR training with no connection to healthcare technology, digital health, or life sciences research."
+  ],
+  "fp": "390caddb96d4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005056414711": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Red Cross CPR/AED/First Aid training class with no healthcare, healthtech, or life sciences industry focus, speakers, or hosts."
+  ],
+  "fp": "28c4cbbf4985",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005057896142": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain official Red Cross Basic Life Support certification designed specifically for healthcare professionals. Prepare for critical clinical emergencies with hands-on training where every second matters. Suits clinical practitioners and students who need recognized life support credentials.",
+  "evidence": [
+   "Event topic: Red Cross Basic Life Support class",
+   "Description: Healthcare professionals earn Red Cross BLS certification for emergency readiness"
+  ],
+  "fp": "039c4351cd19",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005057914196": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Healthcare professionals can earn their Red Cross Basic Life Support certification in this hands-on training session. This practical class suits clinicians and healthcare providers needing essential life-saving credentials for patient care settings.",
+  "evidence": [
+   "Event name: Red Cross Basic Life Support class in Bellevue",
+   "Description: Healthcare professionals, step forward with confidence. Earn your Red Cross BLS certification"
+  ],
+  "fp": "f04d3aba83f9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006449771278": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event focuses on general community healing, sound medicine, movement, and acupuncture without any healthcare, health tech, or life sciences industry context, speakers, or hosts mentioned."
+  ],
+  "fp": "e90fcdf40f2f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004929174131": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Explore the intersection of family dynamics and mental health stigma through a screening of the film My Brother Khosrow. The discussion centers on the balance between support and control in mental health care. This suits mental health advocates, clinicians, and researchers interested in community perceptions of mental wellbeing.",
+  "evidence": [
+   "Event topic: mental health stigma and family support",
+   "Film screening: My Brother Khosrow"
+  ],
+  "fp": "25a292093d65",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004667064153": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about plant medicine, breathwork, and sound healing with no healthcare, health tech, tech-for-health, or life sciences focus or participants."
+  ],
+  "fp": "c9f3bc482512",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005994521614": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "65be77dd8c0a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005597406833": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "13a30adb48a5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2000219079110": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain continuing education credits while learning clinical approaches to temporomandibular joint dysfunction. Suitable for clinicians and healthcare practitioners looking to expand their knowledge in musculoskeletal patient care.",
+  "evidence": [
+   "Event topic: Clinical Approach to Temporomandibular Joint Dysfunction",
+   "Offers 8 NCBTMB CEs"
+  ],
+  "fp": "79ccd007037d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004781210568": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general digital training session for basic tech skills by LearnBasicTech.org with no healthcare, health tech, or life sciences topics or participants."
+  ],
+  "fp": "52efb0c68852",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006650144600": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ccc3615b57aa",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1319284087219": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "77db94cc26e1",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005416027322": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Attend this recruitment event to explore Public Health Sanitarian and Inspector positions with the NYC Department of Health and Mental Hygiene (DOHMH), which protects and promotes the health of all New Yorkers. It suits job seekers, public health graduates, and professionals interested in municipal health careers and community safety regulation. This session provides a direct pathway to public health roles within city government.",
+  "evidence": [
+   "NYC Department of Health and Mental Hygiene (DOHMH) is recruiting for Public Health Sanitarian/Inspector roles",
+   "Partnering with Jobs NYC"
+  ],
+  "fp": "06e3a0710099",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1985988046709": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f8cce77a9abe",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/ac-aus/events/317649556/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4342abe0df3c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1321203478169": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a CPR and AED training class with no healthcare technology, life sciences, or health tech industry focus."
+  ],
+  "fp": "5dcb0ee3ee7b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002446301793": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This immersive workshop blends practical breathwork techniques, real-time biometric feedback, and cutting-edge wellness technology. It suits wellness tech enthusiasts, health tech practitioners, and individuals interested in the intersection of biometric monitoring and somatic practices. This event is relevant for exploring consumer health tech applications and real-time biometric tracking.",
+  "evidence": [
+   "Event focuses on real-time biometric feedback and wellness technology alongside breathwork.",
+   "Description mentions cutting-edge wellness technology."
+  ],
+  "fp": "c6b689fd05e1",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004314386284": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ed3a52765414",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1320262052339": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "80be5a175cb4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003572210416": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8064b2754934",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004470896410": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup tech and AI networking mixer with no specified healthcare, healthtech, or life sciences focus, hosts, or speakers provided."
+  ],
+  "fp": "f12e538c5559",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006742522906": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6a15ff96280d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004718688563": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about still life and product photography with no healthcare, health tech, or life sciences connection."
+  ],
+  "fp": "0cc19318b931",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006362021817": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4e25ad8c882e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1997479499955": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and business networking event with no mention of healthcare, health tech, life sciences, or relevant speakers/hosts."
+  ],
+  "fp": "3c0b4c9c957e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1997479501961": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers across the healthcare sector in Denver. Discuss industry trends and build local professional connections in a casual setting. Suits healthcare professionals, business developers, and local entrepreneurs looking to expand their network in the medical field.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Multi-Industry Event - Denver",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Fainting Goat!"
+  ],
+  "fp": "0df044c74fbb",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001890961756": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d4b6ce667a90",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890985828": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers alike at this casual gathering focused on healthcare and business. Exchange ideas, grow your professional network, and discuss industry trends in a relaxed setting. It suits healthcare professionals, business developers, and entrepreneurs looking to expand their local network in the Washington DC area.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential - DC",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Mr. Smith's!"
+  ],
+  "fp": "008184f5d83b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001890994855": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bb882d9a0322",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001891017924": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general finance and business networking gathering with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "d36a75660f9b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001900687847": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about fashion and business networking with no mention of healthcare, health tech, or life sciences in the description, hosts, or organizers."
+  ],
+  "fp": "ab512563f174",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001900952639": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers alike at this casual healthcare and business networking meetup hosted by Strive. It suits local clinicians, healthcare executives, and industry newcomers looking to expand their professional circle in Philadelphia.",
+  "evidence": [
+   "Event name explicitly focuses on Healthcare & Business Networking",
+   "Organized by Strive"
+  ],
+  "fp": "d19e9a5a0774",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001900963672": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general multi-vertical business networking mixer with no mention of healthcare, health tech, or life sciences in the title, description, or hosts."
+  ],
+  "fp": "ea479fda297a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001900970693": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e4758411fb44",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004812282505": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "95319d40df78",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000082145538": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals working across the healthcare and pharmaceutical sectors in Las Vegas. Expand your professional network and discuss current industry trends in an informal setting. It suits local clinicians, pharma representatives, and business leaders looking to build cross-industry connections.",
+  "evidence": [
+   "Event name: Las Vegas Healthcare, Pharma & Business Networking Event",
+   "Description: Meet Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "02c638224f92",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003294879913": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with established professionals working across healthcare, pharma, and business in the Los Angeles area. It suits local clinicians, founders, and industry professionals looking to expand their network in these sectors. The gathering focuses directly on healthcare and pharma networking.",
+  "evidence": [
+   "Event name: Orange County Healthcare Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Established Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "8cb12fd6e682",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004494255277": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "91803c7341d0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005948763751": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1fb33019274f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/startup-oasis-chicago/events/317709402/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0db26655efad",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005206022191": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect weekly with practitioners exploring the intersection of artificial intelligence and biotechnology. Discuss current methods, practical challenges, and applications in a collaborative setting. This suits professionals, researchers, and developers working at the boundary of AI and biotech.",
+  "evidence": [
+   "Event name: AI x Biotech Professionals Working Group",
+   "Description: community of practitioners working at the intersection of AI and biotech"
+  ],
+  "fp": "9cde29a4001c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007197415502": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech mixer and social with no health, tech-for-health, or life sciences focus or participants mentioned."
+  ],
+  "fp": "4ae5bf70d3f4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999737639110": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on American Heart Association CPR and First Aid training in a practical, guided session. It suits healthcare professionals, caregivers, families, and community members looking to build essential life-saving skills. This makes it a relevant session for anyone needing certification or practical emergency response practice.",
+  "evidence": [
+   "Hands-on American Heart Association CPR and First Aid training for caregivers, healthcare professionals, families, and the community"
+  ],
+  "fp": "442235e4e7b6",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004879672069": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Learn practical verification and validation strategies focused on product quality, process consistency, equipment performance, and quality management systems. This session suits medical device and life sciences professionals, quality assurance specialists, and regulatory compliance engineers working in regulated sectors.",
+  "evidence": [
+   "Event name: Verification and Validation of Product, Process, Equipment, QMS",
+   "Description: Discover practical verification and validation strategies to ensure product quality, process consistency, equipment performance, and QMS com"
+  ],
+  "fp": "9a60ade9783c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005155994557": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2c95560d0858",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004723271270": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This gathering brings together professionals across medicine, dental, wellness, and healthcare business for networking outside the clinical setting. It suits clinicians, wellness practitioners, and healthcare business operators looking to build local connections. The event is relevant for anyone working in the health sector in New York City who wants to expand their professional community.",
+  "evidence": [
+   "Event name: Healthcare Connect NYC: Medicine, Dental, Wellness & Business Social",
+   "Description: Where healthcare professionals meet beyond the office."
+  ],
+  "fp": "e2e328e89c67",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005824764867": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "489ab2f6187a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006595589424": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e55ed3059890",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007319847700": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5e580b31bc39",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006622615259": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general co-working meetup with no mentioned healthcare, health tech, or life sciences focus, hosts, or speakers."
+  ],
+  "fp": "f68f1414baed",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1563403424729": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "05ecaa3ffa11",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004614554094": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c294502cd0c9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-pqWggyr8N58Xv15": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.85,
+  "why_go": "Dave Kowalick, who helps companies sell to the government and commercialize technology in healthcare and other sectors, walks through government procurement, contract pathways, and non-dilutive funding. This small-group session suits venture-backed healthcare and tech-for-health founders and executives navigating public-sector buyers and grants alongside venture capital.",
+  "evidence": [
+   "Dave Kowalick helps companies sell to the government and commercialize technology in defense, healthcare and other sectors",
+   "Organized by Venture Executive Network (VEN), an operational support community for leadership teams of venture-backed companies"
+  ],
+  "fp": "cc00fcade79c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003991215672": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn practical skills to identify, understand, and help adults experiencing mental health or substance use challenges. This in-person training suits clinicians, healthcare staff, and community members looking to strengthen their support capabilities. It is relevant for anyone seeking foundational knowledge in mental health first response.",
+  "evidence": [
+   "Event topic: adult mental health and substance use challenges training",
+   "In-person format in Chicago"
+  ],
+  "fp": "07b54c025f3f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004517651255": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "350f75a84d24",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/ga-startup-idea-to-ipo/events/317699483/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "427bc7c5025f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1094749026809": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "12aefbfc0c35",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007192584051": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a meditation and tea retreat with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned."
+  ],
+  "fp": "9fb7cbe82e35",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1993051646125": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "83c5051e3863",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002454517366": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4a635928dd63",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002454519372": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "817a666ad944",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002454598609": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4942eb04dcea",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002457126169": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with tenured professionals and newcomers during a casual evening focused on healthcare and broader business topics. Discuss industry trends and build local connections in a relaxed setting. Suits healthcare professionals, business developers, and entrepreneurs working in or around the health sector.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking |Elevating Your Potential - Midtown, ATL",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at The Whelan!"
+  ],
+  "fp": "25a38060b5e7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002457131184": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7ab683ba4395",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002457155256": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This is an acting, production, and business networking event with no relation to healthcare, health tech, or life sciences.",
+  "evidence": [
+   "Event name: Acting, Production and Business Networking - Midtown, ATL",
+   "Description mentions Strive and The Whelan for acting and production networking"
+  ],
+  "fp": "6c6e33b7dc33",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002457174313": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b37631294373",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002457278625": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1f6857dd475f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002466498201": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on general non-profit and business networking without any mentioned connection to healthcare, health tech, or life sciences.",
+  "evidence": [
+   "Event description: 'Non-Profits and Business Networking', an event for tenured and newcomers at The Showdown!",
+   "No hosts, speakers, or topics related to healthcare or life sciences in the provided evidence."
+  ],
+  "fp": "9a0dcb714431",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002466513246": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is general tech and business networking with no mention of healthcare, health tech, or life sciences in the description, hosts, or research."
+  ],
+  "fp": "4b1fd75266bc",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002466525282": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with fellow professionals, from tenured experts to newcomers, at this local healthcare and business gathering in San Francisco. Discuss industry trends and expand your professional circle in a relaxed setting. Suits local clinicians, healthcare operators, and business builders looking to grow their network.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential - SF",
+   "Topic: healthcare and business networking",
+   "City: San Francisco Bay Area"
+  ],
+  "fp": "0b87f7a04480",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003604787856": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with established professionals working across healthcare, pharma, and business sectors in the Chicago area. Share industry insights, expand your local professional circle, and explore cross-sector opportunities in an informal setting. This gathering suits healthcare executives, pharmaceutical professionals, business leaders, and entrepreneurs looking to build local connections.",
+  "evidence": [
+   "Event name: Chicago Healthcare, Pharma & Business Networking Event",
+   "Description mentions meeting established professionals in healthcare, pharma & business"
+  ],
+  "fp": "6d1632f3c51b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003604793874": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5fd2f673cec7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003604808919": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4f7fe0101655",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003660187558": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals working across healthcare, pharma, and business sectors in Los Angeles. Exchange ideas, grow your professional network, and discuss industry trends in an informal setting. This gathering suits healthcare practitioners, pharma representatives, business developers, and entrepreneurs looking to expand their local industry connections.",
+  "evidence": [
+   "Event name: Los Angeles Healthcare, Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "4e14f3311895",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005281648391": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with established professionals working across the healthcare, pharma, and broader business sectors in Houston. SUM OF FIVE hosts this gathering to facilitate local industry connections. It suits healthcare practitioners, pharma professionals, and business leaders looking to expand their local network.",
+  "evidence": [
+   "Event name: Houston Healthcare, Pharma & Business Networking Event",
+   "Organizer: SUM OF FIVE",
+   "Description: Meet Established Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "aa13f514d697",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006013849424": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d6c0c734bde8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1984213458869": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This course covers intravenous therapy and medication administration for emergency medical technicians, approved by the Colorado Department of Public Health and Environment. It suits practicing emergency medical technicians and paramedics looking to expand their clinical skills and certifications. The event is relevant for healthcare providers focused on pre-hospital care and emergency medicine.",
+  "evidence": [
+   "Event name: EMT IV and Medication Course",
+   "Description: EMT IV and Medication Course - Approved by CDPHE"
+  ],
+  "fp": "cfb49afc90b0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007178086689": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about First Night Boston celebrations, organ concerts, and tours of The Mother Church with no healthcare, health tech, or life sciences content or participants."
+  ],
+  "fp": "8a10f21bdcf6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005566371004": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a New Year's Eve party with no health, healthtech, tech, or life sciences connection mentioned in the description, hosts, or research."
+  ],
+  "fp": "e08ddb9cf9ae",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-JDAHxoMfGnXlGjT": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.2,
+  "why_go": "This event is a general New Year's Eve networking dinner party for startup founders, investors, and tech professionals in Silicon Valley. It does not focus on healthcare, health tech, or life sciences. It suits founders and investors looking for general tech networking, but lacks specific health or biotech relevance.",
+  "evidence": [
+   "Event is a general New Year's Eve dinner party hosted by Angel Launch",
+   "Description mentions general tech and investment community, physical AI, robotics, and hardware"
+  ],
+  "fp": "fc835e0f9299",
+  "triage": "maybe",
+  "researched": [
+   "Zahava Stroud",
+   "Zahava Stroud"
+  ]
+ },
+ "eventbrite:1997771034944": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5c5f38fbbb77",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001194783468": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals working across healthcare, pharma, and business development in the San Francisco Bay Area. It offers an informal setting to build cross-sector relationships and discuss industry trends. This gathering suits clinicians, founders, and industry professionals looking to expand their local network.",
+  "evidence": [
+   "Event name: San Francisco Healthcare, Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "05c9a735823d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003710329534": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals working across healthcare, pharma, and business sectors in Seattle. Share insights and expand your network in a casual setting hosted by Sum of Five. It suits practitioners, business leaders, and professionals looking to build cross-disciplinary connections in the local medical and pharmaceutical industries.",
+  "evidence": [
+   "Event name: Seattle Healthcare, Pharma & Business Networking Event",
+   "Organizer: SUM OF FIVE"
+  ],
+  "fp": "6f98fbb4e6b8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005468967668": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7f15cb2fbdf0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005468981710": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals working across healthcare and pharma during this casual evening meetup hosted by Sum of Five. It suits clinicians, founders, and industry operators looking to expand their local network in the health and business sectors.",
+  "evidence": [
+   "Event name: New York Healthcare, Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "ae6982dd56af",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007242916597": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general meditation session with a Buddhist monk and contains no healthcare, health tech, biotech, pharma, or medtech topics, hosts, or speakers."
+  ],
+  "fp": "81b1041d0d06",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005385073739": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "3bcefd1b3857",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005052080748": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event focuses on Holosomatic Breathwork and Akashic Records Meditation with no health tech, life sciences, or healthcare industry participants mentioned in the evidence."
+  ],
+  "fp": "d2e03e624048",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006732699524": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "202d477dd2e5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006636840808": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "02b2109f90bb",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006109566717": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event focuses on general wellness, yoga, and mental health conversations without healthcare, healthtech, or life sciences industry connection"
+  ],
+  "fp": "48b7690e57e7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006852033455": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a women's circle and vision boarding workshop for the new year with no mention of healthcare, health tech, tech-for-health, or life sciences in the description or organizers."
+  ],
+  "fp": "acdd47be011b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005727542071": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Dive into current challenges and emerging opportunities in translational science for drug discovery and development at this panel and mixer. It suits researchers, biotech founders, and life sciences professionals looking to connect with peers in the Boston area. The evening offers practical insights into advancing preclinical discoveries toward clinical applications.",
+  "evidence": [
+   "Event topic: Current Challenges and Emerging Opportunities in Translational Science for Drug Discovery and Development",
+   "Event name: Another Boston Biotech Event! First Mondays: Panel + Mixer"
+  ],
+  "fp": "559fcb883a62",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006611244248": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "43d058a6e7a8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006847833894": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn how to access funding opportunities to support mental health initiatives and programs. This session suits clinicians, researchers, and community leaders seeking financial support for mental health projects.",
+  "evidence": [
+   "Topic: Mental Health Foundation of NS grant",
+   "Focus: supporting mental health initiatives"
+  ],
+  "fp": "19a3505c63ba",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005105747266": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5c05e90bec89",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1998267092666": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "33379bb4a73d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003354486197": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Einstein Philadelphia Jefferson Health hosts an open house for nurse externs and new graduate registered nurses to learn about career opportunities. This suits nursing students, recent graduates, and clinicians looking to join hospital care teams.",
+  "evidence": [
+   "Event name: Einstein Philadelphia Jefferson Health - Nurse Manager Open House",
+   "Description: Come check out the Einstein Jefferson Health Open House and learn about exciting opportunities for Nurse Externs and New Grad RNs!"
+  ],
+  "fp": "45ea696faed5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001510719441": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3916053482e3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1991776612465": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a69fac1948c4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006773167565": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about setting a personal word for the year at Collective615 with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, or participants mentioned."
+  ],
+  "fp": "cbb75dadb433",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1981473218737": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "68ad1f9089d5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005175016452": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "112f6b10186f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006473857320": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about women in tech and business leadership at CES with no stated focus, hosts, or speakers in health, health tech, or life sciences."
+  ],
+  "fp": "8f56e3e0a30f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1982032781404": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "332da8f55fee",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005391781803": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This six-week online writing course focuses on men's mental health, helping participants process personal challenges through structured writing. It suits individuals seeking therapeutic creative outlets or looking to better understand mental health through expressive writing. The event is relevant as it directly addresses mental health and wellness.",
+  "evidence": [
+   "Event topic: men's mental health writing course",
+   "Description: A 6 week writing class for men's mental health"
+  ],
+  "fp": "4d009bda027e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006348891544": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "593682490e66",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004032406876": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d6bbbf9ac64e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1993013807950": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Explore the biological impacts of cortisol and practical methods for stress management through a structured four-week curriculum. The sessions include dedicated question-and-answer segments to address specific health concerns. This suits individuals interested in personal wellness, stress physiology, and health maintenance strategies.",
+  "evidence": [
+   "Event topic: The Science of Stress & Cortisol: A 4-week course",
+   "Description: Discover cortisol's impact on health and gain actionable strategies to manage it effectively"
+  ],
+  "fp": "dbd3f81c101e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005706959508": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a95196a240a6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005925729856": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with local biotechnologists and industry professionals during a casual evening dedicated to networking and discussions about the local life sciences sector. It suits researchers, founders, and industry professionals in the Chicago area looking to build their network in biotechnology.",
+  "evidence": [
+   "Event is 'BioTech Fermenter: Chicago's Biotechnology Meetup'",
+   "Description: 'Social night for biotechnologists to meetup and discuss our industry in Chicagoland and to create a social network for area professionals'"
+  ],
+  "fp": "7d6a20398bac",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999067319165": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5696b9f4bdbf",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005715566251": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ecfd1159d5c3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1992425294691": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "aec38c4595c9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006863295139": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers from the local life sciences sector in a relaxed morning setting. It suits professionals, researchers, and entrepreneurs working across biotechnology and related fields who want to expand their local network. Drop by to meet others in the Boston life sciences community.",
+  "evidence": [
+   "Event description: Life Sciences Networking: Brew Your Network, connect with the life sciences community"
+  ],
+  "fp": "2cce7f216979",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1991890823072": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5ab6d29223bf",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005554983945": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.2,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2484f897ab25",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007203198800": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about AI, Blockchain, Web3 and custom software solutions with no mention of healthcare, health tech, or life sciences in the description or evidence."
+  ],
+  "fp": "4099fd5fa2f9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006637361365": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4b20b009720d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004880924816": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This webinar explores how data and digital technologies can improve women's health, tackle inequalities, and advance interdisciplinary research. It suits researchers, clinicians, and digital health developers looking to understand the intersection of data and women's health. The session is directly relevant due to its explicit focus on women's health data and FemTech.",
+  "evidence": [
+   "Event topic explores how data and digital technologies can improve women's health, tackle inequalities and advance interdisciplinary research.",
+   "Event title: Women's Health Data and FemTech - BMJ Topic Collection"
+  ],
+  "fp": "b55aa4e8b123",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005584000735": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6d3e54250e25",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004082065406": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2ec650bf9cf7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004654904784": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This classroom training provides American Heart Association Basic Life Support (BLS) Provider CPR and AED certification for healthcare professionals and others needing initial or renewal credentials. It suits clinicians and healthcare workers who need to maintain active life-support certification for patient care. It is relevant as it directly supports clinical practice and emergency response preparedness.",
+  "evidence": [
+   "American Heart Association BLS Provider CPR AED course",
+   "classroom course for healthcare professionals"
+  ],
+  "fp": "219c3ec37226",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002953080582": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1f26ae90d3a7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002953085597": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9cfda118dc4a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002953091615": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1085d06725b1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002956469719": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fc922ae2d5fe",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002956475737": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8c19ccba6a26",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002956488776": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers across the healthcare sector in an informal setting. Discuss industry trends, share experiences, and expand your professional circle in New York City. This gathering suits clinicians, healthcare business professionals, and industry newcomers looking to grow their local network.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential - NYC",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at 5th&Mad"
+  ],
+  "fp": "314bf3d52e39",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002956500812": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1936b713ca71",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002956514854": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e7640c7a6149",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004812757927": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "46ee4cb12b72",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004860115575": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4c9e8f40216f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005397747647": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This gathering brings together doctors and medical professionals to connect and network in New York City. It suits clinicians and healthcare providers looking to meet peers and expand their professional circle locally. The event focuses entirely on medical professionals and clinical practice.",
+  "evidence": [
+   "Event title: MED Connect Healthcare",
+   "Description: MED Connect Networking Event for Doctors and Medical Professionals"
+  ],
+  "fp": "be7358b41ac0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006395162943": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Explore the science of neuroplasticity and how experiences and learning reshape the brain over time. This session suits clinicians, researchers, and anyone curious about cognitive health and neuroscience. It is relevant as a deep dive into brain function and neural adaptation.",
+  "evidence": [
+   "Event titled 'After5NYC - Brain Plasticity: How Your Brain Rewires Itself'",
+   "Description covers how experiences, learning, and sounds reshape the brain"
+  ],
+  "fp": "68aa4dc67bbc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002609365521": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and startup networking night with no mention of healthcare, health tech, tech-for-health, or life sciences in the description, host, or speaker details."
+  ],
+  "fp": "1cbb6f930446",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004503181977": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ae821bb24380",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005635860850": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "43b12f33dcc7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005635868874": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general networking event for young professionals with no healthcare, health tech, tech-for-health, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "d75fd0e7ba75",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006623736613": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and prediction market party at CES 2027 with no health, healthtech, or life sciences focus or participants specified."
+  ],
+  "fp": "668dd048d82f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007163307484": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9437d41a08f8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005304490713": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general gathering for Christians at CES focusing on faith and innovation without any specified healthcare, health tech, or life sciences focus or participants."
+  ],
+  "fp": "cb1768b038df",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003674278705": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This joint symposium from QBI UCSF and Tel Aviv University focuses on computational biology, drug discovery, and AI to advance biomedical research. It suits researchers, biotech founders, and life sciences professionals interested in academic-institutional partnerships and computational drug development. The event is relevant due to its direct focus on computational biology and AI applications in drug discovery.",
+  "evidence": [
+   "Event name: Computational Biology, Drug Discovery and AI Symposium",
+   "Description: QBI UCSF and Tel Aviv University present their third joint symposium in their longstanding partnership to advance biomedical research."
+  ],
+  "fp": "6aa9358a5997",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004979250912": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow pediatric professionals in the area to discuss clinical cases, share practical ideas, and learn together in person. This gathering suits pediatric clinicians and local child health professionals looking for peer-to-peer case discussion and collaborative learning. It is relevant as a clinical forum focused entirely on pediatric care.",
+  "evidence": [
+   "Event name: The Pediatric Case Collaborative-River Forest",
+   "Description: Connect with fellow pediatric professionals in the area to discuss cases, share ideas, and learn together in person."
+  ],
+  "fp": "20eab665a941",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006851271175": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general personal healthcare coverage and insurance consumer tips with no healthcare, healthtech, or life sciences industry focus, speakers, or hosts mentioned."
+  ],
+  "fp": "d7fadcf4a9c3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003944230137": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ffd29b2542b3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-rnqZTdNFYSYJSoH": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This summit features a dedicated panel on redefining health technology and human well-being alongside discussions on robotics and physical AI. The intimate 100-seat format inside the Las Vegas Convention Center facilitates direct conversations with founders and executives. It suits hardware founders, product leaders, and investors focused on health tech and smart home technologies.",
+  "evidence": [
+   "Panel 2: Redefining Health Technology & Human Well-Being",
+   "Founders and executives from robotics, health tech and smart home brands",
+   "Investors looking at robotics, smart home and health tech"
+  ],
+  "fp": "b980f93a2610",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004342276705": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup and investor forum at CES 2027 without specified health tech focus, hosts, or speakers in the evidence."
+  ],
+  "fp": "8850cbb7b785",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006306219912": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3e43ca788594",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006089027283": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "39e04c784a25",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006473767050": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This evening panel and networking mixer covers health tech alongside general tech and AI topics. It suits local founders, developers, and investors interested in how digital health intersects with the broader technology landscape. Attend to connect with peers working across these fields in New York City.",
+  "evidence": [
+   "Event description: 'panel and networking mixer on AI, digital assets, health tech, and what’s next'"
+  ],
+  "fp": "77e9a379d18e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007180223079": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "517e890e7c67",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006554711156": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0beca7ffb36d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002064665308": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Nashville AI, Tech & Finance Networking Event with no healthcare, healthtech, or life sciences speakers, hosts, or topics mentioned."
+  ],
+  "fp": "8f56d8b11fe5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003964927042": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "683a47ed9cf4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006623735610": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "40d49ed24903",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-HajhjCvBE3UDXza": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.6,
+  "why_go": "This general networking night draws health founders and investors, with roughly 13% of its community focused on health industries and past rooms featuring health tech executives. It suits health tech founders, operators, and investors looking to connect with peers in New York City.",
+  "evidence": [
+   "Industries: 13% Health",
+   "featured CEO, Chad McClennan, CEO & President of a Series B health tech company"
+  ],
+  "fp": "a71b1fdc75bc",
+  "triage": "maybe",
+  "researched": [
+   "Dylan Oriundo"
+  ]
+ },
+ "luma:evt-kK4f7jiq4mKn7yN": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4ac498216bb9",
+  "triage": "maybe",
+  "researched": [
+   "Edward Kearney",
+   "Waffleby"
+  ]
+ },
+ "eventbrite:1993926927114": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4b2600366996",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003664867556": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Jefferson Health Abington hosts an open house event focused on career opportunities for nurse externs and new grad registered nurses. It suits nursing students, recent graduates, and clinicians looking to build their careers within a major healthcare system. The event provides direct access to nursing leadership and hiring managers in a local clinical setting.",
+  "evidence": [
+   "Event name: Jefferson Health Abington Nurse Manager Open House",
+   "Description: learn about exciting opportunities for Nurse Externs and New Grad RNs!"
+  ],
+  "fp": "8c2ade90a2c1",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003788251601": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Practice overdose response conversations, explore rapid treatment connections, and learn how to collaborate effectively with emergency department staff. Suited for healthcare providers, social workers, and clinical staff working in hospital settings who want to improve acute patient care and peer support integration.",
+  "evidence": [
+   "Event topic focuses on peer support in emergency rooms and hospital settings, overdose response conversations, and rapid treatment connections."
+  ],
+  "fp": "c7f4447af4ae",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004394985358": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [
+   "Event is about general provider recruitment and enrollment with no specified health, health tech, or life sciences focus in the provided description or host details."
+  ],
+  "fp": "ebdc28f352ff",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006483925434": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "07feabc0a898",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004200639063": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "South Dakota Biotech FAST First Fridays offers monthly office hours featuring training, coaching, and funding opportunities to help innovators advance their projects. This virtual series suits South Dakota entrepreneurs, researchers, and early-stage founders in the biotech and life sciences space who are looking for guidance and funding support.",
+  "evidence": [
+   "Event name: South Dakota Biotech FAST First Fridays",
+   "Description: A Monthly Office Hours Series from South Dakota FAST Launch offering training, coaching, and funding to help South Dakota innovators move forward."
+  ],
+  "why_go_structure_check": true,
+  "fp": "f4310ae22d7f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005717215183": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 1.0,
+  "why_go": "Sara L Weber presents on practical tools and ethical considerations regarding AI in therapy for eating disorder clinicians. It suits mental health clinicians and tech-curious practitioners looking to understand the intersection of artificial intelligence and clinical practice.",
+  "evidence": [
+   "Event title: January 2027 CE - Sara L Weber, LPC-S, CEDS-C",
+   "Description: Sara L Weber, LPC-S, CEDS-C will share her presentation 'AI in the Therapy Room: Practical Tools and Ethical Edges for ED Clinicians'"
+  ],
+  "fp": "1980cd48484d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004719017547": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1973b89ee1b5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1979110952134": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a8881d9796ed",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-w5BjKeWyGPKmeJ0": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "03191f70bc64",
+  "triage": "maybe",
+  "researched": [
+   "Joshua Ness"
+  ]
+ },
+ "eventbrite:2003090468513": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fbc13c4b52e6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004110922719": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2abc5199f248",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002132778035": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3c90dd8023da",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002132789068": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general entrepreneurship networking event with no healthcare, healthtech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "59e35a9dc823",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003087667134": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b946155f1487",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004012460215": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "324dd3e53080",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005090872776": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a pole dance photoshoot with angel wings, completely unrelated to healthcare, health tech, tech-for-health, or life sciences."
+  ],
+  "fp": "4700de658a7f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006856579051": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This three-day expo features the latest innovations in healthtech. It suits founders, investors, and technologists exploring new tools and developments in the sector. It is relevant because it focuses entirely on showcasing emerging health technology solutions.",
+  "evidence": [
+   "Event name: ⚕️ HealthTech Week 2027 Passport & Expo Hall Access (1/13-15)⚕️@ JPM",
+   "Description: The 2027 HealthTech Expo Hall features 3,000 sq. ft. of the latest innovations in HealthTech."
+  ],
+  "fp": "4b7b9fb0531f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002163241151": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on certification in botulinum toxin administration specifically tailored for licensed clinicians including physicians, nurses, and dentists. It suits healthcare professionals looking to expand their clinical skill set with certified aesthetic and therapeutic procedures. This is relevant for clinicians aiming to incorporate Botox treatments into their practice.",
+  "evidence": [
+   "Event topic: Botulinum Toxin Training and certification for physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "745c64dfbca7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002836487850": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Gain practical skills to recognize and respond to signs of mental health challenges in a virtual format. This training suits clinicians, healthcare workers, and community members looking to support mental health needs. It is relevant for anyone focused on healthcare delivery and wellness support.",
+  "evidence": [
+   "Mental Health First Aid Training focuses on learning how to recognize and respond to signs and symptoms of mental health challenges"
+  ],
+  "fp": "6e6886f4be5f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004081217871": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This 75-hour training program covers essential in-person and online instruction for home care aides. It suits aspiring caregivers, home health workers, and those entering the patient care field looking to fulfill professional training requirements. The event is relevant because home care aides are a critical frontline component of the healthcare and senior care workforce.",
+  "evidence": [
+   "Event name: Home Care Aide Training",
+   "Description: 32 Hours in-person instruction + 43 Hours of online training (in English)"
+  ],
+  "fp": "46f2917c7f54",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004090196727": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain specialized skills and earn 8 continuing education units specifically designed for caring for individuals with dementia. The curriculum focuses on practical caregiving techniques for this condition. It suits caregivers and healthcare workers looking to deepen their expertise in dementia care.",
+  "evidence": [
+   "Event topic: Dementia Specialty Level 1 for Caregivers 8 CEUs",
+   "Description: Learn skills for caring for people with Dementia specifically designed for caregivers. Earn 8 CEUs upon completion."
+  ],
+  "fp": "b9c0061a3d3b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1993668808073": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about addiction, the brain and recovery, but no healthcare or healthtech organizations, speakers, or hosts are mentioned in the evidence."
+  ],
+  "fp": "822d8d23277c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005152077842": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Get a new year reset featuring Pilates and longevity insights from Bri Burns, founder of REGEN, alongside a first look at EVERESSE. It suits founders, wellness professionals, and health-focused individuals interested in longevity and preventative health trends. The event is relevant because it focuses on wellness and longevity practices.",
+  "evidence": [
+   "Event topic includes longevity insight from REGEN founder Bri Burns and a first look at EVERESSE"
+  ],
+  "fp": "8da564d05cec",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006089136610": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "39e04c784a25",
+  "triage": "maybe",
+  "researched": []
  }
 }
