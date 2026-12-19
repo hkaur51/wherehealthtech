@@ -60135,5 +60135,2684 @@
   "fp": "39e04c784a25",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-yZ6h3gvD3kDHGzf": {
+  "fp": "5d7e8d89a094",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-H5xCi8kCs8YGmcC": {
+  "fp": "98d43c95ae42",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-tHBS66JN3JTAfU7": {
+  "fp": "f8c1708cca26",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AMyeOuKquIxMWG4": {
+  "fp": "b3303c721e70",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DL0ERZQraYePPlt": {
+  "fp": "4baca2ac46f9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bbb6fUSoeqk7q0F": {
+  "fp": "5e300bbd2045",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-zPWC0IHIhTP47JY": {
+  "fp": "972a9ab9668e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-PWbJBVBG9phV6KC": {
+  "fp": "9ab263c83b13",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DiqQZfBOPZ36V3K": {
+  "fp": "a98a3954af1f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-b644uIDH7ta1Fyu": {
+  "fp": "59b638f0fc3b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/columbia-dsl/events/317886761/": {
+  "fp": "03b238b0b277",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/smartrecoverysf/events/317720203/": {
+  "fp": "7b35758c7d75",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/echopoint/events/317571496/": {
+  "fp": "357edfe1d099",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/communities-for-recovery/events/317677230/": {
+  "fp": "ff4d8b8e72c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/relatefulaustin/events/317696209/": {
+  "fp": "150688e6aee0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/asmbly/events/317824905/": {
+  "fp": "2d720e563d41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/music-city-data-user-group/events/315818344/": {
+  "fp": "03ab21201d0a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-activities-adventures/events/317879301/": {
+  "fp": "c157dd74f221",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/middle-tennessee-humanist-group/events/317703114/": {
+  "fp": "f9e1e388c917",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/real-estate-wealth-la/events/317546844/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is hosted by Real Estate Wealth Institute- Los Angeles, which focuses on real estate investment networking and education.",
+   "Description discusses real estate deal flow and business using AI for real estate."
+  ],
+  "fp": "bfc9b464056f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-1Z7JVurYYZmaooZ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2b07e8f451bf",
+  "triage": "maybe",
+  "researched": [
+   "Cesar Alan",
+   "CarClub",
+   "Cesar Alan",
+   "Ken Rutkowski",
+   "Will Henshall"
+  ]
+ },
+ "meetup:https://www.meetup.com/ord_careerclub/events/316667937/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general AI, data, and tech networking meetup organized by Chicago Career Club with no health, healthtech, or life sciences focus, hosts, or speakers mentioned."
+  ],
+  "fp": "da50656f6206",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-uMEkW7q9BCmkAbg": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c14ddcbf7852",
+  "triage": "maybe",
+  "researched": [
+   "Caro Sarkozi",
+   "Kanso"
+  ]
+ },
+ "luma:evt-IRbFscCVHyIBmXz": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c544b397a9c5",
+  "triage": "maybe",
+  "researched": [
+   "dana",
+   "Deepgram Events",
+   "Sahar Mor (Bond AI)"
+  ]
+ },
+ "meetup:https://www.meetup.com/equalize-digital-web-accessibility-meetup-dc/events/317566346/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3d7a4de34015",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007219941879": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a history mystery workshop without healthcare, health tech, or life sciences connection in the provided description."
+  ],
+  "fp": "76512673d2bc",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005642877838": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8a2c20e5e130",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006470633678": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general vision board workshop with no healthcare, health tech, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "85d24fd1fcec",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006571467274": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5e4dbd9843c1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005947876096": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event focuses on general mental health through painting and vision boards without any healthcare, health tech, or life sciences industry connection in the provided description or host details."
+  ],
+  "fp": "d29ae599e76e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006864119605": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ca9410188f50",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007242379992": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about FUJIFILM cameras and gear, with no healthcare, health tech, or life sciences topics or participants mentioned."
+  ],
+  "fp": "e52ff3cb024e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005997309954": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Earn your official Red Cross Basic Life Support certification in a hands-on session designed to prepare you for critical patient care moments. It suits healthcare professionals and students who need practical, certified life-support training to maintain clinical readiness.",
+  "evidence": [
+   "Event name: Red Cross Basic Life Support class in Boca Raton",
+   "Description: Healthcare professionals, step forward with confidence. Earn your Red Cross BLS certification and be ready when every second matters."
+  ],
+  "fp": "cd97c9ca61d1",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001267350518": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on general urban nature monitoring and documenting plant and insect communities with the EwA naturalist team. It does not touch on healthcare, health technology, or life sciences. Therefore, it is not relevant for health tech or life sciences professionals.",
+  "evidence": [
+   "Event topic is nature monitoring in the city, focusing on urban plant and insect communities by the EwA naturalist team."
+  ],
+  "fp": "04275d00fb55",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006810177262": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This afternoon event of drag and bingo benefits rare cancer research at MSK and Cycle for Survival. It suits healthcare supporters, researchers, and community members looking to fund oncology studies. Attend to support crucial cancer research initiatives.",
+  "evidence": [
+   "Event benefits Cycle for Survival and rare cancer research at MSK"
+  ],
+  "fp": "d64a44bcf7c4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006156041725": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow BIPOC mental health providers, students, and healers while making a 2027 vision board in Chicago. This gathering is well-suited for mental health clinicians, students, and healing practitioners looking for community and peer support in a welcoming space.",
+  "evidence": [
+   "Topic: Practice in Color: Vision Board Collaging for BIPOC Mental Health Healers",
+   "Description: connect with fellow BIPOC mental health providers, students, and healers in Chicago"
+  ],
+  "fp": "3af5eda135fb",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005175035509": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a themed power walk with no listed hosts, speakers, or healthcare/tech context in the provided description."
+  ],
+  "fp": "e056eee3aae1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004471119076": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This partnering summit connects innovators and industry leaders during the busy early-January life sciences week in San Francisco. It offers a focused setting for networking, collaboration, and exploring emerging advancements in biotechnology. It suits biotech founders, early-stage investors, and life sciences researchers looking to build strategic partnerships.",
+  "evidence": [
+   "Event name: BIOSeedin Winter Innovation Partnering Summit @JPM Spotlight",
+   "Location: Marriott San Francisco Union Square",
+   "Date: January 10, 2027"
+  ],
+  "fp": "33ac3f44f509",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003378957391": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "This summit brings together leaders from academia, industry, and the FDA to discuss regulatory science in medical product development. It suits researchers, regulatory affairs professionals, and life sciences founders looking to understand evolving medical product pathways. The event provides direct insight into regulatory standards for new innovations.",
+  "evidence": [
+   "Event topic: role of regulatory science in medical product development",
+   "Attendees include leaders from academia, industry, and the FDA"
+  ],
+  "fp": "75cbd0524eb9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003900991810": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with innovative biotech companies from across Asia alongside global pharma companies and investors. This gathering suits biotech founders, pharma executives, and life sciences investors looking for cross-border business development and partnership opportunities.",
+  "evidence": [
+   "Event name: The 8th ACCESS ASIA BD Forum @ JPM 2027",
+   "Description: connecting innovative biotech companies from across Asia with global pharma, investors"
+  ],
+  "fp": "39692f038e84",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004275388641": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6056ce50a946",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004748122601": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e59bbfdd790a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1997167882900": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This brunch connects investors with emerging life sciences companies during the industry's primary annual gathering. It is designed for investors looking for new opportunities and founders in the life sciences space seeking to expand their professional networks. The event provides a focused environment for early-stage engagement within the broader healthcare investment community.",
+  "evidence": [
+   "Event title: Annual Healthcare Investor Brunch @JPM Week",
+   "Description: Kick off JPM Week with dozens of investors & promising life sci companies.",
+   "Hosts: CONNECTpreneur and Opus8."
+  ],
+  "fp": "876ebf4c3ee3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004129819239": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "dcc021ece0d9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006232390085": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a personal gathering with no healthcare, health tech, tech, or life sciences topics or participants mentioned."
+  ],
+  "fp": "92dc55bab80f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002474701738": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This afternoon gathering brings together investors and business development leaders ahead of the J.P. Morgan Healthcare Conference to discuss funding and dealmaking in biotech. It suits biotech founders and life sciences investors looking to connect with key decision-makers before the main conference week.",
+  "evidence": [
+   "Event name: Cross-Border BioVentures Summit",
+   "Description: Spend the afternoon before JPM with the investors and BD leaders who decide what gets funded."
+  ],
+  "fp": "5a2dbdb1f51e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005205080374": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d5d221c7d507",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006085069445": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This session introduces career opportunities beyond academia with a specific focus on biotech and consulting. It suits graduate students exploring careers in the life sciences sector who want to learn about industry paths outside of traditional academic research.",
+  "evidence": [
+   "Event name: Grad Student Series: Introduction to Consulting and Biotech Careers",
+   "Description: This session introduces career opportunities beyond academia, with a focus on consulting and biotech."
+  ],
+  "fp": "69042dba9133",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004408429570": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Tigermed, which provides clinical trial and R&D services for the biopharmaceutical and medical device industries, hosts this afternoon of global biopharma insights, partnering discussions, and networking during JPM 2027. It suits biopharma professionals, clinical researchers, and life sciences founders looking to connect with industry leaders during the healthcare partnering season.",
+  "evidence": [
+   "Event name: Tigermed Forum & Reception at JPM 2027",
+   "Description mentions Tigermed, global biopharma insights, partnering discussions, and networking"
+  ],
+  "fp": "0882073ead0f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005995850589": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3d0cbcef0fe6",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005311169690": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with fellow alumni and professionals working across the healthcare and business sectors during this annual kickoff reception. It suits healthcare professionals, business leaders, and students looking to expand their network ahead of the main conference. The event is relevant as a dedicated gathering space for individuals in the healthcare industry.",
+  "evidence": [
+   "Event name: 3RD Annual Healthcare Conference Networking Reception",
+   "Description: Join fellow Hoyas in healthcare and business to kick off the Healthcare Conference at our 3rd annual reception."
+  ],
+  "fp": "91eb66273020",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004928425893": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This gathering focuses on rapid-acting mental health treatments, aligning with biotech and life sciences innovation in psychiatry. It suits clinicians, founders, researchers, and investors working on novel therapeutics for mental health conditions. Attend to connect with peers discussing advances in psychiatric drug development and rapid therapeutic interventions.",
+  "evidence": [
+   "Event name: RAMHT JPM San Francisco",
+   "Description: Rapid Acting Mental Health Treatments"
+  ],
+  "fp": "b1530f5387e3",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-w83sdRZFnmHc1qC": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "Science Sunday is a casual meetup hosted by The KINN, a membership network, accelerator, and collaborative workspace for conscious entrepreneurs based in Venice, CA, and features Stanley Bishop, affiliated with Research to the People, a non-profit organization that connects cancer and rare disease patients with scientists at the forefront of personalized medicine. Attendees can discuss scientific foundation models, AI for drug discovery, and precision oncology in an informal setting. It suits researchers, developers, founders, and students interested in applying artificial intelligence to biology, genomics, and clinical practice.",
+  "evidence": [
+   "Event host: The KINN, a membership network, accelerator, and collaborative workspace for conscious entrepreneurs based in Venice, CA",
+   "Speaker Stanley Bishop is affiliated with Research to the People, a non-profit organization that connects cancer and rare disease patients with scientists at the forefront of personalized medicine",
+   "Event focuses on scientific foundation models, open-source drug discovery, and rare genetic illness medicine"
+  ],
+  "fp": "eabb66039de9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999221819279": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with peers building companies, investing, or experimenting with personal longevity and health optimization. Suits health tech and longevity founders, operators, investors, and biohackers looking to exchange ideas in the San Francisco Bay Area.",
+  "evidence": [
+   "Event is 'SF HealthTech Builders/Investors/Biohackers Meetup'",
+   "Description: 'A network for health tech and longevity founders/operators, investors, and people who love hacking their own health.'"
+  ],
+  "fp": "dd6cb7cc08f9",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-vG3xXbsS4POKEeB": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with the commercial community behind biotech, pharma, diagnostics, and medtech during JPM Week. There are no pitch decks or formal programs, making it an open space for business development and marketing peers to network before the busy conference week begins. This suits commercial leaders, business development professionals, and marketers working across the life sciences sector.",
+  "evidence": [
+   "Event targets the commercial community behind biotech, pharma, diagnostics, and medtech during JPM Week",
+   "Focuses on business development and marketing peers"
+  ],
+  "fp": "c92e27aa1e78",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1987937095366": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Get certified in medical gas system maintenance through a five-day intensive course that includes instruction, exam, license, and meals. Learn directly from the president of MGPHO. This training suits facility managers, maintenance technicians, and safety personnel working in hospitals and clinical environments.",
+  "evidence": [
+   "5-day ASSE 6040 medical gas maintenance certification in Bothell, WA",
+   "Taught by MGPHO President"
+  ],
+  "fp": "9c5b35f95620",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1987963883490": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This five-day course provides ASSE 6020 certification for inspecting medical gas systems, which are critical infrastructure in hospitals and healthcare facilities. It suits facilities professionals, inspectors, and safety officers working in healthcare environments. It is relevant because medical gas systems are a mandatory component of patient care settings.",
+  "evidence": [
+   "Event is about ASSE 6020 medical gas inspector certification",
+   "Description mentions inspection professionals, AHJs, and code officials for medical gas systems"
+  ],
+  "fp": "f5570d06fbbc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1987964920592": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This five-day course provides formal ASSE 6060 certification for medical gas system design, which is required under current NFPA 99 standards. Attendees will learn critical compliance and layout requirements for healthcare facility infrastructure. It suits MEP engineers and architects working on hospital and clinical facility design.",
+  "evidence": [
+   "5-day ASSE 6060 medical gas designer certification in Bothell, WA",
+   "For architects and MEP engineers",
+   "Required under NFPA 99 2024"
+  ],
+  "fp": "f657bf5d6bb6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004125632717": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This breakfast discussion explores the future of biopharmaceutical policy and its implications for the industry during JPM Week. It suits life sciences professionals, biopharma executives, and policy watchers interested in regulatory trends. The session offers a focused morning discussion on industry policy.",
+  "evidence": [
+   "Event title: JPM Week 2027: Incubate x DLA Piper Policy Breakfast",
+   "Description: explore the future of biopharmaceutical policy and its industry implications"
+  ],
+  "fp": "670c0714234f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007027812214": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Meet healthcare venture capitalists and startup founders over coffee during JPM Healthcare Week in San Francisco. It suits startup founders and investors looking to connect during the major healthcare industry week. The event focuses specifically on healthcare investing and networking.",
+  "evidence": [
+   "Event name: JPM Healthcare Week 2027: VC & Startup Founder Mixer",
+   "Description: Meet healthcare VCs and startup founders over coffee in San Francisco"
+  ],
+  "fp": "4c58fcdfcfc0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005926159140": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general informational webinar for non-dilutive funding submissions by Paratus with no health, healthtech, or life sciences topic or participants mentioned."
+  ],
+  "fp": "5cddaaecac04",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005466095076": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1e2eccb92bb8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005641837727": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about higher education topics with no healthcare, health tech, or life sciences connection mentioned in the description or metadata."
+  ],
+  "fp": "ebe53297a3e8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006371279507": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about Agri-tech commercialisation",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned"
+  ],
+  "fp": "87720787dec2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006740202967": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Mental Munchies is a free virtual lunch and learn session hosted by Texas Tech Physicians of the Permian Basin- Department of Psychiatry, focusing on psychiatric and mental health topics. It suits clinicians, students, and mental health professionals looking to expand their knowledge in psychiatry. It is relevant because the entire session is dedicated to mental health education led by an academic department of psychiatry.",
+  "evidence": [
+   "Event host: Texas Tech Physicians of the Permian Basin- Department of Psychiatry",
+   "Topic: Mental Munchies lunch and learn"
+  ],
+  "fp": "7683c8d04902",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004374792962": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This gathering offers a direct pitching platform to life sciences corporate venture capitalists, venture capitalists, and angel investors during the JP Morgan healthcare conference week. It suits startup founders in biotech and life sciences looking to connect with specialized healthcare investors and secure funding. The event provides focused access to key decision-makers actively looking at early-stage life sciences opportunities.",
+  "evidence": [
+   "Event title: Present to Lifesciences CVC's/VC's/angels during JP Morgan",
+   "City: San Francisco Bay Area",
+   "Description: Present to Lifesciences CVC's/VC's/angels during JP Morgan"
+  ],
+  "fp": "992dfbd9eeee",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1997952053375": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Discover new developments in ophthalmology and connect with leaders in the field. This showcase suits founders, investors, and researchers focused on eye care, medtech, and life sciences innovation. It offers a direct networking opportunity during JPM Week in the San Francisco Bay Area.",
+  "evidence": [
+   "Event name: 2027 JPM Week | Eyennovation China Ophthalmology Innovation Showcase",
+   "Description: Explore ophthalmology innovations and connect with industry leaders"
+  ],
+  "fp": "86da57a7f7e6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001270869042": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Entrepreneurs, investors, and innovators unite to present new ventures aimed at transforming women's healthcare. It suits founders, investors, and clinicians interested in the latest advancements and business developments in women's health.",
+  "evidence": [
+   "Event is a Women's Health Pitch Competition",
+   "Focus on transforming women's healthcare by leading entrepreneurs, investors, and innovators"
+  ],
+  "fp": "f93703a5035d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003061829854": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This session explores advanced approaches in precision medicine, focusing on radiopharmaceuticals and proton beams for targeted care. It suits clinicians, researchers, and innovators interested in the future of oncology and advanced treatment technologies. The discussion is hosted by the Penn Center for Innovation at Wharton San Francisco.",
+  "evidence": [
+   "Event topic: Radiopharmaceuticals to Proton Beams: The Future of Precision Medicine",
+   "Organizer/Host: Penn Center for Innovation at Wharton San Francisco"
+  ],
+  "fp": "44e2b59f05b4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006465876449": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a real estate office orientation for Keller Williams Realty Las Vegas with no healthcare, health tech, or life sciences connection."
+  ],
+  "fp": "54840b98f6ae",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007172444814": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description mentions NYCFTC's Community Practitioner Cohort with no mention of healthcare, health tech, or life sciences.",
+   "No hosts or speakers listed with health or life sciences backgrounds."
+  ],
+  "fp": "f8aeb21b3124",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005413061451": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "34e3b695243f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004610405686": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No description, hosts, or people provided in the evidence to verify health or life sciences focus."
+  ],
+  "fp": "0898faaa1975",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005822474015": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, clinicians, and founders building in the healthcare and health tech sectors during a casual rooftop happy hour in New York City. This gathering suits founders, doctors, dentists, and other healthcare professionals looking to expand their network and discuss industry trends. It is relevant because it brings together professionals directly active in health tech and clinical practice.",
+  "evidence": [
+   "Event name: Health Tech Startup Networking Rooftop Happy Hour",
+   "Description: Rooftop networking for health tech founders, doctors, dentists and healthcare professionals."
+  ],
+  "fp": "2a1a10036da8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006212996077": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b2d74f0ee94b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004329206612": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5df87e17dfd2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003458210439": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals and innovators working across the biotechnology, medical technology, and pharmaceutical sectors. Share ideas, build collaborations, and grow your professional network in Denver's science community. This gathering suits founders, researchers, and industry professionals in life sciences looking to meet peers in the area.",
+  "evidence": [
+   "Event name: BioTech, MedTech, Pharma Networking & Pitch Event Denver",
+   "Description: Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  ],
+  "fp": "4147d97c4715",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003459685852": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals, startup founders, investors, and researchers working across biotech, life sciences, and healthcare. It suits founders, investors, researchers, and industry professionals looking to expand their network in the Denver area. This gathering focuses entirely on building connections among those shaping the future of healthcare and life sciences.",
+  "evidence": [
+   "Event name: Denver BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "724827119fa4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004388697551": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "71e0a6cf5275",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004946464848": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with industry professionals, startup founders, investors, researchers, and innovators shaping the future of healthcare. Build local connections across the biotech, life sciences, and healthcare sectors in Atlanta. It suits founders, investors, researchers, and clinicians looking to expand their professional network in these fields.",
+  "evidence": [
+   "Event name: Atlanta BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description mentions connecting with professionals, founders, investors, researchers, and innovators in healthcare"
+  ],
+  "fp": "f5c43c4684a9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946477887": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local founders, investors, and experts in biotech and pharma for live pitches and networking. It suits biotech and pharma entrepreneurs, life sciences researchers, and industry investors looking to meet peers in the Chicago area. The gathering focuses specifically on networking and pitch opportunities within the pharmaceutical and biotechnology sectors.",
+  "evidence": [
+   "Event name: Chicago BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking"
+  ],
+  "fp": "423edd7cd9cc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946543082": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This event provides a dedicated space to connect with founders and investors specifically focused on the biotech and pharmaceutical sectors. It is an opportunity to observe live pitches and engage in networking within the life sciences ecosystem. This mixer is well-suited for entrepreneurs, investors, and industry professionals looking to build local connections in the Houston life sciences community.",
+  "evidence": [
+   "Event title: Houston BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "9604b78386cc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946547094": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, startup founders, and investors shaping the future of healthcare and life sciences in New York City. This gathering suits local innovators, researchers, and professionals looking to expand their network in the biotech and healthcare industries.",
+  "evidence": [
+   "Event name explicitly focuses on NYC BioTech, Life Sciences, and Healthcare Industry",
+   "Description mentions connecting with industry professionals, startup founders, investors, researchers, and innovators shaping healthcare"
+  ],
+  "fp": "42350f687aca",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946555118": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and experts in biotech and pharma during an evening of live pitches and networking. It suits startup founders, investors, and industry professionals looking to meet peers in the life sciences sector.",
+  "evidence": [
+   "Event name: Austin BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "01feef5887cc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946560133": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with local peers, startup founders, and investors focused on biotech, life sciences, and healthcare innovation. Exchange ideas and build relationships with professionals shaping the region's medical and scientific sectors. This gathering suits founders, investors, researchers, and industry professionals looking to expand their network in the health space.",
+  "evidence": [
+   "Event name explicitly targets Houston BioTech, Life Sciences, Healthcare Industry",
+   "Description mentions networking for industry professionals, startup founders, investors, researchers, and innovators in healthcare"
+  ],
+  "fp": "2f109b056ee5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946568157": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This gathering connects professionals, startup founders, investors, researchers, and innovators working across biotech, life sciences, and healthcare. It suits local entrepreneurs, researchers, and investors looking to meet peers shaping the future of healthcare and life sciences in Austin. The event is directly focused on networking within the biotech and healthcare industries.",
+  "evidence": [
+   "Event title: Austin BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "58d35a0922d8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946581196": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and experts in biotech and pharma during an evening of live pitches and networking. It suits founders, investors, and researchers working in the life sciences sector who want to meet local peers and discover new ventures in Atlanta. The event focuses entirely on making connections within the biotech, pharma, and medtech industries.",
+  "evidence": [
+   "Event name and description focus on BioTech, Pharma, and MedTech networking and live pitches."
+  ],
+  "fp": "d60627c160ec",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946585208": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local founders, investors, and industry experts for live pitches and focused discussions centered on biotechnology and pharmaceuticals. This gathering suits startup founders, investors, and life sciences professionals looking to expand their local network and discover emerging ventures in the sector. It is relevant because the core focus is networking and pitching specifically within the biotech and pharma industries.",
+  "evidence": [
+   "Event name: San Diego BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "4e5b28e1096b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946593232": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Connect with peers and innovators working across the biotech, medtech, and pharmaceutical sectors in Austin. Share ideas and build professional relationships with others in the life sciences space. It suits founders, researchers, and industry professionals looking to expand their local network in health and biotech.",
+  "evidence": [
+   "Event name explicitly focuses on BioTech, MedTech, and Pharma Networking & Pitch Event Austin",
+   "Description mentions connecting with BioTech innovators and industry leaders"
+  ],
+  "fp": "a759e8f39a82",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946613292": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and experts in biotech and pharma through live pitches and networking. It suits biotech and pharma founders, investors, and industry experts looking to meet peers in the local life sciences community.",
+  "evidence": [
+   "Event name: Denver BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Event description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "b687906a3bc8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946614295": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This networking event brings together professionals, startup founders, and investors focused on the healthcare and life sciences sectors. It provides a dedicated space to connect with peers and innovators working to advance the future of the industry. This is well-suited for clinicians, founders, investors, and researchers looking to expand their professional network within the Chicago biotech and healthcare ecosystem.",
+  "evidence": [
+   "Event title: Chicago BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Event description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "0844e2ca3591",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946635358": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with industry professionals, startup founders, investors, researchers, and innovators shaping the future of healthcare. This gathering provides a direct setting to meet peers working across biotech, life sciences, and healthcare. It suits local founders, investors, researchers, and industry professionals looking to expand their network in Miami.",
+  "evidence": [
+   "Event name: Miami BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "0d19c90ee4e7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946643382": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Connect directly with local innovators, professionals, and industry leaders working across the biotechnology, medical technology, and pharmaceutical sectors. The evening provides dedicated networking and pitch opportunities to help forge new collaborations. It suits life sciences founders, researchers, and industry professionals looking to expand their local network in Los Angeles.",
+  "evidence": [
+   "Event name: BioTech, MedTech, Pharma Networking & Pitch Event LA",
+   "Description mentions connecting with biotech innovators, networking, collaborating, and growing with industry professionals"
+  ],
+  "fp": "83b9a31d49f8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946664445": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect directly with founders, investors, and industry experts for live pitches and networking centered specifically on biotech and pharma. This evening suits entrepreneurs, investors, and researchers working within the life sciences sector who want to expand their local network in Miami. It is relevant because it provides a dedicated forum for collaboration and deal-flow in these specialized industries.",
+  "evidence": [
+   "Event name and description focus on BioTech and Pharma networking and live pitches."
+  ],
+  "fp": "37afaadbf716",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946669460": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with industry professionals, startup founders, investors, researchers, and innovators who are shaping the future of healthcare, biotech, and life sciences in San Diego. It suits local entrepreneurs, scientists, and investors looking to expand their professional network in the healthcare sector. The event directly focuses on networking within the biotech, life sciences, and healthcare industries.",
+  "evidence": [
+   "Event name explicitly includes BioTech, Life Sciences, and Healthcare Industry",
+   "Description mentions connecting with professionals, startup founders, investors, researchers, and innovators shaping healthcare"
+  ],
+  "fp": "c506f05f29e5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946690523": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local startup founders, investors, researchers, and innovators shaping the healthcare and life sciences sectors in Los Angeles. This gathering suits industry professionals, founders, and investors looking to expand their local network in biotech and healthcare. It provides an open setting to meet peers working across the healthcare and life sciences industries.",
+  "evidence": [
+   "Event title: LA BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "efab5b2bf5b3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946713592": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers working across the biotech, medtech, and pharma sectors during an evening of networking and pitches in Miami. It suits founders, researchers, and professionals in life sciences looking to build local connections and discuss industry developments. The event is directly focused on biotechnology and medical technology innovation.",
+  "evidence": [
+   "Event name and description focus on BioTech, MedTech, and Pharma Networking & Pitch"
+  ],
+  "fp": "875251a83fef",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946725628": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, startup founders, investors, and researchers shaping the future of healthcare and life sciences in the San Francisco Bay Area. It suits professionals, founders, investors, and researchers looking to expand their network across the biotech and healthcare industries.",
+  "evidence": [
+   "Event name: SF BioTech, Life Sciences, Healthcare Industry Networking Event",
+   "Description: Connect with Industry Professionals, Startup Founders, Investors, Researchers & Innovators Shaping the Future of Healthcare!"
+  ],
+  "fp": "ac6a60ac4109",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946743682": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and experts in biotech and pharma during an evening of live pitches and networking in Los Angeles. This gathering suits startup founders, investors, and industry professionals looking to build connections within the local biotech, pharma, and medtech sectors.",
+  "evidence": [
+   "Event name: LA BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking"
+  ],
+  "fp": "86f55d0f84a4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946792829": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts for live pitches and networking focused specifically on biotech and pharma. It suits biotech and pharma startup founders, early-stage investors, and life sciences researchers looking to build local connections and discover new projects. The evening centers entirely on networking and pitching within the biotech and pharma sectors.",
+  "evidence": [
+   "Event name: NYC BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "7844d87bac53",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946797844": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This gathering brings together professionals, innovators, and industry leaders focused specifically on biotechnology, medical technology, and pharmaceuticals. Attendees can connect with peers and pitch their work in an interactive setting in New York City. It suits founders, researchers, and investors looking to expand their network in the life sciences sector.",
+  "evidence": [
+   "Event name: BioTech, MedTech, Pharma Networking & Pitch Event NYC",
+   "Description: Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  ],
+  "fp": "db542d596299",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946837964": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect directly with innovators, industry leaders, and professionals working across the biotech and medtech sectors. Share ideas, build collaborations, and grow your network within the local life sciences community. Suited for founders, researchers, and industry professionals looking to connect with peers in biotech and medtech.",
+  "evidence": [
+   "Event name: BioTech, MedTech, Pharma Networking & Pitch Event San Diego",
+   "Description: Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  ],
+  "fp": "c2137196e71c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946854012": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts during an evening focused on live pitches and networking in the biotechnology and pharmaceutical sectors. It suits startup founders, investors, and professionals looking to meet peers in life sciences.",
+  "evidence": [
+   "Event name: SF BioTech, Pharma, MedTech Networking & Pitch Mixer",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking."
+  ],
+  "fp": "d34992293f38",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004946914192": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals and innovators working across the biotech, medtech, and pharma sectors. Pitch your ideas or find collaborators in a focused setting designed for the life sciences community. It suits founders, researchers, and industry leaders looking to expand their local network in Chicago.",
+  "evidence": [
+   "Event name explicitly focuses on BioTech, MedTech, and Pharma Networking & Pitch Event Chicago",
+   "Description mentions connecting with biotech innovators, professionals, and industry leaders"
+  ],
+  "fp": "f845589054f4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004947129837": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers and innovators working across biotechnology, medical technology, and pharmaceuticals. It suits founders, researchers, and professionals in life sciences looking to expand their local network. The evening focuses on networking, collaboration, and pitches within the Atlanta life sciences community.",
+  "evidence": [
+   "Event name explicitly focuses on BioTech, MedTech, and Pharma",
+   "Description mentions networking and collaborating with biotech innovators"
+  ],
+  "fp": "0a7bd6e5470d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004947316395": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals and innovators in biotech, medical technology, and pharmaceuticals during an evening of networking and pitching in Houston. Suit founders, investors, and researchers working across the life sciences sector who want to expand their local network and discover new projects.",
+  "evidence": [
+   "Event title: BioTech, MedTech, Pharma Networking & Pitch Event Houston",
+   "Description: Connect with BioTech innovators! Network, collaborate, and grow with like-minded professionals and industry leaders."
+  ],
+  "fp": "fd295bde3fbf",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004947319404": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers and innovators working across biotechnology, medical technology, and pharmaceuticals in the San Francisco Bay Area. Share ideas, build collaborations, and discuss current industry trends during an evening dedicated to networking and pitches. This gathering suits founders, researchers, and professionals in life sciences looking to expand their local network.",
+  "evidence": [
+   "Event name: BioTech, MedTech, Pharma Networking & Pitch Event SF",
+   "Description mentions connecting with BioTech innovators and networking for professionals in these fields."
+  ],
+  "fp": "01a83f77bc85",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004949056600": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Connect with local professionals, founders, and innovators working across biotechnology and scientific discovery. Share ideas and discuss upcoming ventures in the local biotech landscape. Suitable for biotech founders, researchers, and investors looking to meet peers in the Atlanta area.",
+  "evidence": [
+   "Event name: Atlanta Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "673e4974fb27",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004949144864": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals, founders, and scientists working in the biotechnology sector during this evening of networking and pitches. Discover emerging scientific discoveries and innovative businesses shaping the next generation of biotech in the area. This gathering suits founders, investors, researchers, and students in life sciences looking to expand their local network.",
+  "evidence": [
+   "Event name: Austin Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "7c99153f45cc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004949253188": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers behind scientific discoveries, innovative businesses, and the next generation of biotechnology. Pitch your ideas and network with local professionals shaping the biotech sector in Chicago. This gathering suits startup founders, researchers, and investors focused on life sciences and biotech innovations.",
+  "evidence": [
+   "Event name: Chicago Biotechnology Industry Networking and Pitch Event",
+   "Event description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "fa40e174effa",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004949572142": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Connect with local professionals and innovators working in biotechnology and scientific discovery. It suits founders, researchers, and industry professionals looking to expand their network in the biotech space.",
+  "evidence": [
+   "Event name: Denver Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "35d89b9fd0e4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004949872039": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers behind scientific discoveries and innovative businesses in the local biotech sector. Suitable for founders, investors, and researchers looking to meet professionals in biotechnology.",
+  "evidence": [
+   "San Diego Biotechnology Industry Networking and Pitch Event is about the next generation of biotechnology and innovative businesses."
+  ],
+  "fp": "d1ddde11977e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004950119780": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This gathering brings together professionals and entrepreneurs working in biotechnology and scientific discovery. It suits founders, investors, and researchers looking to connect with peers in the regional biotech sector. It is relevant because it focuses directly on biotechnology innovation and industry networking.",
+  "evidence": [
+   "Event name: Miami Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "b8a8d1b2b145",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004950341443": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals, innovators, and entrepreneurs working in biotechnology and scientific discovery. Suitable for founders, researchers, and investors looking to expand their network in the Los Angeles biotech ecosystem.",
+  "evidence": [
+   "Event name: LA Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "bbb1f2260196",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004950536025": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers behind new scientific discoveries and innovative businesses in the local biotech community. Discuss early-stage concepts and industry trends during an evening of pitches and networking. It suits startup founders, investors, and researchers working in or alongside biotechnology.",
+  "evidence": [
+   "Event name: San Francisco Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "a12861bae16e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004950622283": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals and innovators working across the biotechnology sector. Share ideas and discuss upcoming scientific discoveries with peers from the region. This gathering suits founders, researchers, and investors building or backing new life sciences ventures.",
+  "evidence": [
+   "Event topic: Houston Biotechnology Industry Networking and Pitch Event",
+   "Description: Bringing together the people behind scientific discoveries, innovative businesses and the next generation of biotechnology."
+  ],
+  "fp": "c13ea564086f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005024111090": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Expand your professional network within the pharmaceutical and life sciences industries through dedicated pitch and networking opportunities. It suits founders, investors, and professionals working across biotech, pharma, and related sectors looking to connect with peers in the San Francisco Bay Area. The event is directly focused on the pharma and life sciences industries.",
+  "evidence": [
+   "Event name: Pharma & Life Sciences Industry Networking & Pitch Event SF",
+   "Description: Expand your professional network within the pharmaceutical and life sciences industries."
+  ],
+  "fp": "0dc9c532d7d0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005024765046": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, professionals, and potential partners in the pharmaceutical and life sciences industries. It suits industry professionals, founders, and researchers looking to grow their local network in Atlanta. This event is relevant because its core focus is the pharmaceutical and life sciences sector.",
+  "evidence": [
+   "Event title: Pharma & Life Sciences Industry Networking & Pitch Event Atlanta",
+   "Description: Expand your professional network within the pharmaceutical and life sciences industries."
+  ],
+  "fp": "57d59b4fe6f9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005024882397": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Expand your professional network within the pharmaceutical and life sciences industries through dedicated networking and pitch opportunities. Connect with fellow professionals and innovators working across the sector. This gathering suits founders, researchers, and industry professionals looking to build local connections in pharma and life sciences.",
+  "evidence": [
+   "Event name explicitly focuses on pharma and life sciences",
+   "Description centers on networking within the pharmaceutical and life sciences industries"
+  ],
+  "fp": "0e5abc46511c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005024940571": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers working across the pharmaceutical and life sciences sectors in Chicago. This gathering offers a straightforward space to meet industry professionals and discuss ongoing developments in biotech and pharma. It suits founders, researchers, and professionals in the life sciences field looking to expand their local network.",
+  "evidence": [
+   "Event name explicitly focuses on Pharma & Life Sciences Industry Networking",
+   "Description mentions expanding professional networks within pharmaceutical and life sciences industries"
+  ],
+  "fp": "0c55ec0e685c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005025130138": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Expand your professional network within the pharmaceutical and life sciences industries through dedicated pitch and networking opportunities. Connect with peers navigating drug development, biotech, and related fields. It suits founders, researchers, and professionals working across pharma and life sciences looking to build local industry connections.",
+  "evidence": [
+   "Event name explicitly focuses on Pharma & Life Sciences Industry Networking",
+   "Description mentions expanding professional networks within pharmaceutical and life sciences industries"
+  ],
+  "fp": "52bf22089dff",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005025305663": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers, founders, and professionals working across the pharmaceutical and life sciences sectors in the Los Angeles area. Share insights and explore new industry connections in an evening dedicated to networking and pitches. Suits industry professionals, startup founders, and investors focused on life sciences and pharma.",
+  "evidence": [
+   "Event name and description: Pharma & Life Sciences Industry Networking & Pitch Event LA focuses on the pharmaceutical and life sciences industries"
+  ],
+  "fp": "5f68245d3cff",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005025537356": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals working across the pharmaceutical and life sciences sectors in Denver. Share ideas, discuss industry trends, and build local career connections. It suits industry professionals, researchers, and entrepreneurs looking to grow their local network in pharma and life sciences.",
+  "evidence": [
+   "Event name: Pharma & Life Sciences Industry Networking & Pitch Event Denver",
+   "Description: Expand your professional network within the pharmaceutical and life sciences industries"
+  ],
+  "fp": "0c5b62845ae7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005025633644": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers and discover new ideas focused squarely on the pharmaceutical and life sciences sectors. This gathering suits industry professionals, founders, and researchers looking to expand their local network in Houston. It is relevant because the core topic centers directly on pharma and life sciences industries.",
+  "evidence": [
+   "Event name: Pharma & Life Sciences Industry Networking & Pitch Event Houston",
+   "Description: Expand your professional network within the pharmaceutical and life sciences industries."
+  ],
+  "fp": "b44b25138289",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005025692821": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Expand your professional network and connect with peers within the pharmaceutical and life sciences industries. It suits industry professionals, founders, and researchers looking to meet others working in pharma and life sciences.",
+  "evidence": [
+   "Event name: Pharma & Life Sciences Industry Networking & Pitch Event NYC",
+   "Description: Expand your professional network within the pharmaceutical and life sciences industries."
+  ],
+  "fp": "1401fd4e6f1d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005028572434": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals, researchers, and entrepreneurs working across the pharmaceutical and life sciences sectors in San Diego. Pitch your ideas or discover new ventures in drug development and biotechnology. Suits founders, researchers, and investors in the life sciences space looking to expand their local network.",
+  "evidence": [
+   "Event name explicitly focuses on pharma and life sciences industries",
+   "Description mentions expanding professional network within pharmaceutical and life sciences industries"
+  ],
+  "fp": "0b7efe42a119",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004796634702": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a647daf6c098",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Yl9GIvRy88xvPqP": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [
+   "Event is a sonic ceremony and breathwork journey organized by Reforesters Wellness Classes, Brooklyn Psychedelic Society, and Psychedelic Archives."
+  ],
+  "fp": "42a3cb16ecf5",
+  "triage": "maybe",
+  "researched": [
+   "Reforesters Laboratory",
+   "Psychedelic Archives",
+   "Brooklyn Psychedelic Society"
+  ]
+ },
+ "luma:evt-NBI0Pr0jL5EmqDN": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with healthcare executives, founders, and investors discussing AI in medicine during JPM week. Hear lightning talks from Mito Health, which provides AI-powered preventive healthcare, Asteroid, which connects healthcare software and AI products into EHRs and payer portals, Knowtex, a clinical intelligence AI lab, and Junction, which provides APIs for lab testing and wearable data. Suits digital health founders, clinicians building with AI, and investors active in health tech.",
+  "evidence": [
+   "Event topic: The AI Digital Health Stack @ JPM, focused on clinical AI and digital health",
+   "Host Mito Health: AI-powered preventive healthcare provider",
+   "Host Asteroid: connects healthcare software and AI products into any EHR or payer portal",
+   "Host Knowtex: clinical intelligence AI lab",
+   "Host Junction: provides an API for lab testing and wearable data"
+  ],
+  "fp": "fd0231edc4e3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002575730919": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This pre-conference workshop focuses on model organisms in the context of antimicrobial resistance (AMR), making it relevant for researchers and scientists studying infectious diseases and microbiology. It suits researchers, academics, and graduate students working in life sciences who want to deepen their understanding of experimental models for AMR. Attend to explore research methodologies and connect with peers in the field.",
+  "evidence": [
+   "Event title: GCC AMR Pre-Conference Workshop: Model Organisms",
+   "Topic involves AMR (antimicrobial resistance) and model organisms"
+  ],
+  "fp": "fdc2c2e7b467",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006808883392": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with peers and leaders focused on mental health and addiction care at this regional networking gathering. Discuss emerging practices and build referral pathways with other care providers and specialists. Suitable for clinicians, counselors, and mental health professionals looking to expand their local network at the start of the year.",
+  "evidence": [
+   "Event topic: mental health and addiction professionals uniting",
+   "Name: LA MHAN - Los Angeles Mental Health & Addiction Network (WEST)"
+  ],
+  "fp": "19b3a92be2da",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007178207049": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about real estate agents using AI tools.",
+   "No healthcare, health tech, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "83d1dd7e3e66",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002070526840": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Jefferson Health, which operates hospitals and clinical care services in the region, is hosting an open house for nurse externs and new graduate registered nurses at its Center City location. Attendees can explore career opportunities and learn about working within the health system. It suits nursing students, recent graduates, and clinicians looking to build their careers in a major hospital environment.",
+  "evidence": [
+   "Event for Nurse Externs and New Grad RNs at Jefferson Health Center City Open House"
+  ],
+  "fp": "7b3ab0e70c8c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003697562347": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "40db1264b938",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004652910820": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This virtual lunch and learn session focuses on patient care for menopause after cancer, offering targeted clinical insights for medical practitioners. It suits healthcare professionals and clinical researchers looking to improve post-cancer care strategies for their patients.",
+  "evidence": [
+   "Event name: Menopause & Cancer Healthcare Professionals Lunch and Learn",
+   "Description: Lunch and learn session for healthcare professionals, focusing on patient care for menopause after cancer."
+  ],
+  "fp": "85d33e3ba21b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005195872834": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1ce26e64f0cf",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002121074028": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about secondary science leadership.",
+   "No healthcare, health tech, or life sciences connection in the evidence."
+  ],
+  "fp": "afd6099e2e36",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005521574015": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This mixer connects founders and operators with healthcare investors during JPM Week, offering a dedicated space for networking in the Bay Area. It suits healthcare and healthtech founders, entrepreneurs, and executives looking to meet prospective investors and peers. The event focuses specifically on healthcare venture capital networking during a major industry week.",
+  "evidence": [
+   "Event name: San Francisco Healthcare Venture Capital Mixer | JPM Week 2027",
+   "Description: Meet healthcare investors at an Open Future Forum mixer hosted at RSM during JPM Week"
+  ],
+  "fp": "177e6acc6aa8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005521584045": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with healthcare investment bankers and in-house corporate development deal teams during JPM Week at RSM in San Francisco. This gathering is hosted by Open Future Forum. It suits corporate development professionals, founders, and investors looking to network within the healthcare dealmaking sector.",
+  "evidence": [
+   "Event name: JPM Week 2027 Healthcare M&A Mixer for Investment Banking & Corporate Development",
+   "Description: Meet healthcare bankers and in-house deal teams at RSM in San Francisco. Open Future Forum hosts."
+  ],
+  "fp": "63de1d767153",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1979894210882": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general privacy and tech policy winter party with no healthcare, health tech, or life sciences focus or participants."
+  ],
+  "fp": "bad9f0e61ce6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007039179213": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6b4736ade85a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002609825898": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7e96a1140fb1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002609829910": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3768c073e121",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002609831916": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cdfcd0f2a556",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004525662216": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This gathering focuses on nursing and healthcare employment in Atlanta, connecting healthcare organizations with nursing professionals. It suits nurse leaders, recruiters, and healthcare employers looking to connect with clinical talent in the region.",
+  "evidence": [
+   "Event name: HealthX - Atlanta (Nursing) - Employer Ticket - 1/12",
+   "City: Atlanta"
+  ],
+  "fp": "89daec1d000c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005313005180": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "263b71924947",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006098458492": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers during the JP Morgan healthcare conference through structured speed networking designed for biotech professionals. Exchange ideas and build your network in the San Francisco life sciences community. Suits researchers, founders, and industry professionals looking to expand their network during JPM week.",
+  "evidence": [
+   "Event name: Biotech Networks Speed Networking San Francisco/JPM January 12 2027",
+   "Description: Scientific Speed Networking during JP Morgan"
+  ],
+  "fp": "17f419543a59",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006335178528": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d0add9aac4d7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006365927499": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tea blending workshop without healthcare, healthtech, tech-for-health, or life sciences topics, hosts, speakers, or judges."
+  ],
+  "fp": "d95a41ae16cd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006833214166": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with peers at a premier networking event series for the life sciences sector in the Philadelphia area. This gathering suits local professionals, researchers, and industry members looking to build relationships in the field. It is relevant as a dedicated regional meetup for the life sciences community.",
+  "evidence": [
+   "Event description: Philly-area's premier networking event series for the Life Sciences at P.J. Whelihan's in Blue Bell!"
+  ],
+  "fp": "6e030018d524",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005740790698": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "58d56ea7fe54",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006898594721": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "81c1f8934c63",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005077653236": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b882e8a66dc9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-AYYWmtqwZ2BEi3l": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This gathering explores how artificial intelligence intersects with healthcare, biology, and cardiology during J.P. Morgan Healthcare Week. You will hear discussions on AI-native care delivery, cardiovascular diagnostics, and building next-generation medical companies from hosts including Felix Bauer, COO and co-founder of Powerful Medical, which builds AI diagnostic tools; Martin Herman, CEO and co-founder of the same company; Amol Sarva, founder of LifeX Ventures; and Robert, physician-scientist, co-founder and Chief Medical Officer at Powerful Medical. It suits founders, clinicians, and investors looking to connect with peers building at the frontier of health technology and biology.",
+  "evidence": [
+   "Event titled 'Future of Health' by Powerful Medical and LifeX Ventures @ JPM",
+   "Felix Bauer: COO & Co-Founder @ Powerful Medical",
+   "Martin Herman: CEO & Co-Founder of Powerful Medical",
+   "Amol Sarva: LifeX Ventures founder",
+   "Robert: Physician-scientist, co-founder and Chief Medical Officer @ Powerful Medical"
+  ],
+  "fp": "34aaaae7fd5b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1991496683189": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This conference focuses on antimicrobial resistance and stewardship, tackling critical clinical and public health challenges. It suits clinicians, researchers, and healthcare professionals working in infectious diseases and hospital administration who want to stay current on resistance trends and management strategies.",
+  "evidence": [
+   "Event name: 10th Annual TMC Antimicrobial Resistance & Stewardship Conference"
+  ],
+  "fp": "b7b340b185d0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003241753009": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "This forum brings together investors and innovators during JPM week in the San Francisco Bay Area. It suits life sciences founders, investors, and industry professionals looking to connect during a major healthcare and biotech partnering week. The event is presented in collaboration with Sidley.",
+  "evidence": [
+   "Event name: Welcome To 2027 CABS Investor Forum",
+   "Presented in collaboration with Sidley during JPM week",
+   "City: San Francisco Bay Area"
+  ],
+  "fp": "31bac9d4e778",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005993300963": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "67560bf732b1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004783847455": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Gain practical skills and knowledge to support adults experiencing mental health or substance use challenges through this in-person training session. You will learn how to identify, understand, and respond to signs of mental illnesses and substance use disorders. This suits clinicians, healthcare workers, and community members looking to strengthen mental health support in their networks.",
+  "evidence": [
+   "Event topic: adult mental health and substance use challenges training",
+   "In-person format in Chicago"
+  ],
+  "fp": "07b54c025f3f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006856542943": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This three-day summit focuses entirely on health technology during the busy January healthcare conference week in San Francisco. It suits founders, investors, and innovators looking to connect within the health tech sector. Attend to explore emerging trends and network with peers building technology for health.",
+  "evidence": [
+   "Event name is ⚕️HealthTech Summit 2027⚕️(@JPM)",
+   "Description specifies a 3-day healthtech event spanning January 13, 14, and 15, 2027"
+  ],
+  "fp": "4591300c07af",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002523634096": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This free virtual webinar explores practical technology solutions for individuals dealing with hearing and vision loss, along with their families and caregivers. It suits consumers, caregivers, and health advocates looking to discover assistive devices and digital tools that improve daily communication and accessibility. The event is relevant as a direct look at consumer health technology designed to support sensory impairments.",
+  "evidence": [
+   "Event name: Connected Through Technology: Solutions for Hearing and Vision Loss",
+   "Description: FREE webinar for consumers, family members and caregivers"
+  ],
+  "fp": "06e64f9037d3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005279765760": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned in the description or metadata."
+  ],
+  "fp": "393b3dff7db4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006347282732": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "47b6e2952151",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005274385668": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Founders building in medtech, biotech, deeptech, or AI can pitch directly to corporate venture capitalists, traditional venture capitalists, and angel investors. It suits early-stage entrepreneurs looking for funding and strategic feedback from investors focused on the health and technology sectors. Attendees should come prepared with a concise pitch for their venture.",
+  "evidence": [
+   "Event name explicitly mentions presenting to Medtech/BioTech/Deeptech/AI CVC's/VC's/ANGELS"
+  ],
+  "fp": "29df76e79c14",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1997560852282": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Discover early innovations from life science, biotech, and techbio ventures originating in Cambridge and London. This showcase offers a direct look at emerging companies for those looking to spot early opportunities. It suits investors and scouts focused on discovering novel biotech and techbio startups.",
+  "evidence": [
+   "Event name: Cambridge x London Life Sciences Showcase",
+   "Description: Showcasing Cambridge & London life science, biotech, and techbio ventures, offering investors early insights into emerging innovations"
+  ],
+  "fp": "7c32ce42ac27",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1078908597659": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about writing grant proposals for non-profit organizations with no health, healthtech, tech, or life sciences focus in the description, and no hosts or speakers provided."
+  ],
+  "fp": "33e70668357f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003924729811": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This forum focuses on advancing the evidence behind AI-driven discovery and translating models into medicines in the life sciences space. It suits researchers, biotech founders, and investors interested in computational drug discovery and pharmaceutical innovation. The event offers a focused setting to discuss how artificial intelligence is shaping the future of therapeutics during the JPM week.",
+  "evidence": [
+   "Event name: GenScript Biotech Global Forum at JPM",
+   "Description: From Models to Medicines: Advancing the evidence behind AI-driven discovery"
+  ],
+  "fp": "477e39e1b5aa",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003966753505": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8bf397accb70",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004891634850": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This session explores the intersection of LGBTQ identity, neurodiversity, and disability in shaping mental health and more accessible support systems. It suits clinicians, mental health practitioners, researchers, and advocates seeking to deepen their understanding of inclusive care for diverse populations.",
+  "evidence": [
+   "Event description: 'Explore how disability, neurodiversity and LGBTQ identity can shape mental health, and what more accessible support looks like.'"
+  ],
+  "fp": "98c0bc0d5c84",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-M6njFqhKNx7S3xa": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local perinatal, pediatric, and women's health providers to build referral networks and discuss clinical care for families. Dr. Laura Heaney-Burcher, Camden County Chapter Lead and founder of Root & Restore, which centers the mental, emotional, and spiritual well-being of women of color, hosts the gathering. It suits local clinicians, therapists, doulas, lactation consultants, and dietitians looking to collaborate with trusted peers in the region.",
+  "evidence": [
+   "Camden County Monthly Provider Meetup targets perinatal, pediatric and women's health providers",
+   "Hosted by The Maternal Wellness Collective, which provides comprehensive maternal wellness support",
+   "Host Dr. Laura Heaney-Burcher is founder of Root & Restore, which centers the mental, emotional, and spiritual well-being of women of color"
+  ],
+  "fp": "77e3afbc2065",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1984577188795": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0ab1e7022db8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004374860163": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Learn about the BioInnovate Programme during this information webinar for the 2027/8 recruitment cycle. It suits prospective applicants interested in medtech, life sciences, and health innovation training. The session explains how the programme can help shape your future career in the sector.",
+  "evidence": [
+   "BioInnovate Programme Information Webinar for the 2027/8 BioInnovate Programme"
+  ],
+  "fp": "bba152c67f3d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004591749886": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "The Philadelphia Drug Discovery Forum brings together professionals interested in small molecule and biological therapeutics development. Attendees can connect with local peers across the pharmaceutical research ecosystem. It suits scientists, researchers, and industry professionals working in drug discovery and development.",
+  "evidence": [
+   "Philadelphia Drug Discovery Forum focuses on drug discovery"
+  ],
+  "fp": "4338fd808724",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-BNVWFuQK3d8R4x0": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "John Craighead, CEO of Syntax Bio, which programs stem cell differentiation via CRISPR-based genetic programming, joins a fireside chat on building U.S. biotech and applying AI to drug discovery. The conversation also features Sam Davis, co-founder of CoFormBio, an immunology foundry developing combination medicines using an intelligence engine that ranks antibody pairs. This session suits biotech founders, researchers, and life sciences investors looking to discuss AI's role in therapeutic development.",
+  "evidence": [
+   "John Craighead, PhD, CEO of Syntax Bio",
+   "Syntax Bio: synthetic biology company programming stem cells",
+   "Sam Davis, Co-Founder, CoFormBio",
+   "CoFormBio: immunology foundry built to develop combination medicines at scale"
+  ],
+  "fp": "086e5511fcd2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006814307616": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a759b3f01e40",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005782518507": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cf95ac209e87",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1994585863009": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a0474f61157b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281008315": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "46dbb3668d9d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281021354": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers across the healthcare sector in an informal setting. Discuss industry trends, share experiences, and build your local professional network in Houston. This gathering suits healthcare professionals, practitioners, and business builders looking to expand their local community.",
+  "evidence": [
+   "Event title: Healthcare and Business Networking | Elevating Your Potential - Houston",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at McIntyre's!"
+  ],
+  "fp": "098ed3d44764",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999281025366": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "abeb6e3607d0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281032387": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "879ce3f995c1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281038405": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "550792da3c9b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281047432": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No evidence of health, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges in the provided text."
+  ],
+  "fp": "358175efa749",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999281699382": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Strive hosts this local networking meetup focused on the healthcare sector in Long Island City. It provides an opportunity to connect with experienced professionals and newcomers alike in a casual setting. This suits clinicians, operators, and founders in the New York area looking to expand their local industry contacts.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking - Long Island City",
+   "Organizer: Strive",
+   "Location: New York City"
+  ],
+  "fp": "3593b07d8b9c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999306627944": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "Connect with peers, tenured professionals, and newcomers across the healthcare and business sectors in Seattle. This casual evening at Comet Tavern suits healthcare practitioners, business professionals, and students looking to expand their local network in the industry. It provides a straightforward setting to meet others working in or adjacent to healthcare.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential - Seattle",
+   "Description mentions Strive welcomes you to an event for tenured and newcomers in healthcare and business"
+  ],
+  "fp": "badb3b8b15c5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999306651013": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and business networking meetup with no mentioned healthcare, health tech, tech-for-health, or life sciences focus, hosts, or speakers."
+  ],
+  "fp": "1ace2d229882",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1999306843589": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e76002a9b34c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003302388371": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This casual evening gathering at Hubbard Inn brings together experienced professionals and newcomers working across the healthcare sector in Chicago. Attendees can exchange ideas, build local connections, and discuss industry trends in a relaxed setting. It suits healthcare professionals, practitioners, and business builders based in the area looking to expand their local network.",
+  "evidence": [
+   "Event title: Healthcare and Business Networking | Elevating Your Potential - Chicago",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Hubbard Inn!"
+  ],
+  "fp": "287462e9c936",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003302393386": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7d82a92730a4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003302464599": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a4e9c3bc301b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003306274996": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general non-profit and business networking gathering with no mention of healthcare, health tech, or life sciences in the description, hosts, or organizers."
+  ],
+  "fp": "56a9adabb573",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003306298065": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bc016e96bc96",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003306347212": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d3a814e25ef1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003306361254": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with peers, from seasoned professionals to newcomers, working across the healthcare sector in San Diego. It suits clinicians, healthcare business leaders, and operators looking to expand their local network in a casual setting. The evening offers a straightforward way to meet others navigating the healthcare industry.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking",
+   "Description: an event for tenured and newcomers in healthcare"
+  ],
+  "fp": "32072844ab70",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005295097618": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7954029d192f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005996579770": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Bio-Link Capital is mentioned as a co-host, pointing to a focus on life sciences and biotech investment. This evening networking session suits founders and investors looking to connect within the regional innovation ecosystem. The gathering offers a direct channel to meet peers active in capital raising and legal strategy for growing ventures.",
+  "evidence": [
+   "Event description: 'Bio-Link Capital & THC Lawyers Reception'"
+  ],
+  "fp": "446c6ed2c509",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006246121155": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Prof Daniela Tropea shares information from the School of Medicine and details regarding a new summer program for juniors. It suits students and prospective applicants interested in exploring academic paths in medicine and biomedical sciences.",
+  "evidence": [
+   "Event topic: Medicine or Biological and Biomedical Sciences",
+   "Prof Daniela Tropea sharing information from the School of Medicine and a Summer Program for Juniors"
+  ],
+  "fp": "50337014d674",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003985035186": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "080cb4e15c68",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004760161610": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general celebration of women in science with no specified healthcare, health tech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "8507d335c78a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005916108077": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "HGF Pediatric Endocrine Education Day focuses on pediatric endocrinology topics in New York. It suits clinicians, researchers, and healthcare professionals interested in pediatric endocrine health and ongoing education in the field. The event provides direct educational programming centered on children's endocrine conditions.",
+  "evidence": [
+   "Event name: HGF Pediatric Endocrine Education Day",
+   "Description: HGF Pediatric Endocrine Education Day will be held on January 13, 2027 from 7:00 pm - 10:00 pm in New York."
+  ],
+  "fp": "5dd014b74500",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004958972258": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "This gathering connects professionals from across the biotech sector during the JPM week. Powered by Neutrino AI, it offers a networking space for those working in the industry. It suits biotech founders, investors, and researchers looking to connect with peers during a major industry week.",
+  "evidence": [
+   "Event name: The After Party @ JPM",
+   "Description: Where Biotech Comes Together. Powered by Neutrino AI."
+  ],
+  "fp": "6c5e6c41fe7b",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Y3eLTMQmkuGe3CG": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "dea40d6fc8df",
+  "triage": "maybe",
+  "researched": [
+   "Matthew Hooper",
+   "Alex Trotta",
+   "Matt Hooper",
+   "Cheryl Campos",
+   "Cindy Gallop"
+  ]
+ },
+ "eventbrite:2002398409546": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Enhance your pediatric emergency care knowledge and prepare for the Certified Pediatric Emergency Nurse (CPEN) exam in this in-person review session. It suits emergency nurses and clinical staff looking to validate their expertise in pediatric care.",
+  "evidence": [
+   "Event is a Certified Pediatric Emergency Nurse (CPEN) Review Course focused on pediatric emergency care knowledge and exam preparation"
+  ],
+  "fp": "a09f1dd7f948",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002575310662": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Explore how the gut microbiome influences biological processes and disease across multiple organ systems at this full-day symposium. It suits researchers, clinicians, and life sciences professionals interested in microbiome science and its systemic health effects. The event offers a focused look at gut-axis interactions and disease mechanisms.",
+  "evidence": [
+   "Event topic: Gut microbiome influences biological processes and disease across organ systems",
+   "Event name: Gut–X Axis Interactions Symposium"
+  ],
+  "fp": "67b8c2fdaff5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001830428700": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "36b5404fb399",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003665546587": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Explore career opportunities for nurse externs and new graduate registered nurses at Jefferson Health East Region. Connect directly with nursing leadership and learn about available roles in the health system. Suited for nursing students, recent graduates, and nurses looking to start their career in clinical care.",
+  "evidence": [
+   "Event is a Nurse Manager Open House hosted by Jefferson Health East Region for Nurse Externs and New Grad RNs"
+  ],
+  "fp": "5d1e2f706aab",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004988252837": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "499542254fcd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005551227710": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn how to navigate data services to access multi-regional health data for research projects. Suitable for health researchers looking to utilize large-scale datasets.",
+  "evidence": [
+   "Event topic: Accessing Data Services through HDRN Canada to help health researchers access multi-regional data"
+  ],
+  "fp": "de3f5ec49579",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005978264990": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This session covers practical de-escalation supports specifically tailored for clinicians facing difficult patient interactions. It suits healthcare providers, nurses, and clinical staff looking to handle high-stress situations safely and effectively. It is relevant because it directly addresses the day-to-day safety and communication needs of frontline clinicians.",
+  "evidence": [
+   "Event title: 'What If They Yell at ME?  De-escalation Supports for Clinicians'",
+   "Target audience mentioned in title: Clinicians"
+  ],
+  "fp": "fd57ff3f3f91",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006252374860": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Attend this session at the Emory Brain Health Center for discussions centered on fellowship, community engagement, and men's health topics. It suits patients, caregivers, and community members interested in health and wellness programs. The event is relevant because it focuses directly on health education and support within a specialized clinical center.",
+  "evidence": [
+   "Event name: Men's Health Program - January 14, 2027",
+   "Location/Host: Emory Brain Health Center",
+   "Description mentions a program focused on fellowship, engagement, and health-related topics"
+  ],
+  "fp": "0724cf367075",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007166381679": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "747c382287a5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006856385472": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4875455aa9be",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005976829697": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This closed-door forum recaps JPM highlights with a focus on AI in pharmaceutical business development and cross-border licensing. It suits pharma business development leaders, life sciences executives, and investors tracking global pharma deals and technology partnerships. The event offers targeted insights into the latest partnership trends right after the major healthcare conference week.",
+  "evidence": [
+   "Event topic centers on AI pharma BD and cross-border licensing",
+   "Held as an exclusive closed-door forum at the close of JPM"
+  ],
+  "fp": "519881942077",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006772974989": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear from Mayo Clinic experts on current diagnosis and treatment gaps for endometriosis, alongside spatial transcriptomics of deep infiltrating lesions. It suits clinicians, researchers, and life sciences professionals interested in advanced diagnostics and pathology.",
+  "evidence": [
+   "Mayo Clinic experts on endometriosis diagnosis and treatment gaps",
+   "spatial transcriptomics of deep infiltrating lesions"
+  ],
+  "fp": "8a3f1b6d67f4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001364967493": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f46eae45b98d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003779606744": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Oak Health Center is celebrating the opening of its new location in Culver City with food and refreshments. It suits local clinicians, community members, and healthcare providers interested in connecting with the new facility. This event is relevant as a local healthcare provider expansion and community gathering.",
+  "evidence": [
+   "Oak Health Center: opening of new location in Culver City"
+  ],
+  "fp": "b18257fb4d64",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003162645396": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "25ec5bdfe6a6",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006735069613": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4f6e026cc176",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004327557680": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Explore the oral microbiome and discover how tiny microbes influence oral health, disease, and clinical care with Dr. Alex Mira. This session suits clinicians, researchers, and health tech professionals interested in microbiology and its impact on clinical practice. It offers a focused look at how oral bacteria shape patient outcomes.",
+  "evidence": [
+   "Dr. Alex Mira explores the oral microbiome and its influence on oral health, disease, and clinical care"
+  ],
+  "fp": "80d8e5e9170f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005729277261": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a STEM Open House for educators at iFLY New York Queens focused on educational field trips; no health, healthtech, or life sciences topic or participants mentioned."
+  ],
+  "fp": "ecf3304a47bd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005919705838": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4656a44ab34b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007186331349": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c7232919c072",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004207401289": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "97d73232fca0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004525674252": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This gathering focuses on nursing and healthcare employment in the San Diego area. It provides a direct connection for employers looking to meet nursing professionals. It suits healthcare recruiters, clinical leaders, and nurses seeking local opportunities in patient care.",
+  "evidence": [
+   "Event title indicates 'HealthX - San Diego (Nursing) - Employer Ticket'"
+  ],
+  "fp": "8b578767c9fb",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004682722989": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about law and government networking for the 120th Congress.",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "632d90711356",
+  "triage": "maybe",
+  "researched": []
  }
 }
