@@ -29,6 +29,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: python fetch_fonts.py || true
       - run: python build_site.py
+        env:
+          CALENDAR_URLS: ${{ secrets.CALENDAR_URLS }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - uses: actions/deploy-pages@v4

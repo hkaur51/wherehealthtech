@@ -45,6 +45,8 @@ jobs:
       - name: 3. Clean + filter
         run: python model.py 2>&1 | tee -a data/logs/last_run.log
       - name: 4. Build the website
+        env:
+          CALENDAR_URLS: ${{ secrets.CALENDAR_URLS }}
         run: |
           # Picks, hand-added events and design can change while this run is going (it takes ~40 min).
           # Take the newest versions so publishing never rolls them back.

@@ -44,12 +44,64 @@ def approved_submissions():
     return out
 
 
+def calendar_picks():
+    """Health tech events from Simrat's own Google Calendar become her picks.
+    CALENDAR_URLS (private GitHub secret) = the read-only calendar script(s). Only RSVP invites
+    with an event link reach us; here we keep the ones that are health tech: already on the site
+    (the AI judged them) or clearly health tech by their own description."""
+    import os, urllib.request
+    urls = [u for u in re.split(r"[\s,]+", os.getenv("CALENDAR_URLS", "")) if u]
+    if not urls:
+        return []
+    cfg = json.load(open("config.json"))
+    rel = cfg["relevance"]
+    strong = [w.lower() for w in rel["strong"]]
+    medium = [w.lower() for w in rel["medium"]]
+    try:
+        site = json.load(open("data/model/events.json"))
+    except Exception:
+        site = []
+    slug = lambda u: re.sub(r"[?#].*", "", u or "").rstrip("/").split("/")[-1].lower()
+    by_slug = {slug(e["u"]): e for e in site if e.get("u")}
+    from model import bucket, when
+    out = []
+    for url in urls:
+        try:
+            with urllib.request.urlopen(url, timeout=40) as r:
+                items = json.load(r).get("events", [])
+        except Exception as x:  # noqa: BLE001
+            print("  calendar picks: couldn't read a calendar", str(x)[:80]); continue
+        for c in items:
+            known = by_slug.get(slug(c.get("url")))
+            if known:
+                out.append(dict(known, r=0)); continue
+            text = f" {c.get('title','')} {c.get('about','')} ".lower()
+            hits = sum(1 for w in strong if re.search(r"\b" + re.escape(w) + r"\b", text))
+            if hits == 0 and sum(1 for w in medium if re.search(r"\b" + re.escape(w) + r"\b", text)) < 2:
+                continue   # on her calendar but not health tech (e.g. a general AI or startup event)
+            loc = c.get("location", "")
+            metro = bucket({"online": not loc or "zoom" in loc.lower() or "online" in loc.lower(),
+                            "city": loc, "address": loc, "country": "US"}, cfg)
+            if not metro:
+                continue
+            about = c.get("about", "")
+            about = re.sub(r"^.*?(?:About the Event|United States)", "", about, count=1, flags=re.S) if re.search(r"About the Event|United States", about) else about
+            about = re.sub(r"^\s*Get up-to-date information at:\s*", "", about)
+            about = re.sub(r"^\s*Address:\s*\n[^\n]*\n", "", about)
+            about = re.sub(r"\s+", " ", about).strip()
+            out.append({"t": c["title"][:200], "s": c["start"], "e": c.get("end", ""), "w": when(c["start"], c.get("end", "")),
+                        "m": metro, "v": "" if metro == "Virtual" else loc, "p": "", "y": about[:400], "u": c["url"], "r": 0})
+    print(f"  calendar picks: {len(out)}")
+    return out
+
+
 def main():
     tpl = open("site/template.html", encoding="utf-8").read()
     m = re.search(r"const LIGHT=(\{.*?\});", tpl)
     on_ring = set(json.loads(m.group(1))) | {"Virtual"} if m else None
 
-    curated = json.load(open("data/curated.json")) + approved_submissions()
+    cal = calendar_picks()
+    curated = json.load(open("data/curated.json")) + approved_submissions() + cal
     scraped = json.load(open("data/model/events.json"))
     # Only publish scraped events the AI has checked (name -> description -> people). Keyword-only
     # matches stay in the CSVs for review but never reach the public site.
@@ -75,6 +127,9 @@ def main():
         picks = json.load(open("data/picks.json"))
     except Exception:
         picks = {}
+    for e in cal:   # events from her calendar are her picks
+        eid = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", e["t"].lower())[:40] + "-" + e["s"][:10])
+        picks.setdefault(eid, {"at": dt.date.today().isoformat(), "from": "calendar"})
     out = out.replace("__PICKS__", json.dumps(picks))
     try:
         submit_url = json.load(open("config.json")).get("submit_url", "")
