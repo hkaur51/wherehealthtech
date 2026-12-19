@@ -100,8 +100,15 @@ def main():
     m = re.search(r"const LIGHT=(\{.*?\});", tpl)
     on_ring = set(json.loads(m.group(1))) | {"Virtual"} if m else None
 
-    cal = calendar_picks()
-    curated = json.load(open("data/curated.json")) + approved_submissions() + cal
+    try:
+        cal = calendar_picks()
+    except Exception as x:  # never let the calendar stop the site from publishing
+        print("  calendar picks: skipped", str(x)[:100]); cal = []
+    try:
+        approved = approved_submissions()
+    except Exception as x:  # noqa: BLE001
+        print("  approved submissions: skipped", str(x)[:100]); approved = []
+    curated = json.load(open("data/curated.json")) + approved + cal
     scraped = json.load(open("data/model/events.json"))
     # Only publish scraped events the AI has checked (name -> description -> people). Keyword-only
     # matches stay in the CSVs for review but never reach the public site.
