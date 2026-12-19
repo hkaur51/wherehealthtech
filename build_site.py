@@ -47,8 +47,7 @@ def approved_submissions():
 def calendar_picks():
     """Health tech events from Simrat's own Google Calendar become her picks.
     CALENDAR_URLS (private GitHub secret) = the read-only calendar script(s). Only RSVP invites
-    with an event link reach us; here we keep the ones that are health tech: already on the site
-    (the AI judged them) or clearly health tech by their own description."""
+    with an event link reach us, and every one of them becomes a pick (her choice, Dec 18)."""
     import os, urllib.request
     urls = [u for u in re.split(r"[\s,]+", os.getenv("CALENDAR_URLS", "")) if u]
     if not urls:
@@ -75,10 +74,7 @@ def calendar_picks():
             known = by_slug.get(slug(c.get("url")))
             if known:
                 out.append(dict(known, r=0)); continue
-            text = f" {c.get('title','')} {c.get('about','')} ".lower()
-            hits = sum(1 for w in strong if re.search(r"\b" + re.escape(w) + r"\b", text))
-            if hits == 0 and sum(1 for w in medium if re.search(r"\b" + re.escape(w) + r"\b", text)) < 2:
-                continue   # on her calendar but not health tech (e.g. a general AI or startup event)
+            # Simrat's choice (Dec 18): every event she RSVP'd to becomes a pick, health tech or not.
             loc = c.get("location", "")
             metro = bucket({"online": not loc or "zoom" in loc.lower() or "online" in loc.lower(),
                             "city": loc, "address": loc, "country": "US"}, cfg)
