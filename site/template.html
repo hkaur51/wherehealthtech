@@ -1173,7 +1173,7 @@ let curList=[],listWhen="all";
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
   pl.hidden=false;sf.hidden=true;
-  const Ls=by[c];if(!Ls)return;curCity=c;
+  const Ls=by[c];if(!Ls)return;curCity=c;track("city",c);
   const virt=c==="Virtual",P=pastBy[c]||[];curList=[...Ls,...P];
   if(!keep)listWhen="all";
   const wkEnd=new Date(now.getFullYear(),now.getMonth(),now.getDate()+8),nWeek=Ls.filter(e=>start(e)<wkEnd).length;
@@ -1189,7 +1189,12 @@ function open(c,keep){hideHint();
   if(location.hash!=="#"+slug(c))history.pushState(null,"","#"+slug(c));
   document.getElementById("close").focus({preventScroll:true});
 }
-function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDetail=id;const virt=curCity==="Virtual";
+/* visit counter: logs page / city / event views to Simrat's sheet (no names, no IP). Once per thing per visit. */
+const SEEN=new Set();
+function track(kind,what){try{if(!SUBMIT_URL||!document.body.classList.contains("nodb"))return;const k=kind+":"+(what||"");if(SEEN.has(k))return;SEEN.add(k);
+  fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},
+    body:JSON.stringify({kind:"visit",view:kind,what:String(what||"").slice(0,120),ref:(document.referrer.match(/^https?:\/\/([^\/]+)/)||[])[1]||"",phone:innerWidth<700})}).catch(()=>{})}catch(x){}}
+function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDetail=id;track("event",e.t);const virt=curCity==="Virtual";
   pl.dataset.st=pl.scrollTop;pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+detailHTML(e,virt);pl.scrollTop=0;pl.querySelector(".back2").focus({preventScroll:true})}
 pl.addEventListener("click",ev=>{
   if(ev.target.closest("[data-back]")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}
@@ -1281,7 +1286,7 @@ function renderPicks(){
   document.getElementById("plist").innerHTML="";
 }
 const picksEl=document.getElementById("picks");
-function showPicks(){const fg=document.querySelector(".facegif");if(fg&&!fg.src.startsWith("data:"))fg.src=FACES;renderPicks();picksEl.hidden=false;paused=true;picksEl.scrollTop=0}
+function showPicks(){track("picks","");const fg=document.querySelector(".facegif");if(fg&&!fg.src.startsWith("data:"))fg.src=FACES;renderPicks();picksEl.hidden=false;paused=true;picksEl.scrollTop=0}
 function hidePicks(){picksEl.hidden=true;if(!panel.classList.contains("open"))paused=false}
 /* star buttons inside city lists */
 pl.addEventListener("click",async ev=>{const b=ev.target.closest(".pk");if(!b||!db)return;const id=b.dataset.id;try{if(picks[id]){await db.doc("picks/"+id).delete()}else{await db.doc("picks/"+id).set({at:new Date().toString()})}}catch(e){b.textContent="Couldn't save"}});
@@ -1328,6 +1333,8 @@ async function loadQueue(){
   }catch(e){q.innerHTML=""}
 }
 }
+
+setTimeout(()=>track("home",""),1500);
 </script>
 </body>
 </html>

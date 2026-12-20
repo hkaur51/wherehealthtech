@@ -15,6 +15,13 @@ function doPost(e) {
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   const clip = (s, n) => String(s || "").slice(0, n);
   const ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (d.kind === "visit") {                               // visit counter: no names, no IP
+    let v = ss.getSheetByName("Visits");
+    if (!v) { v = ss.insertSheet("Visits"); v.appendRow(["When", "Page", "City or event", "Came from", "Phone"]); }
+    if (["home", "city", "event", "picks"].indexOf(d.view) < 0) return out({ ok: false });
+    v.appendRow([new Date(), d.view, clip(d.what, 120), clip(d.ref, 80), d.phone ? "yes" : "no"]);
+    return out({ ok: true });
+  }
   if (d.kind === "going") {
     if (!d.id || ROLES.indexOf(d.role) < 0) return out({ ok: false });
     const li = clip(d.linkedin, 300);

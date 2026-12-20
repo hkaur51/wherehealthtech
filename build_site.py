@@ -114,25 +114,40 @@ def main():
     # the "Recently happened" list that people review.
     keep_from = (dt.date.today() - dt.timedelta(days=cfg.get("show_recent_days", 0))).isoformat()
 
-    merged, seen, hidden = [], set(), {}
-    for e in curated + scraped:
-        if e["s"][:10] < keep_from:
-            continue
-        k = norm(e["t"]) + e["s"][:10]
-        if k in seen:
-            continue
-        seen.add(k)
-        merged.append({k2: e.get(k2, "") for k2 in ("t", "s", "e", "w", "m", "v", "p", "y", "u", "r")})
-    merged.sort(key=lambda e: e["s"])
-
-    out = tpl.replace("__EV__", json.dumps(merged, ensure_ascii=False))
+    # Picks are known before merging, so a pick stays on the calendar after its day has passed
+    # (the picks page shows this month and last month; past days are drawn light red).
+    eid = lambda e: re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", e["t"].lower())[:40] + "-" + e["s"][:10])
     try:
         picks = json.load(open("data/picks.json"))
     except Exception:
         picks = {}
     for e in cal:   # events from her calendar are her picks
-        eid = re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", e["t"].lower())[:40] + "-" + e["s"][:10])
-        picks.setdefault(eid, {"at": dt.date.today().isoformat(), "from": "calendar"})
+        picks.setdefault(eid(e), {"at": dt.date.today().isoformat(), "from": "calendar"})
+    t = dt.date.today()
+    month_start = (t.replace(day=1) - dt.timedelta(days=1)).replace(day=1).isoformat()   # first day of last month
+    try:
+        archive = json.load(open("data/picks_events.json"))
+    except Exception:
+        archive = {}
+    row = lambda e: {k2: e.get(k2, "") for k2 in ("t", "s", "e", "w", "m", "v", "p", "y", "u", "r")}
+    for e in curated + scraped:
+        if eid(e) in picks:
+            archive[eid(e)] = row(e)
+    archive = {k: v for k, v in archive.items() if v["s"][:10] >= month_start and k in picks}
+    json.dump(archive, open("data/picks_events.json", "w"), indent=1, ensure_ascii=False)
+
+    merged, seen, hidden = [], set(), {}
+    for e in curated + scraped + list(archive.values()):
+        if e["s"][:10] < keep_from and not (eid(e) in picks and e["s"][:10] >= month_start):
+            continue
+        k = norm(e["t"]) + e["s"][:10]
+        if k in seen:
+            continue
+        seen.add(k)
+        merged.append(row(e))
+    merged.sort(key=lambda e: e["s"])
+
+    out = tpl.replace("__EV__", json.dumps(merged, ensure_ascii=False))
     out = out.replace("__PICKS__", json.dumps(picks))
     try:
         submit_url = json.load(open("config.json")).get("submit_url", "")
