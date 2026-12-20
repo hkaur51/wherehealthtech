@@ -65480,5 +65480,2651 @@
   "fp": "a76941d7227a",
   "triage": "health",
   "researched": []
+ },
+ "luma:evt-0lTOlM3FKJuF4P0": {
+  "fp": "7892c2d178b8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-z5Cy9npWhu04JDE": {
+  "fp": "9b99e0851f52",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-gx5YsrsxG0DbuNn": {
+  "fp": "1627fb73fdf6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-4vxCXevUCXHxGfL": {
+  "fp": "5eff6bbe74a0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-hy2iP13pnRCALG4": {
+  "fp": "926038336d9e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-2tnenqi7Fz95lBO": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-B2eS0zYtxEtJeBr": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DoZezfcfrccG2nQ": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-YfHEKPJCnUjobQr": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-oQ8znkWVbRxNUyS": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-sq30Bf3mUUwtldm": {
+  "fp": "262f5709171f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-1xoY4Q269pXtMoi": {
+  "fp": "6c228b41f151",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-b4f2Bry7LkFaD6B": {
+  "fp": "624084553fa7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-iAt5gMUd3oXgHBC": {
+  "fp": "e3c68d49140a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/digital-wealth-masters-new-york/events/317738308/": {
+  "fp": "e9de14e82a61",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/gitlab-virtual-meetups/events/317706312/": {
+  "fp": "8256162c3baa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/big-data-iot-meet-up/events/317366030/": {
+  "fp": "7667cff83788",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/code-for-boston/events/316591816/": {
+  "fp": "8724181ed406",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/twinheartsmeditations/events/317737071/": {
+  "fp": "3f07234d3882",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/blue-hills-hiking/events/317890772/": {
+  "fp": "bd23f6e74615",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/skybarkers-meetup-com/events/317852617/": {
+  "fp": "39d579b66ad6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/santa-monica-new-tech/events/315457186/": {
+  "fp": "72c4e599b8ce",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/chicago-tech-talk-for-entrepreneurs/events/317702605/": {
+  "fp": "d050b17dc44c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/atlantavegetarians/events/317736891/": {
+  "fp": "2ef128d307fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dmv-pcos-support-group/events/317674562/": {
+  "fp": "8b44da6d69c7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-FDhM71iNNEAXk8R": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8ae71a2afb50",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/counter-culture-labs/events/317739998/": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This regular lab meeting focuses on the review and planning of microbe engineering work for open-source insulin production. The session is organized by Counter Culture Labs, an Oakland community biology lab providing paid membership access, training, events, and open-science projects for biotechnology experiments. It suits researchers, biohackers, and students interested in open-source biotechnology and citizen science applications in medicine.",
+  "evidence": [
+   "Organizer Counter Culture Labs: Oakland 501(c)(3) community biology lab providing paid membership access, training, events, and open-science projects for citizen scientists, biohackers, students, makers, and local community members pursuing biotechnology experiments",
+   "Event topic: review and planning of microbe engineering work on insulin production at Counter Culture Labs, developing open source insulin"
+  ],
+  "fp": "947c7a6eff3b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/atlanta-internet-marketing/events/317899419/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cf7301b92b9c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-2kekbxFLAa0TEIY": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "",
+  "evidence": [
+   "Parallel Transmissions is a live sound and radio environment exploring sonic exchange, embodiment, and collective listening.",
+   "Hosted at Reforesters Laboratory, an experimental adaptogen cafe and hi-fi listening room.",
+   "Artists include sound artists Amanda Gutierrez and Jenn Grossman."
+  ],
+  "fp": "1c6d9068cf11",
+  "triage": "maybe",
+  "researched": [
+   "Reforesters Laboratory",
+   "Amanda Gutierrez",
+   "Jenn Grossman",
+   "Amanda Gutiérrez",
+   "Jenn Grossman"
+  ]
+ },
+ "meetup:https://www.meetup.com/data-science-odsc-los-angeles/events/317671284/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d0a60751091e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/startup-and-business-networking-in-los-angeles/events/316775616/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6b4d09910282",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-oT1ixuQr4OrYLSz": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow enthusiasts over tea, coffee, and baked goods during the JPM2027 week. Meet Solome Tibebu, founder of Behavioral Health Tech, an organization focused on behavioral health innovation. This casual gathering suits founders, investors, and operators building in digital and behavioral health.",
+  "evidence": [
+   "Event description focuses on digital health and behavioral health enthusiasts",
+   "Host Solome Tibebu: founder of Behavioral Health Tech"
+  ],
+  "fp": "500e1f27f556",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-UUi5Vp7Dm0iuVkQ": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with Mark Rehling, founder of Holystic Health, an AI-powered wellness company dedicated to helping people improve stewardship of mind, body, and spirit. Attendees can enjoy a casual coffee and beach walk in Miami while discussing topics like nutrition, fasting, and whole-person health. It suits founders, wellness advocates, and locals interested in AI-driven health and fitness approaches.",
+  "evidence": [
+   "Mark Rehling: founder of Holystic Health, an AI-powered wellness company",
+   "Holystic Health: AI-powered wellness company dedicated to helping people improve stewardship of mind, body, and spirit"
+  ],
+  "fp": "6d191fe49ff0",
+  "triage": "maybe",
+  "researched": [
+   "Mark Rehling",
+   "Mark Rehling"
+  ]
+ },
+ "luma:evt-G9WhFYpPDEtFyBa": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Learn practical strategies to reduce injury risk, improve mobility, and optimize recovery for endurance racing. Led by Dr. Joe Derkits, physical therapist and founder of Premier Kinesiotherapy, which provides physical therapy services to improve movement quality. This workshop suits athletes and fitness enthusiasts preparing for race day who want clinical guidance on injury prevention and physical performance.",
+  "evidence": [
+   "Event: HYROX Race Prep with Dr. Joe",
+   "Speaker Joe Derkits: physical therapist and founder of Premier Kinesiotherapy, which provides PT services to improve movement quality"
+  ],
+  "fp": "1a6bc4159bdd",
+  "triage": "maybe",
+  "researched": [
+   "The Garage Chicago",
+   "Joe Derkits"
+  ]
+ },
+ "eventbrite:2005709292486": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This course provides healthcare professionals with essential training to assess, stabilize, and manage burn patients during the first 24 hours. It suits clinicians and healthcare providers looking to build practical emergency response skills for acute burn care.",
+  "evidence": [
+   "Event topic is Advanced Burn Life Support training for healthcare professionals to manage burn patients."
+  ],
+  "fp": "ccb3c1efbb81",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006629322320": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Discover strategies to attract high-value freelance clients and grow your career specifically within the pharma, biotech, and health tech sectors. You will learn practical methods for positioning your services to secure better projects in these specialized fields. This session suits freelance professionals, consultants, and independent specialists looking to break into or expand their work in life sciences and health technology.",
+  "evidence": [
+   "Event topic explicitly focuses on finding freelance clients in pharma, biotech, and health tech",
+   "Description mentions growing a freelance career in pharma, biotech, and health tech"
+  ],
+  "fp": "81a533cdd58e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005655194678": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn about the nursing program at Roxbury Community College through an in-person information session hosted by the RCC Nursing Department. It suits prospective students interested in pursuing a career in nursing and clinical healthcare. Relevant for exploring educational pathways and program requirements in the field.",
+  "evidence": [
+   "Roxbury Community College In-Person Nursing Information Session",
+   "Designed for the RCC Nursing Department to provide a better understanding of the program"
+  ],
+  "fp": "63b8d32cd6e2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004724684497": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about connecting salon owners to business resources",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned"
+  ],
+  "fp": "a15e9155b5e8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006727137889": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general conversation science without any healthcare, health tech, or life sciences context or participants given in the evidence."
+  ],
+  "fp": "5c5d21d3b8ab",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002214201575": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with health tech startups and investors during an evening of rapid-fire pitches and networking. It suits founders building health solutions, investors looking for early-stage opportunities, and industry experts working in the sector.",
+  "evidence": [
+   "Event name: Houston HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
+  ],
+  "fp": "296d8977c95e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003818457949": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with healthtech startups, investors, and industry experts through rapid-fire pitches and networking conversations. It suits founders, investors, and professionals looking to build relationships within the Chicago health and technology community. The evening provides a focused setting to discover new ventures and discuss developments in medical technology.",
+  "evidence": [
+   "Event name: Chicago HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
+  ],
+  "fp": "8941885f0274",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003819232265": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect directly with healthtech startups, industry experts, and investors during an evening dedicated to rapid-fire pitches and networking. It suits founders, investors, and professionals in the local ecosystem looking to build partnerships and discover new ventures in healthcare technology. The event focuses entirely on networking and pitch opportunities within the healthtech and medtech sectors.",
+  "evidence": [
+   "Event name: San Diego HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities"
+  ],
+  "fp": "e050eb87d1fc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003820219217": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with healthtech startups, investors, and industry experts through rapid-fire pitches and networking conversations. It suits founders, investors, and professionals building or funding technology for healthcare who want to expand their local network in Denver. The evening focuses entirely on healthcare technology and medical innovation opportunities.",
+  "evidence": [
+   "Event name explicitly focuses on HealthTech and MedTech networking and pitching",
+   "Description mentions connecting with HealthTech startups, investors, and industry experts"
+  ],
+  "fp": "2cd52c287313",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003830836975": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with Chicago-based health and medtech startups, entrepreneurs, investors, and industry professionals. Discuss emerging medical innovations and explore potential partnerships in the healthcare sector. Suits founders, investors, and health tech professionals looking to expand their local network.",
+  "evidence": [
+   "Event name: HealthTech, AI & Medical Innovation Networking & Pitch Event Chicago",
+   "Description: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
+  ],
+  "fp": "4d807c27cd99",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003831098758": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with health and medtech startups, investors, entrepreneurs, and professionals in San Diego. Share ideas and build relationships across the local medical innovation community. Suited for founders, investors, and health tech professionals looking to expand their network.",
+  "evidence": [
+   "Event name: HealthTech, AI & Medical Innovation Networking & Pitch Event San Diego",
+   "Description: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
+  ],
+  "fp": "3f95a75b1c36",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003851013323": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local HealthTech founders, medical technology innovators, healthcare entrepreneurs, and investors shaping the future of health. Exchange ideas and discover new projects in a focused networking and pitch setting. Suits founders, investors, and industry professionals working across healthcare and medical technology.",
+  "evidence": [
+   "Event name explicitly focuses on HealthTech and MedTech networking and pitching",
+   "Description targets HealthTech founders, MedTech innovators, healthcare entrepreneurs, and investors"
+  ],
+  "fp": "296d8977c95e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003853008290": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with local founders, innovators, and investors focused on healthcare, healthtech, and medtech at this networking and pitch evening. Share ideas and build relationships with professionals shaping the future of the industry. Suited for healthcare entrepreneurs, startup founders, and investors looking to plug into the regional ecosystem.",
+  "evidence": [
+   "Event name: Denver HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals shaping the future of h"
+  ],
+  "fp": "2cd52c287313",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005768231775": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This gathering connects professionals working across healthcare expertise, technological innovation, and entrepreneurial ambition in San Diego. It suits healthcare founders, technology builders, and investors looking to meet peers in the local health and tech ecosystem.",
+  "evidence": [
+   "Event name: San Diego Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition"
+  ],
+  "fp": "6a3dbb00cc8d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005769183622": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals working at the intersection of healthcare expertise, technological innovation, and entrepreneurial ambition. It suits local founders, healthcare practitioners, and technologists looking to build relationships in the regional sector. The gathering directly focuses on networking across healthcare and technology fields.",
+  "evidence": [
+   "Event name: Atlanta Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition"
+  ],
+  "fp": "3e06c96a910e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005769941890": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals bridging healthcare expertise, technological innovation, and entrepreneurial ambition. This gathering suits founders, clinicians, and technologists looking to build local connections in the health and tech sectors. It is relevant for anyone working at the intersection of healthcare delivery and business innovation.",
+  "evidence": [
+   "Event name: Denver Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition"
+  ],
+  "fp": "3e05fadb787c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005769984016": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This gathering connects healthcare expertise, technological innovation, and entrepreneurial ambition in Houston. It suits healthcare professionals, founders, and technologists looking to build local connections across the health and tech sectors. The event is relevant because its core focus is bridging clinical knowledge and tech innovation.",
+  "evidence": [
+   "Event name: Houston Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition"
+  ],
+  "fp": "b80d08bacca3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005770555726": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.85,
+  "why_go": "Connect with professionals working at the intersection of healthcare, technology, and business in the Miami area. Discuss how digital tools and innovative business models are shaping the future of care delivery. Suits local founders, clinicians, and technology builders looking to expand their professional network.",
+  "evidence": [
+   "Event name: Miami Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition"
+  ],
+  "fp": "12f20b737b8d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005770622927": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This gathering connects professionals working at the intersection of healthcare expertise, technology, and entrepreneurship. It suits founders, investors, and technologists looking to build connections across the New York City healthcare and tech sectors. It is relevant because it directly targets the intersection of healthcare and technological innovation.",
+  "evidence": [
+   "Event title: NYC Healthcare, Technology & Business Networking Event",
+   "Event description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition."
+  ],
+  "fp": "75fb1ef9df15",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772313985": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local founders, healthcare entrepreneurs, and industry professionals shaping the future of medical technology and digital health. It suits startup founders, investors, and healthcare operators looking to expand their local network in the sector. The event centers explicitly on healthtech and medtech innovation.",
+  "evidence": [
+   "Event name: Chicago HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals shaping the future of h"
+  ],
+  "fp": "8941885f0274",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772466441": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local founders, healthcare entrepreneurs, and investors shaping the future of medicine and medical technology. Share ideas, find potential collaborators, and hear pitches from early-stage innovators in the space. Suits founders, investors, and healthcare professionals building or funding new ventures.",
+  "evidence": [
+   "Event title: Atlanta HealthTech, MedTech Networking & Pitch Event",
+   "Description mentions connecting with HealthTech founders, MedTech innovators, healthcare entrepreneurs, and investors"
+  ],
+  "fp": "4a7e6a3276e0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772473462": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, innovators, and investors building the future of healthtech and medtech in Austin. Share ideas, find potential partners, and discover emerging ventures in the healthcare space. It suits local entrepreneurs, investors, and industry professionals looking to expand their network in healthcare technology.",
+  "evidence": [
+   "Event name: Austin HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals"
+  ],
+  "fp": "6df91f131f75",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772514585": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with healthtech founders, medtech innovators, healthcare entrepreneurs, and industry investors in Los Angeles. Exchange ideas and discuss the technologies shaping the future of healthcare. Suits founders, investors, and professionals building or investing in healthcare and medtech.",
+  "evidence": [
+   "Event title and description focus on HealthTech, MedTech networking, and healthcare entrepreneurs."
+  ],
+  "fp": "3cc44d3606e9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772529630": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with local tech startups, investors, and innovators focused on health and medical technology while practicing your elevator pitch. It suits founders, investors, and innovators looking to build local connections in the Miami health tech and medtech ecosystem.",
+  "evidence": [
+   "Miami HealthTech, MedTech Networking & Pitch Event",
+   "Topic: health tech, medtech networking and pitching"
+  ],
+  "fp": "f413c39992ba",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772540663": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.85,
+  "why_go": "Connect with peers, investors, and innovators building in the healthtech and medtech space, and practice your elevator pitch in front of an engaged audience. It suits founders, early-stage investors, and startup operators in the New York City area looking to expand their local network. The event is directly focused on health and medical technology startups.",
+  "evidence": [
+   "Event name explicitly focuses on NYC HealthTech, MedTech Networking & Pitch Event",
+   "Description targets tech startups, investors, and innovators"
+  ],
+  "fp": "a5fab6294d9f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772571756": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with local founders, medical technology innovators, healthcare entrepreneurs, and investors shaping the sector. Share ideas, find potential partners, and discuss emerging industry trends in an informal networking and pitch setting. It suits healthcare founders, investors, and industry professionals looking to expand their local network.",
+  "evidence": [
+   "Event name: San Diego HealthTech, MedTech Networking & Pitch Event",
+   "Description: Connect with HealthTech founders, MedTech innovators, healthcare entrepreneurs, investors and industry professionals"
+  ],
+  "fp": "e050eb87d1fc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005772705155": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with health tech founders, medtech innovators, and healthcare entrepreneurs shaping the industry. Discuss new ventures and investment opportunities with industry professionals in the San Francisco Bay Area. Suits founders, investors, and healthcare professionals looking to expand their network in the sector.",
+  "evidence": [
+   "Event name: SF HealthTech, MedTech Networking & Pitch Event",
+   "Description mentions connecting with HealthTech founders, MedTech innovators, healthcare entrepreneurs, and investors"
+  ],
+  "fp": "19289ff9a165",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005773422300": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with peers, technologists, and investors focused on the next generation of healthcare innovation in Chicago. It offers a practical setting to discuss emerging trends and share industry perspectives. This suits healthcare professionals, startup founders, and investors looking to expand their local network in health and technology.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event Chicago",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "5cb8e9ad7de2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005774144460": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with peers, founders, and investors focused on the next generation of healthcare and technology innovation. This gathering brings together professionals from across the sector to share ideas and build relationships. It suits healthcare entrepreneurs, technologists, and investors looking to expand their local network in Atlanta.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event Atlanta",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare"
+  ],
+  "fp": "b72c05197eae",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005774312964": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, founders, and investors focused on healthcare and technology innovation. Pitch your ideas or discover what others are building to shape the next generation of care. This gathering suits healthcare professionals, startup founders, and investors looking to expand their local network in health technology.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event Austin",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "cc9776c9d9cf",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005775494498": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with local professionals, entrepreneurs, and investors focused on healthcare and technology innovation. Pitch your ideas or discover new ventures shaping the industry's future in Denver. This gathering suits healthcare founders, clinicians, and investors looking to meet peers in the local health and technology ecosystem.",
+  "evidence": [
+   "Event topic: Healthcare Industry Networking & Pitch Event Denver",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare"
+  ],
+  "fp": "a6db6dc34b04",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005775682059": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with healthcare professionals, technology innovators, entrepreneurs, and investors who are shaping the next generation of healthcare. Pitch ideas and build local professional relationships in the Houston area. This event suits founders, investors, and healthcare innovators looking to expand their local network in the health sector.",
+  "evidence": [
+   "Event topic explicitly focused on connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping healthcare",
+   "Event name: Healthcare Industry Networking & Pitch Event Houston"
+  ],
+  "fp": "c7ff638bd487",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005775736221": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with peers, founders, and investors shaping the next generation of healthcare technology and innovation. Pitch your ideas or discover new ventures in the Los Angeles area. Suits healthcare professionals, technology innovators, entrepreneurs, and investors looking to expand their network.",
+  "evidence": [
+   "Event title: Healthcare Industry Networking & Pitch Event Los Angeles",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "c327b787f45e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005775893692": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, founders, and investors working to shape the next generation of healthcare and related technology. It offers a direct channel to discuss innovations and network locally in Miami. This gathering suits healthcare professionals, startup founders, and investors looking for regional collaborators.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event Miami",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "05a66e9cf995",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005778410219": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, founders, and investors focused on the next generation of healthcare and technology innovation in New York City. Suit healthcare professionals, technology innovators, entrepreneurs, and investors looking to expand their network and discover new opportunities in the space. This gathering brings together those shaping the industry.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event NYC",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "9be9731a4ffd",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005778548633": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, founders, and investors shaping the next generation of healthcare technology and services. Pitch your ideas or discover new solutions in the local ecosystem. Suits healthcare professionals, entrepreneurs, technology innovators, and investors looking to expand their network.",
+  "evidence": [
+   "Event name: Healthcare Industry Networking & Pitch Event San Diego",
+   "Description: Connecting healthcare professionals, technology innovators, entrepreneurs and investors shaping the next generation of healthcare."
+  ],
+  "fp": "6c40935b2394",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005863834726": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts for live pitches and networking focused on medtech, healthtech, healthcare, biotech, and pharma. This gathering suits founders, investors, and professionals looking to build connections across the life sciences and healthcare sectors.",
+  "evidence": [
+   "Event name: Atlanta MedTech, HealthTech & Healthcare Industry Networking",
+   "Description mentions biotech and pharma live pitches and networking"
+  ],
+  "fp": "2a38c103b507",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005863850774": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with peers across the healthcare, health tech, biotech, and pharma sectors during live pitches and open networking. It provides a direct channel to meet local founders, investors, and industry experts in a single evening. This gathering suits founders, investors, and researchers looking to expand their local network in the health and life sciences space.",
+  "evidence": [
+   "Event name: Austin MedTech, HealthTech & Healthcare Industry Networking",
+   "Description: Connect with founders, investors & experts in BioTech and Pharma for live pitches and meaningful networking"
+  ],
+  "fp": "29483c1752fc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864003230": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts through rapid-fire pitches and networking conversations focused specifically on the local medical technology and health tech sector. It suits founders, investors, and professionals looking to build connections within the Los Angeles healthcare and health tech ecosystem.",
+  "evidence": [
+   "Event name: LA MedTech, HealthTech & Healthcare Industry Networking",
+   "Description mentions connecting with HealthTech startups, investors, and industry experts"
+  ],
+  "fp": "0d95a0cb66a0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864050371": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with healthtech startups, industry experts, and investors during an evening of rapid-fire pitches and networking. It suits founders, investors, and professionals looking to build local connections in the Miami health technology and healthcare sectors. The event is relevant because its core focus is networking specifically within the healthtech, medtech, and healthcare industries.",
+  "evidence": [
+   "Event name: Miami MedTech, HealthTech & Healthcare Industry Networking",
+   "Description: Connect with HealthTech startups, investors, and industry experts for an evening of rapid-fire pitches, conversations and opportunities."
+  ],
+  "fp": "237c2c6edb63",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864067422": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts through rapid-fire pitches and networking focused on the health tech and medical technology sectors. It suits founders, investors, and professionals looking to build connections across the New York healthcare and technology ecosystem.",
+  "evidence": [
+   "Event name: NYC MedTech, HealthTech & Healthcare Industry Networking",
+   "Description mentions connecting with HealthTech startups, investors, and industry experts for pitches and conversations"
+  ],
+  "fp": "d579ec456ec9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864072437": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and professionals working across health, medicine, and technology in the Los Angeles area. It suits entrepreneurs, investors, and industry professionals looking to expand their local network in medical innovation and health tech.",
+  "evidence": [
+   "Event name and description focus on HealthTech, AI & Medical Innovation Networking LA, featuring Health and MedTech startups, investors, entrepreneurs, and professionals"
+  ],
+  "fp": "07aa8637536a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864213860": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and professionals working across health and medical technology during an evening dedicated to networking. Discuss emerging trends in medical innovation and build local industry connections. This suits founders, investors, and health tech professionals looking to expand their local network in Denver.",
+  "evidence": [
+   "Event name: HealthTech, AI & Medical Innovation Networking Denver",
+   "Description: MedTech Connect: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals"
+  ],
+  "rip": {},
+  "fp": "a65e29d73c19",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864342244": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and industry experts through rapid-fire pitches and networking. Suits healthtech founders, startup investors, and healthcare professionals looking to meet peers in the San Francisco Bay Area.",
+  "evidence": [
+   "Event focused on SF MedTech, HealthTech & Healthcare Industry Networking",
+   "Connect with HealthTech startups, investors, and industry experts"
+  ],
+  "fp": "5d8e2f59ead8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864344250": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and professionals working across health and medical technology in the Houston area. Discuss emerging medical innovations and build your local network in a casual setting. Suits entrepreneurs, startup founders, investors, and health tech professionals looking to meet peers.",
+  "evidence": [
+   "Event description: 'Houston HealthTech Connect: a night of networking with Health and MedTech startups, investors, entrepreneurs, and professionals'",
+   "Event name: 'HealthTech, AI & Medical Innovation Networking Houston'"
+  ],
+  "fp": "037b8b5bed0b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864713354": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders, investors, and professionals working across health, medical technology, and AI in the Miami area. Share ideas and build relationships within the local healthcare innovation community. Suits startup founders, investors, and industry professionals looking to expand their network in health and medtech.",
+  "evidence": [
+   "Event focused on Health and MedTech startups, investors, entrepreneurs, and professionals",
+   "Title: HealthTech, AI & Medical Innovation Networking Miami"
+  ],
+  "fp": "d73163e0cccc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864761498": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with health and MedTech startups, investors, entrepreneurs, and professionals during an evening of networking in New York City. This gathering suits founders, investors, and professionals building businesses or careers in medical innovation and health technology. It provides a direct channel to meet peers working specifically at the intersection of healthcare and technology.",
+  "evidence": [
+   "Event name includes 'HealthTech, AI & Medical Innovation Networking NYC'",
+   "Description mentions 'Health and MedTech startups, investors, entrepreneurs, and professionals'"
+  ],
+  "fp": "f0c71f693416",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005864840735": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect directly with peers, founders, and investors working across health and medtech startups in the San Francisco Bay Area. Share ideas, build partnerships, and discuss current developments in medical innovation over an evening of networking. It suits founders, investors, entrepreneurs, and professionals in health and medical technology looking to expand their local network.",
+  "evidence": [
+   "Event topic focuses on Health and MedTech startups, investors, entrepreneurs, and professionals",
+   "Event name: HealthTech, AI & Medical Innovation Networking SF"
+  ],
+  "fp": "ecda2703dace",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007127188451": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This training covers the BRIDGES program, which focuses on building the recovery of individual dreams and goals through education and support, including a session on ethics. It suits healthcare providers, mental health facilitators, and support specialists looking to implement structured recovery education in their practice. The event is relevant because it directly addresses behavioral health recovery and support methodologies.",
+  "evidence": [
+   "Event name and description: BRIDGES Building Recovery of Individual Dreams and Goals through Education and Support Including 1 hour of Ethics"
+  ],
+  "fp": "93dc1d0668b5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006910236542": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "Gain practical skills to recognize emotional distress, respond with empathy, and promote well-being in professional settings. This interactive session helps attendees build a foundational understanding of mental health support strategies. It suits professionals, managers, and team leaders looking to foster a healthier workplace environment.",
+  "evidence": [
+   "Event focuses on mental health awareness, recognizing distress, and workplace well-being"
+  ],
+  "fp": "89bd31cb2c7b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1990093513270": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This virtual course explores the practical uses, professional considerations, and medicolegal risks of artificial intelligence in hospital medicine. It suits hospital clinicians and healthcare professionals looking to safely navigate AI tools in clinical practice. The event is directly relevant for understanding how AI impacts day-to-day medical decision-making and liability.",
+  "evidence": [
+   "Event topic: AI for hospital doctors - balancing risks and opportunities",
+   "Description: explore the practical experience of AI and the professional and medicolegal risks and opportunities"
+  ],
+  "fp": "0839cc947784",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005461482279": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description only says 'Sam Stone' with no organizational affiliation or healthcare/health tech context provided."
+  ],
+  "fp": "6d7277bb19fd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006732616275": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about rocks and minerals exploration with no healthcare, health tech, or life sciences connection."
+  ],
+  "fp": "889d602bee44",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006515972287": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Discover how clinical notes and genomic data combine to create research-ready evidence from massive datasets. This session suits clinical researchers, data scientists, and health tech professionals looking to bridge clinical narratives with genetic insights. The discussion focuses on unlocking patient stories hidden within millions of notes.",
+  "evidence": [
+   "Event topic covers clinical notes and genomics",
+   "Focus on unlocking 1.75 billion notes through genomics"
+  ],
+  "fp": "bc5e5000f2a0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1995072118412": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Liverpool Life Sciences UTC and The Studio Sixth Form Virtual Q&A provides prospective students and families an opportunity to learn about studying at the sixth form. It suits students and parents interested in educational pathways in life sciences and technical studies. The event is relevant due to its direct focus on life sciences education for young learners.",
+  "evidence": [
+   "Liverpool Life Sciences UTC and The Studio Sixth Form Virtual Q&A",
+   "Virtual Q&A Event about studying in Sixth Form"
+  ],
+  "fp": "78d66e00aa43",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004499621327": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "54609ceac01b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004794707939": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "80283325c200",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006418531840": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "Explore the history, evolution, and decision-making processes of the FDA and how its regulatory authority shapes the medications we use. It suits professionals, founders, and researchers in life sciences and pharmaceuticals looking to understand the regulatory landscape behind products they bring to market. This session offers a clear look at the agency overseeing food, drugs, and medical products.",
+  "evidence": [
+   "Event topic covers the FDA, medications, and the agency behind what people eat and take"
+  ],
+  "fp": "15957aaa4946",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002235925552": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1b37c5a35530",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004820508108": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5d3b64afafb8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004820516132": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cc88f67f5cd1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005126462225": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Learn how new treatments are transforming the way people manage type 1 diabetes (T1D). This virtual gathering suits clinicians, researchers, and individuals interested in the latest advancements in diabetes management technology. It offers a clear look at emerging tools and therapeutic approaches in the field.",
+  "evidence": [
+   "Event topic: how new treatments are transforming the way people manage type 1 diabetes (T1D)",
+   "Event name: Breakthrough T1D Discovery Event: T1D Technology"
+  ],
+  "fp": "956c7bb10484",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005911144230": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cd60306fdba2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005912530376": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1f088197de58",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006060792833": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals, entrepreneurs, and businesses driving the health and wellness economy in Atlanta. It suits founders, practitioners, and service providers looking to expand their local network in health and wellness. The gathering focuses specifically on business connections within the health and wellness sector.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event Atlanta",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy."
+  ],
+  "fp": "04ed112409ca",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006060837968": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general health and wellness networking event with no specific details, speakers, or evidence connecting it to healthcare, health tech, or life sciences."
+  ],
+  "fp": "b95830a47253",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006060885109": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals, entrepreneurs, and innovative businesses driving the health and wellness economy in Chicago. It suits local founders, clinicians, and health industry practitioners looking to build their regional network. The evening offers a straightforward setting to meet others working across the health and wellness space.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event Chicago",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy"
+  ],
+  "fp": "c5ad90a4419a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006060946292": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals, entrepreneurs, and innovative businesses driving the health and wellness economy. This gathering suits founders, business leaders, and practitioners working within the health and wellness sectors who want to expand their local network. It is relevant because it focuses specifically on the economic and business drivers of health and wellness.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event Denver",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy."
+  ],
+  "fp": "555453623341",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006061092730": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals, entrepreneurs, and innovative businesses driving the health and wellness economy in Los Angeles. This gathering suits local founders, clinicians, and practitioners looking to build partnerships in the wellness sector. It is relevant for expanding local networks within health-focused commercial enterprises.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event LA",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy."
+  ],
+  "fp": "96cf6664679d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006061367552": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with local professionals and entrepreneurs driving the health and wellness economy in San Diego. It suits founders, practitioners, and business builders looking to expand their network in the health sector. This event is relevant because its primary topic focuses directly on the health and wellness industry and its economy.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event San Diego",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy."
+  ],
+  "fp": "0eb7927e1465",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006450018016": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a59875e7446a",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-lAo7EXZBchHQuFQ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "This event focuses entirely on aerospace, satellite operations, and space robotics, featuring speakers from Constellation Space and Orbital Robotics. It is best suited for aerospace founders and deep-tech engineers exploring the Seattle startup scene. It is not relevant to healthcare or life sciences.",
+  "evidence": [
+   "Event topic: aerospace builders and Seattle startup space scene",
+   "Panelist Kamran Majid: CEO of Constellation Space",
+   "Panelist Aaron Borger: CEO of Orbital Robotics"
+  ],
+  "fp": "8caf613d5390",
+  "triage": "maybe",
+  "researched": [
+   "Phoebe Weiser",
+   "Kamran Majid",
+   "Aaron Borger",
+   "Patrick Ennis"
+  ]
+ },
+ "eventbrite:2001245970570": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This virtual training teaches participants how to identify, understand, and respond to signs of mental illnesses and substance use disorders. It suits clinicians, health workers, and anyone looking to support mental health in their community. The event directly focuses on mental health education and intervention.",
+  "evidence": [
+   "Event topic: Mental Health First Aid teaches you how to identify, understand and respond to signs of mental illnesses and substance use disorders"
+  ],
+  "fp": "ecc2f015e7ad",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1989905077654": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This expert-led preparation course focuses on clinical oncology case reviews and diagnostic skills to help candidates prepare for the FRCR Part 2 exam. It suits clinical oncology trainees and medical professionals seeking targeted practice for their board and fellowship examinations.",
+  "evidence": [
+   "Event is a Weston Park - FRCR Part 2 - Clinical Oncology Exam Preparation Course",
+   "Focuses on FRCR Prep Course for Part A & 2B, expert-led case reviews, live Slido Q&A, and clinical focus for diagnostic skills"
+  ],
+  "fp": "c3cf473047c8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004216005023": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about workplace mental health and disability equality without any health tech, life sciences, or healthcare industry context or speakers mentioned."
+  ],
+  "fp": "5647d92954f8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004493625393": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect directly with Harris Health, a major healthcare system, to explore procurement opportunities, vendor requirements, and business partnerships. This session suits business owners and suppliers looking to supply goods, services, or technology to a large healthcare provider. It is relevant for vendors and entrepreneurs seeking to break into healthcare supply chains and procurement.",
+  "evidence": [
+   "Harris Health: healthcare system named in the event",
+   "Event topic: procurement opportunities, vendor requirements, and business partnerships with Harris Health"
+  ],
+  "fp": "38f5327e2eee",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007070852950": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2145b2f6904f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005655403302": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Pop in to network, tour the space, and ask questions with the team from Cumberland Heights Cool Springs IOP. It suits local clinicians, mental health professionals, and community members interested in addiction treatment and outpatient services. This gathering is relevant as an opportunity to connect directly with a local intensive outpatient program team.",
+  "evidence": [
+   "Event description mentions Cumberland Heights Cool Springs IOP Team"
+  ],
+  "fp": "491d48349413",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1999088017073": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about word structure, reading, and spelling with no healthcare, health tech, or life sciences context or participants."
+  ],
+  "fp": "2aa60a07a66f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1996236655574": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4903405d091c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005097751350": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6a72f6b8df67",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006420267030": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Explore neuroscience, brain changes, and the science of learning through the lens of neurogenesis. This gathering suits neuroscientists, researchers, and clinicians interested in the biology of brain health. The session offers a clear look at how neuroscience informs behavior change and goal achievement.",
+  "evidence": [
+   "Event topic: Neurogenesis and what neuroscience reveals about learning, behavior change, and brain changes"
+  ],
+  "fp": "4a00c12257b4",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007185773681": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cf2c2594de5e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1991304815307": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on experience with live scanning and phantom practice to master ultrasound-guided intravenous placement techniques. Earn up to 1.5 continuing medical education (CME) credits while refining procedural skills. It suits nurses, physician assistants, and physicians looking to improve clinical efficiency in vascular access.",
+  "evidence": [
+   "Event title: Ultrasound IV Placement CME Workshop",
+   "Description: Hands-on ultrasound-guided IV workshop in NYC for nurses, PAs & physicians. Live scanning, phantom practice, up to 1.5 CME."
+  ],
+  "fp": "723d8f2979b9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006762877788": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Explore how CRISPR is rewriting medicine and the ethical questions around editing human DNA. It suits researchers, clinicians, and founders interested in the future of genetics and biotechnology.",
+  "evidence": [
+   "Event topic: The Science of Gene Editing: Designer Babies & Superhumans, exploring how CRISPR is rewriting medicine and editing human DNA"
+  ],
+  "fp": "ce67df8f743f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002937518034": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "38b741bb6851",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002937527061": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c572bc436e23",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-3rNlbcHoKOqY91q": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0bc61dbbf9e0",
+  "triage": "maybe",
+  "researched": [
+   "Danielle Williams"
+  ]
+ },
+ "eventbrite:1983727100157": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "90655872ae2f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006516807786": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "HITLAB presents digital health experts from various industries and backgrounds to discuss trends in the sector. It suits digital health founders, researchers, and professionals looking to hear diverse perspectives on technology in healthcare. The event is relevant because its core focus is digital health.",
+  "evidence": [
+   "Event name: HITLAB January Symposium 2027",
+   "Description: HITLAB presents an assortment of digital health experts from a range of industries and backgrounds!"
+  ],
+  "fp": "7d74dab0459d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006753287102": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about real estate pricing skills for agents, with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers."
+  ],
+  "fp": "f3f9efbe6fe8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1998816734660": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This online gathering focuses on mental health and wellbeing discussions specifically tailored for professionals operating in Wales. It suits clinicians, researchers, and advocates interested in regional mental healthcare practices and community wellbeing initiatives. It is relevant because its core topic is dedicated to mental health and improving care systems.",
+  "evidence": [
+   "Event name: The Mental Health & Wellbeing Network - Online Event",
+   "Description: The community for professionals who are changing the way Wales thinks, talks, and acts around wellbeing."
+  ],
+  "fp": "dddc7b8ef21f",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-QFya1K8PN0z98Jr": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.6,
+  "why_go": "This gathering tackles critical infrastructure and clean power in New York, touching directly on regional health and equity goals alongside energy and affordability. Participants collaborate in breakout challenges to draft 90-day action plans and 12-month solutions around pressing infrastructure hurdles. It suits utility, government, industry, and community leaders focused on systemic change at the city and regional level.",
+  "evidence": [
+   "Advanced Energy Group (AEG), a competitive stakeholder mobilization platform for leaders and organizations committed to systemic change on climate, health and equity at the city and regional level",
+   "Regarding Critical Infrastructure, to achieve New York's energy, health and prosperity goals"
+  ],
+  "fp": "dc7fc030c939",
+  "triage": "maybe",
+  "researched": [
+   "Advanced Energy Group"
+  ]
+ },
+ "luma:evt-3S5KmezGi47xsrF": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "114695fcb556",
+  "triage": "maybe",
+  "researched": [
+   "KINN",
+   "Nerdstage",
+   "Henry Mitchell"
+  ]
+ },
+ "eventbrite:1989383174628": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6641b12d0d31",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003680049967": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description: THE BEST NETWORKING IN SF!!!",
+   "No healthcare, health tech, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "77e7ecf5e9b2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003680088081": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d13f19e7ca96",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003680201420": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9361bbdb4bbb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003686057937": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech mixer with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or attendees mentioned in the evidence."
+  ],
+  "fp": "29d01ab03d5b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003771155466": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Explore alternative career trajectories and regulatory pathways within a rapidly expanding sector focused on digital health and technology. Suitable for professionals, students, and job seekers aiming to transition into the health tech industry. Provides practical insights into navigating non-obvious career options and compliance landscapes.",
+  "evidence": [
+   "Event title: Breaking into Healthtech and Regulation",
+   "Description: Non-Obvious Career Paths in a Fast-Growing Space"
+  ],
+  "fp": "c9932d34771b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003781895590": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "cc90ee44a27e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004953219050": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event topic is law, real estate, and construction networking.",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "092d4c731204",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006526560958": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f497331d1d7c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006669208621": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Learn about the high school iGEM synthetic biology research team at BUGSS, a community lab for biotechnology. Discover opportunities to get hands-on experience in genetic engineering and synthetic biology research. This session suits students, educators, and aspiring young researchers interested in life sciences and synthetic biology.",
+  "evidence": [
+   "Event topic: iGEM (International Genetically Engineered Machines) synthetic biology research team",
+   "Organizer/host context: BUGSS high school iGEM synthetic biology research team"
+  ],
+  "fp": "be9d0085e061",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-8hWsDVyw1OtwjBQ": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Explore non-invasive, FDA-cleared technology for pelvic floor strengthening and intimate wellness at Advanced Health & Pain Center, which provides health and pain management services. Experience personalized demos and learn how to improve bladder control and pelvic muscle health. This suits patients, clinicians, and individuals interested in health and wellness innovations.",
+  "evidence": [
+   "Event topic: pelvic floor strengthening and intimate wellness using FDA-cleared technology",
+   "Host: Advanced Health & Pain Center"
+  ],
+  "fp": "63fd1604d9a5",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-GPmLaJR0e9sRc4G": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Hear experienced directors and executives discuss how boards are preparing for AI, risk, and resilience heading toward 2027, featuring representation from the American College of Healthcare Executives, JLC Life Sciences, and Castle Biosciences, which provides diagnostic testing. It suits seasoned and emerging board directors, healthcare executives, and founders navigating corporate governance in health and tech.",
+  "evidence": [
+   "American College of Healthcare Executives mentioned as a participant organization",
+   "JLC Life Sciences mentioned as a participant organization",
+   "Castle Biosciences mentioned as a participant organization"
+  ],
+  "fp": "a4a513483239",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-NYWxHVUEiDhsbmH": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Looking to break into life sciences in San Diego? This two-hour evening event is built for job seekers with zero to three years of experience, featuring insights on local hiring trends, application tips from recruiters, and a panel of recent hires sharing what actually worked for them. You also get a curated list of San Diego employers currently hiring for entry-level roles. It suits recent graduates, postdocs transitioning to industry, and career changers looking for their first lab, QC, or research position in biotech.",
+  "evidence": [
+   "Event topic: SD Entry-Level Biotech Night focused on landing a first life science job in San Diego",
+   "Target audience: people with 0 to 3 years of experience, new grads, career changers, postdocs moving to industry",
+   "Organized or presented with SD Bio Radar, a weekly email of entry-level life science jobs in San Diego"
+  ],
+  "fp": "369b1e484b8a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005067620227": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description only mentions general regional hosts (San Diego & Imperial Center of Excellence and the Policy and Innovation Center) with no health, biotech, medical, or life sciences topics, speakers, or sponsors mentioned in the evidence."
+  ],
+  "fp": "96e8cedb678f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005637176786": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9a33f63f755d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005505393619": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Discover various assistive technology tools designed to make everyday life and daily activities easier through an online showcase. It suits individuals, clinicians, and technologists interested in practical tools that support daily functioning and independence. This event is relevant because assistive technology directly intersects with health tech and patient care.",
+  "evidence": [
+   "Event topic: Online Assistive Technology Showcase to explore assistive tech tools for everyday life",
+   "Online format"
+  ],
+  "fp": "1c28356e82d9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005289268182": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c79d15a76edb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006797540465": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about bingo and goats with no healthcare, health tech, tech-for-health, or life sciences topic or participants."
+  ],
+  "fp": "03c37ea35e45",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003405940097": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals working across healthcare, pharma, and related business sectors during this evening networking gathering in Philadelphia. Hosted by Sum of Five, it provides an open setting to exchange ideas and build local industry connections. This suits founders, clinicians, and business leaders in the regional healthcare and life sciences community looking to expand their professional network.",
+  "evidence": [
+   "Event name: Philadelphia Healthcare, Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Established Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "6a76ec4fc686",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003413698302": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6183b9ea026c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005031282540": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with local professionals working across the healthcare and pharmaceutical sectors in Denver. Exchange industry insights, build referral networks, and discuss business opportunities in a casual setting. This gathering suits healthcare practitioners, pharma professionals, and local business leaders looking to expand their regional network.",
+  "evidence": [
+   "Event name: Denver Healthcare, Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "cf52d7163ed0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005031302600": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general networking event for tech and finance with no health, healthtech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "ce9aa9b26400",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005938968453": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This speaker series connects the local community with innovators through presentations highlighting biotech and life science leaders, featuring Synlico. It suits researchers, founders, and professionals interested in regional biotech developments.",
+  "evidence": [
+   "Event title: What's Happening East of 101? A Biotech Speaker Series ft. Synlico",
+   "Description mentions connecting the community with local innovators through presentations highlighting biotech & life science leaders"
+  ],
+  "fp": "db87270257ac",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002140700732": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Get hands-on Botox training and certification designed specifically for physicians, nurses, dentists, and other licensed healthcare professionals. You will learn clinical techniques for botulinum toxin administration directly applicable to patient care. This session suits clinicians and licensed healthcare providers looking to expand their procedural skill set.",
+  "evidence": [
+   "Event is Botox Training and certification for physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "65f46b7cdcf5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002163875047": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on training and certification in administering botulinum toxin for clinical practice. This event suits physicians, nurses, dentists, and other licensed healthcare professionals looking to expand their clinical skill set. It is relevant for those seeking professional development in aesthetic or therapeutic procedures.",
+  "evidence": [
+   "Topic: Botulinum Toxin Training and certification",
+   "Target audience: physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "15cf6b78f2b3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1993070662002": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This conference covers specialized topics in neuro-endocrine and pituitary medicine, brought to you by Pacific Neuroscience Institute. It suits clinicians, researchers, and specialists working in endocrinology and neurology who want to connect with peers and learn about clinical developments. Attending offers focused insights into pituitary and endocrine disorders.",
+  "evidence": [
+   "Event name: 2027 Neuro-Endocrine Pituitary Conference",
+   "9th California Pituitary Conference",
+   "Brought to you by Pacific Neuroscience Institute"
+  ],
+  "fp": "551faaa70c51",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005672230633": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Explore the intersection of traditional Chinese medicine and Jungian psychology to gain new perspectives on treating depression. The session focuses on enhancing clinical practice through these psychological and traditional frameworks. It suits clinicians and mental health practitioners looking to expand their therapeutic approaches.",
+  "evidence": [
+   "Event description: 'Discover how TCM and Jungian psychology can deepen your understanding of depression and enhance your clinical practice.'"
+  ],
+  "fp": "3a4a5566fca5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004361232402": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow dentists, explore career opportunities, and gain practical insights into the transition from dental school to practice. Suited for dental students and early-career dentists looking to build professional connections as they enter the field.",
+  "evidence": [
+   "Event description: 'Connect with dentists, explore career opportunities, and gain practical insights into the transition from dental school to practice.'"
+  ],
+  "fp": "8cc8dd8bbb9a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004409753530": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Attend this Chicago summit for medical research presentations, debates on artificial intelligence, and networking opportunities. It suits students, early-career researchers, and academics interested in medical science and technology. It is relevant for exploring academic research and innovation in healthcare fields.",
+  "evidence": [
+   "Event description: medical research presentations, AI debates, innovation, networking, and research awards"
+  ],
+  "fp": "85867e6242b8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004979361242": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "11407004b2be",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006670413224": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Learn how to genetically engineer yeast with beta-carotene to make golden bread in this hands-on workshop for young participants. It suits students aged 10-14 interested in biotechnology, genetics, and food science.",
+  "evidence": [
+   "Event topic involves genetically engineering yeast with beta-carotene to make golden bread",
+   "Ages 10-14 target audience"
+  ],
+  "fp": "fd56236c8665",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006755055391": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3c95063f5a19",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004435730227": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bb4d2be15e62",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1996647784271": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This annual symposium focuses on otolaryngology, covering specialty medical practices and advancements in ear, nose, and throat care. It suits clinicians, medical professionals, and researchers working within otolaryngology who want to expand their clinical knowledge and connect with peers.",
+  "evidence": [
+   "2027 Vanderbilt Otolaryngology Symposium (48 th Annual Sisson-Ossoff)",
+   "Vanderbilt University Medical Center's 48th annual Otolaryngology Symposium"
+  ],
+  "fp": "68162b920e4a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004745443588": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This virtual event offers evidence-based updates, live scans, and expert discussions focused on advancing expertise in gynaecologic and first-trimester imaging. It suits clinicians and researchers working in obstetrics and ultrasound who want to stay current on clinical standards. It is relevant to healthcare professionals looking to sharpen their diagnostic imaging skills.",
+  "evidence": [
+   "Event topic: 29th Annual Obstetric Ultrasound: Setting the Standard for 2027",
+   "Description: Advancing expertise in gynaecologic and first-trimester imaging through evidence-based updates, live scans, and expert discussion"
+  ],
+  "fp": "21fbe97617ad",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1994954667112": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "50e618cee015",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-KDexh0ioTBJ1BgA": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.6,
+  "why_go": "Gather for coffee and a casual seaside walk in Miami hosted by Mark Rehling, founder of Holystic Health, an AI-powered wellness company dedicated to helping people improve stewardship of mind, body, and spirit. Discuss topics like nutrition, fasting, and personal health journeys in a relaxed setting. It suits local individuals interested in general wellness, lifestyle changes, and community health.",
+  "evidence": [
+   "Event organizer: Holystic Health, an AI-powered wellness company dedicated to helping people improve stewardship of mind, body, and spirit through sustainable health",
+   "Host: Mark Rehling, founder of Holystic Health"
+  ],
+  "fp": "6d191fe49ff0",
+  "triage": "maybe",
+  "researched": [
+   "Mark Rehling",
+   "Mark Rehling"
+  ]
+ },
+ "eventbrite:2005501823942": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general neuroscience of running with no healthcare, health tech, or life sciences industry connection, hosts, or speakers mentioned."
+  ],
+  "fp": "f4375984297d",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-D0J1G1etuEAIvBF": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "This afternoon summit explores how the arts support mental health, wellbeing, and human connection, hosted by soprano Renée Fleming alongside guests including neuroscientist Dr. Charles Limb and storytelling organization The Moth. Attendees will examine questions around whether art heals and how creative works shape emotional well-being. It suits researchers, clinicians, and health advocates interested in the intersection of the arts, neuroscience, and mental health.",
+  "evidence": [
+   "Event topic: how the arts support mental health, wellbeing and human connection",
+   "Guest includes neuroscientist Dr. Charles Limb",
+   "Host: Soprano Renée Fleming"
+  ],
+  "fp": "798b8c9cfbe7",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-JOsIXIQw1aKBzs0": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Hear Thomas M. Hunt, associate professor in the Department of Kinesiology and Health Education at the University of Texas at Austin, discuss how artificial intelligence and digital tools are transforming human physical limits, military training, and strategy. This evening talk suits researchers, students, and technologists interested in human performance, kinesiology, and the intersection of biology and advanced technology. It provides a distinct look at how human-machine integration alters traditional models of the body.",
+  "evidence": [
+   "Thomas M. Hunt, Associate Professor of Kinesiology, University of Texas at Austin",
+   "Department of Kinesiology and Health Education at The University of Texas at Austin"
+  ],
+  "fp": "87fef09dc8fd",
+  "triage": "maybe",
+  "researched": [
+   "Thomas M. Hunt"
+  ]
+ },
+ "eventbrite:2004822747807": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Learn how to build a portfolio and break into medical visualization and science communication through this online program. It suits students, animators, and illustrators looking to apply creative skills to healthcare, medical education, and life sciences research. It is relevant because it focuses directly on creating visual media for the medical and scientific fields.",
+  "evidence": [
+   "Event about medical illustration and animation, science communication, and medical visualization"
+  ],
+  "fp": "705305aebf45",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1996265291224": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fea36810cd0b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006117383096": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general AI and tech networking session with no healthcare, health tech, or life sciences participants, hosts, or topics mentioned in the description."
+  ],
+  "fp": "2153b6ab48fd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006117934746": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "33c9b6dd93a3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006118231634": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Atlanta Tech, AI & Digital Innovation Networking Event with no health, healthtech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "c11d6c8831e2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006119182478": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "16aacd90e149",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006119402135": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general NYC Tech, AI & Digital Innovation Networking Event with no health, healthtech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned in the evidence."
+  ],
+  "fp": "edf3032d0431",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006119548573": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "15a161338e07",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006119633828": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "542110a12cf9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006371163159": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1c660684290d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006375360714": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "15c5e856cbdb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006375574353": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description only mentions general AI, ML, startups, and tech innovators without any healthcare, health tech, or life sciences focus or participants."
+  ],
+  "fp": "2c324710ff04",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006375595416": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f4b4fe40be31",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007070458771": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Learn how oncology sponsors are navigating the FDA's Project Optimus to compare doses in a randomized fashion from dose finding to expansion. This virtual session suits clinical researchers, trial designers, and sponsors in oncology who want to adapt their development strategies to current regulatory expectations.",
+  "evidence": [
+   "Event topic: Optimize Oncology Clinical Trial Design From Dose Finding to Expansion",
+   "Context: FDA's Project Optimus and randomized dose comparison for oncology sponsors"
+  ],
+  "fp": "dc87274e6073",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004215831504": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "89dda2254a2b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-cc4bDZhS0qwVHs4": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Gaby Poler, Principal of HyphaMed, which advises organizations in psychedelic medicine, consciousness research, longevity, neurotech, and mental health, leads this gathering exploring consciousness and connection. You will hear from local experts on how consciousness intersects with their work, alongside an embodied practice led by Paige Britt and themed round-table discussions over lunch. This event suits researchers, founders, and professionals interested in psychedelic medicine, neurotech, and mental health.",
+  "evidence": [
+   "Gaby Poler is the Principal of HyphaMed, where she advises over 35 organizations working in psychedelic medicine, consciousness research, longevity, neurotech, and mental health",
+   "Paige Britt leads a 20-minute embodied practice called Relational Awakening"
+  ],
+  "fp": "f82c713561b2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006622081663": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This live online course spans four Tuesday evenings on Teams in February 2027 and is designed for experienced nurses and midwives. It provides training to become a nurse or midwife expert witness, limited to 15 places. It suits clinical professionals looking to expand their professional scope into legal and expert witness work.",
+  "evidence": [
+   "Event title: Expert Nurse Witness Academy: Become a Nurse or Midwife Expert Witness",
+   "Description: Live online course for experienced nurses and midwives: four Tuesday evenings on Teams, February 2027. 15 places."
+  ],
+  "fp": "5ede2a574ed7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006616223140": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0a9db777ad9d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616261254": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7c2f58d1aee0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616299368": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1887d98a5cf7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616323440": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8db5d0d0c1aa",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616342497": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e59671b935de",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616376599": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and startup networking night with no mention of healthcare, health tech, or life sciences in the description, hosts, or organizers."
+  ],
+  "fp": "9f22167de127",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616409698": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a407d07f5d01",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616654430": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "dcef572394ef",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616675493": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "77b26c9e1023",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616842994": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b03ccea94b82",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616846003": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "afebabd35426",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616855030": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f2a488f490bb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616895150": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4ee164bad7ef",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616911198": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d5a3acb41acb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616924237": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "864bb9daba2b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006616958339": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "869d5ec1ed6f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002954278164": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This conference focuses on child and adolescent mental health, making it a key gathering for clinicians, researchers, and mental health professionals. Attendees can explore current practices and developments in pediatric behavioral health. It suits practitioners and researchers working with children and teens.",
+  "evidence": [
+   "Event title and description explicitly state it is the 'Miami International Child & Adolescent Mental Health Conference', focused on child and adolescent mental health."
+  ],
+  "fp": "ff0e7fe2e04e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006404929154": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain practical skills to recognize warning signs and support adults experiencing mental health challenges. This session is hosted at Friends Hospital. It suits clinicians, researchers, and community members looking to strengthen foundational mental health support.",
+  "evidence": [
+   "Event name: Adult Mental Health First Aid @ Friends Hospital",
+   "Description: Learn the warning signs and how YOU can help!"
+  ],
+  "fp": "19479da1baac",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006492739798": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This online session shares practical advice on preparing a strong application for Accelerate@Babraham. It suits life sciences founders and early-stage entrepreneurs looking to secure incubator support.",
+  "evidence": [
+   "Event name: Top Tips to make a successful application to Accelerate@Babraham",
+   "Description: Get ready to boost your chances of getting into Accelerate@Babraham with our online, we'll share the top tips for a successful application!"
+  ],
+  "fp": "1d957ecf7f49",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003529535775": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "35a58d9af0cc",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887678937": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a0595970ca5a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887689970": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c220694e2bd0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887714042": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1e02e10d34b3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887727081": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about real estate and business networking with no healthcare, health tech, or life sciences connection in the description, hosts, or organizers."
+  ],
+  "fp": "64eca9df325d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887733099": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general multi-vertical business networking gathering with no mentioned healthcare, health tech, tech-for-health, or life sciences focus, hosts, speakers, or attendees."
+  ],
+  "fp": "8792f1df3741",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001887741123": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with seasoned professionals and newcomers working across the healthcare sector in a casual setting at Parlor & Yard in Austin. It suits healthcare practitioners, business professionals, and industry newcomers looking to expand their local network. The evening focuses entirely on building professional relationships within the healthcare space.",
+  "evidence": [
+   "Event title: Healthcare and Business Networking | Elevating Your Potential - Austin",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers"
+  ],
+  "fp": "10d1fca03e0b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001890444208": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about law and business networking with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "54ef45536295",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890463265": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech and business networking meetup with no mention of healthcare, health tech, tech-for-health, or life sciences in the description or organizers."
+  ],
+  "fp": "757440925d45",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890488340": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Strive hosts this evening meetup designed to connect professionals, whether tenured or new to the field, within the healthcare sector. Attendees can exchange ideas, build local connections, and discuss industry trends in a casual setting at Parlay's. It suits healthcare professionals, business operators, and local practitioners looking to expand their network in Chicago. The event is relevant because its primary focus is healthcare networking.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential -Lincoln Park",
+   "Strive welcomes you to Healthcare and Business Networking"
+  ],
+  "fp": "66a9cdca9ca5",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001890583625": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8bb70ee087c4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890592652": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with experienced professionals and newcomers in the healthcare sector during this casual evening meetup in Los Angeles. Exchange ideas and build your local professional network over drinks at State Social House. Suits local healthcare workers, business professionals, and industry newcomers looking to expand their regional connections.",
+  "evidence": [
+   "Event name: Healthcare and Business Networking | Elevating Your Potential - Los Angeles",
+   "Description mentions it is an event for tenured and newcomers in healthcare"
+  ],
+  "fp": "884f846ffaf9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001890596664": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b666d51ecc6c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890599673": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about acting, production and business networking with no mention of healthcare, health tech, tech-for-health, or life sciences."
+  ],
+  "fp": "2f6f6149fa7b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001890609703": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "25c8eef1a6b1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001896561505": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with peers, seasoned professionals, and newcomers during an evening focused on the healthcare and business sectors. Conversations span general industry insights and career growth opportunities within Nashville's medical community. It suits local clinicians, healthcare operators, and professionals seeking regional connections.",
+  "evidence": [
+   "Event title: Healthcare and Business Networking | Elevating Your Potential - Nashville",
+   "Description: Strive welcomes you to Healthcare and Business Networking, an event for tenured and newcomers"
+  ],
+  "fp": "4c6fe778f7f3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001896790189": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1e022624d6e8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001896811252": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e441d5022425",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001896827300": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "33187eb7db8b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001897797201": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about real estate and business networking with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned."
+  ],
+  "fp": "c42abfbf5073",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001899502301": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, or life sciences topics, hosts, speakers, or attendees mentioned in the evidence."
+  ],
+  "fp": "a6e53f6b62e2",
+  "triage": "maybe",
+  "researched": []
  }
 }
