@@ -91,6 +91,35 @@ def calendar_picks():
     return out
 
 
+# Who the site is for: clinicians, tech builders, startup operators and investors (Simrat, Dec 21).
+# A scraped event must be about health AND about tech, startups or investing, judged from its own
+# title, organizer and description (not the AI note). Wellness, fitness, cosmetic/CME courses,
+# job fairs and clinical-only talks stay off. Her picks, hand-added and approved events skip this.
+HEALTH=re.compile(r"\b(health\s?care|health\s?tech|health|medic(al|ine)|clinic(al|ian|ians)?|hospital|patients?|pharma\w*|biotech\w*|medtech|life ?sciences?|biopharma|therapeutics?|drug discovery|diagnostics?|genomics?|longevity|payers?|providers?|physicians?|doctors?|nurses?|dental|digital health|bio)\b",re.I)
+TECH=re.compile(r"\b(ai|artificial intelligence|machine learning|llms?|ai agents?|agentic|tech|technology|healthtech|health tech|medtech|biotech|digital|data|software|startups?|start-ups?|founders?|investors?|investing|investment|venture|vc|funding|funders|angels?|pitch(es|ing)?|innovation|innovators?|hackathon|product|engineers?|engineering|entrepreneurs?|accelerator|incubator|commerciali[sz]\w+|devices?|robotics?|automation|operators?|demo day|deeptech)\b",re.I)
+NOPE=re.compile(r"\b(pilates|yoga|wellness|spa|medspa|botox|botulinum|fillers?|injectables?|cosmetic|aesthetics?|hair.loss|hormone|weight loss|sexual dysfunction|job fair|career fair|recruitment|wine|tasting|energetic|sculpt|meditation|breathwork|sound bath|reiki|grand rounds|cme|certification|training course|course|massage|skincare|fitness|dance|retreat|manifest\w*|egg freezing|support group|book club|movie|morning report)\b",re.I)
+def _ok(t, desc="", org=""):
+    if NOPE.search(t): return False
+    blob=f"{t} {org} {desc[:1500]}"
+    return bool((HEALTH.search(t) or len(HEALTH.findall(blob))>=2) and (TECH.search(t) or len(TECH.findall(blob))>=2))
+
+
+_RAW = None
+def fits_audience(e):
+    global _RAW
+    if _RAW is None:
+        try:
+            from scraper.common import load_jsonl
+            _RAW = {r["url"].split("?")[0]: r for r in load_jsonl("data/raw/latest.jsonl")}
+        except Exception:
+            _RAW = {}
+    r = _RAW.get((e.get("u") or "").split("?")[0])
+    if not r:   # no page text: the title alone must show both
+        return bool(not NOPE.search(e["t"]) and HEALTH.search(e["t"]) and TECH.search(e["t"]))
+    org = (r.get("organizer") or "") + " " + " ".join(h.get("name", "") for h in (r.get("hosts") or []))
+    return _ok(e["t"], r.get("description") or r.get("summary") or "", org)
+
+
 def main():
     tpl = open("site/template.html", encoding="utf-8").read()
     m = re.search(r"const LIGHT=(\{.*?\});", tpl)
@@ -109,6 +138,7 @@ def main():
     # Only publish scraped events the AI has checked (name -> description -> people). Keyword-only
     # matches stay in the CSVs for review but never reach the public site.
     scraped = [e for e in scraped if e.get("ai")]
+    scraped = [e for e in scraped if fits_audience(e)]
     cfg = json.load(open("config.json"))
     # Past events are removed. Set "show_recent_days" in config.json (e.g. 14) to bring back
     # the "Recently happened" list that people review.
