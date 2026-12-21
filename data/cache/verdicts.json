@@ -70348,5 +70348,1095 @@
   "fp": "aae4f206ea12",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-UWPqMDyJpFOfW5E": {
+  "fp": "f57fc69b9423",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BEnIo9XZanIdNuE": {
+  "fp": "48a3350f05a0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-20xkF3jKyGI923G": {
+  "fp": "6385f5f267f4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Q3nKEu3RpObEjYi": {
+  "fp": "b1f324838f44",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-YXBlafOPj3lU87E": {
+  "fp": "10f568e9ac41",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-GRYFjmNE3VjHd3a": {
+  "fp": "aa00dee76b05",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/sf-fun-and-active-seniors-over-50/events/317914369/": {
+  "fp": "1a488a403789",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/social-rising-oc/events/317913409/": {
+  "fp": "ad7a2091ac79",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/social-rising-chicago/events/317913425/": {
+  "fp": "ad7a2091ac79",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-KCC1EBuo7x268KO": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is a studio opening and founding member drop party for an athletic training space in Austin. It suits local fitness enthusiasts looking for a new gym and community. It is not relevant for health tech or life sciences professionals.",
+  "evidence": [
+   "Event is a studio opening for ISI Austin, a training space.",
+   "Features a studio walk-through, photo moment, swag bag, and training coaches."
+  ],
+  "fp": "e15eb8c4bfe2",
+  "triage": "maybe",
+  "researched": [
+   "Nickie Patel",
+   "Nickie Patel"
+  ]
+ },
+ "luma:evt-Z2ITSy7Vv7kvEsb": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "98888107fe6a",
+  "triage": "maybe",
+  "researched": [
+   "9Zero",
+   "Ian Vensel",
+   "Laura Knaub",
+   "Dr. Mani Vadari"
+  ]
+ },
+ "luma:evt-NFqrqUEWjswCnCN": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is a general AI coworking meetup focused on software building and startup execution rather than health tech, life sciences, or healthcare. The hosts and organizers do not have confirmed backgrounds or projects in health or biotech based on the available evidence. It suits general software developers and tech founders working with AI tools.",
+  "evidence": [
+   "Event topic is general AI coworking and building",
+   "Hosts Leonzo Vargas and Brian Carson have no verified health-tech or biotech affiliation in the evidence"
+  ],
+  "fp": "913e93bb27e3",
+  "triage": "maybe",
+  "researched": [
+   "Leonzo Vargas",
+   "Brian \"Berg\" Carson",
+   "Leonzo Vargas",
+   "Brian \"Berg\" Carson"
+  ]
+ },
+ "luma:evt-ynsJl2jQmEbZKTv": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3e1e0f31b78a",
+  "triage": "maybe",
+  "researched": [
+   "Austin Schwartz",
+   "Devon Papandrew",
+   "Phillip Weicker"
+  ]
+ },
+ "luma:evt-EUUB5MvBXbrqO0I": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Hear industry leaders discuss how biotech, pharma, and medtech teams evaluate and adopt AI to solve regulatory documentation bottlenecks. The panel features John Walters, CEO and co-founder of Sanai, which offers an AI-driven quality management platform for pharmaceutical and biotech industries; Magic Madrigal, CTO and co-founder of Sanai; Rich Ramko, strategic advisor at Sanai and former EY Life Sciences partner; and Kevin Saem, Ph.D., vice president of strategic enterprise transformation at RQM+, a MedTech contract research organisation providing regulatory, quality, clinical trial, laboratory and reimbursement services. It suits life sciences executives, regulatory and clinical leaders, and tech-bio investors looking to understand AI adoption, scaling challenges, and measurable ROI in healthcare and therapeutics.",
+  "evidence": [
+   "Sanai offers an AI-driven quality management platform designed for the pharmaceutical and biotech industries",
+   "RQM+ is a MedTech contract research organisation providing regulatory, quality, clinical, laboratory and reimbursement services",
+   "John Walters: CEO and Co-founder, Sanai",
+   "Magic Madrigal: Chief Technology Officer (CTO) and Co-founder, Sanai",
+   "Rich Ramko: Strategic Advisor, Sanai; former EY Life Sciences Partner",
+   "Kevin Saem, Ph.D.: Vice President, Strategic Enterprise Transformation, RQM+"
+  ],
+  "fp": "6c92cfffbaf6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-zkdHVihZ0RYAf3Q": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Get private, one-on-one guidance on gut health, hormone balance, and daily performance from Dr. Emily Wolbers, founder of QC Natural Health and The Pattern Lab™, which provides women's metabolic and hormone resources. Hosted at The KINN, a membership network, accelerator, and collaborative workspace for conscious entrepreneurs in Venice, CA, this session suits founders, leaders, and professionals wanting to optimize their health and energy without burning out.",
+  "evidence": [
+   "Dr. Emily Wolbers: founder of QC Natural Health and The Pattern Lab™",
+   "QC Natural Health / The Pattern Lab™: women's metabolic and hormone resources",
+   "The KINN: a membership network, accelerator, and collaborative workspace for conscious entrepreneurs based in Venice, CA"
+  ],
+  "fp": "ab8d9fe05e5c",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-xi0NDo8dtPBSM61": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Connect with researchers, developers, and founders over coffee to tinker with AI for scientific research and precision medicine. The gathering is hosted by Stanley Bishop, a researcher affiliated with Research to the People, an educational organization that connects cancer and rare disease patients with scientists at the forefront of personalized medicine. It suits scientists, founders, and developers interested in applying machine learning to genomics, drug discovery, and rare genetic illnesses.",
+  "evidence": [
+   "Event host/featured scientist Stanley Bishop: affiliated with Research to the People, an educational organization that connects cancer and rare disease patients with scientists at the forefront of personalized medicine",
+   "Stanley Bishop focuses on scientific foundation models, open-source drug discovery tools with DeepChem, and precision oncology"
+  ],
+  "fp": "eabb66039de9",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-CZulZyRgOdnUoqB": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.1,
+  "why_go": "This event focuses on energy infrastructure, deep tech, and AI transition with speakers from the Webber Energy Group at UT Austin and Ennoflow, which builds distributed AI and energy infrastructure. It is aimed at founders, investors, and academics working in energy and deep tech. It is not relevant for healthcare, health tech, or life sciences professionals.",
+  "evidence": [
+   "Event title: Meridian January: AI to Evolve our Energy",
+   "Ignacio Juarez, CEO and Founder at Ennoflow, which builds distributed AI and energy infrastructure",
+   "Dr. Drew Kassel of the Webber Energy Group at UT Austin"
+  ],
+  "fp": "c932eacae021",
+  "triage": "maybe",
+  "researched": [
+   "Jacob Borgeson",
+   "David J. Neff",
+   "Dr. Drew Kassel",
+   "Ignacio Juarez"
+  ]
+ },
+ "luma:evt-WifKZ81vPpMQZi0": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "Learn the fundamentals of venture capital and pitching from Brittany de Kouchkovsky, Director of University Relations at Osage University Partners, a venture capital firm that invests in startups commercializing university research labs and innovation ecosystems. She brings deep scientific and investing experience, having previously sourced and translated academic science into investable therapeutics companies at Orange Grove Bio, a firm building therapeutics companies. This session suits university researchers and student founders looking to commercialize science or raise early-stage capital.",
+  "evidence": [
+   "Brittany de Kouchkovsky: Director - University Relations, Osage University Partners, a venture capital firm that invests in startups commercializing university research labs",
+   "Osage University Partners: venture capital firm that invests exclusively in startups commercializing technology emerging from university research labs and innovation ecosystems",
+   "Orange Grove Bio: firm sourcing and translating academic science into investable therapeutics companies"
+  ],
+  "fp": "134f18197d8e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-QatxEwnuvtcd6W0": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This conference features a dedicated panel titled 'Vital Signs: Healthcare Investors & Founders Panel,' making it a strong stop for anyone exploring funding and trends in healthcare. It suits healthcare founders, investors, and researchers looking to connect with the broader startup and venture community in Chicago. The event is hosted by the Polsky Center for Entrepreneurship and Innovation, an entrepreneurship hub running startup accelerators and innovation funds.\n",
+  "evidence": [
+   "Event includes 'Vital Signs: Healthcare Investors & Founders Panel'",
+   "Hosted by Polsky Center for Entrepreneurship and Innovation"
+  ],
+  "fp": "c6fb76c5358c",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-DihMJwXFCrd80cF": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Baker Tilly, an accounting and advisory firm that specializes in driving growth for start-ups in life sciences, teams up with Valli Ventures, an organization helping B2B startups scale, to host a private tea party for seed and Series A stage female founders and funders. Attendees can connect over lively conversation in a relaxed setting. It suits early-stage female entrepreneurs and investors working in life sciences and tech who want to build their peer network.",
+  "evidence": [
+   "Baker Tilly: specializes in driving growth for start-up businesses, particularly in real estate, financial services, and life sciences",
+   "Valli Ventures: a GTM advisory, community, and talent partner helping B2B startups hire smarter, sell better, and scale faster",
+   "Event focused on seed and A stage female founders and funders"
+  ],
+  "fp": "55eb34738cde",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004872894798": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This free in-person evening offers therapists serving Washington State clients a chance to learn and connect with peers. It suits licensed therapists, mental health clinicians, and behavioral health practitioners looking to build professional relationships and exchange clinical insights. It is relevant as a local networking and professional development opportunity for mental health care providers.",
+  "evidence": [
+   "Event name: Therapist Connector February 2027",
+   "Description: A free in-person evening of learning and connection for therapists who serve Washington State clients"
+  ],
+  "fp": "3ed70e21db66",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005585133122": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b0797477c158",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-qzGSOI9wquwq1TO": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [
+   "Event is a general revenue and business strategy night for established women founders across industries.",
+   "Host Giselle Baumet is a behavioral scientist and researcher focusing on female founder revenue using applied psychology and neuroscience, rather than healthcare, health tech, or life sciences fields."
+  ],
+  "fp": "7866c03f30fd",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-vZh0DP9MNonPLdt": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about advertising and Super Bowl commercials with no healthcare, health tech, or life sciences focus or participants mentioned."
+  ],
+  "fp": "6faf5f81dce7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.seattlesurgical.org/meetings/2027-annual-meeting/": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This professional meeting covers clinical care, surgical innovation, and healthcare practice with medtech and industry exhibitors. It suits surgeons, residents, and fellows looking to connect with peers and explore new developments in surgical practice.",
+  "evidence": [
+   "Professional surgical meeting for surgeons, residents and fellows covering clinical care, surgical innovation and healthcare practice, with participation from medtech and healthcare industry exhibitors"
+  ],
+  "fp": "e0ce44815010",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-rMqCYNNk2EEVsXE": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Discover a new wave of Italian startups and small businesses presenting live pitches across biotech, medtech, diagnostics, AI-enabled healthcare, and healthy aging. The evening also features an expert panel exploring the future of health and longevity, followed by networking with founders and innovators. This event suits founders, investors, and researchers looking to connect with emerging international talent in the life sciences and health sectors.",
+  "evidence": [
+   "Event topic: BioTech & Longevity - INNOVIT Demo Day",
+   "Focus on life sciences, longevity, biotech, medtech, diagnostics, AI-enabled healthcare, and healthy aging",
+   "Live pitches from Italian startups and SMEs"
+  ],
+  "fp": "2a79a9fc8a69",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Mzv1izon3LIrJvY": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event focuses on general climate anxiety support and therapy rather than healthcare, health tech, or life sciences."
+  ],
+  "fp": "72c495f92a5a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1991576063618": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with dental service organization professionals at a regional gathering focused on industry insights and networking. It suits dental practice leaders, healthcare operators, and entrepreneurs looking to scale clinical operations. The event centers on dental service organizations, connecting practitioners and executives in the regional market.",
+  "evidence": [
+   "Event name: Regional DSO Summit 2027",
+   "Description: Get ready to connect and share insights with top DSO pros at the biggest regional meetup of the year!"
+  ],
+  "fp": "3e85d623006d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2002143796993": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on certification in administering botulinum toxin through professional training tailored for licensed clinicians. Suitable for physicians, nurses, dentists, and other healthcare professionals looking to expand their clinical skill set.",
+  "evidence": [
+   "Event title: Botulinum Toxin Training - Philadelphia, PA",
+   "Description: Botox Training and certification for physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "277aca81fd80",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1992133260208": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a540539d47df",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003788490315": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1da13347452d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004636918988": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Gain practical clinical approaches to help transgender and gender-nonconforming clients move from gender dysphoria toward euphoria in an in-person, 4-hour continuing education session. Learn directly from instructor Tobi Wyld in Chicago. Suits clinicians and mental health professionals seeking specialized training in LGBTQ+ care.",
+  "evidence": [
+   "Event topic: Supporting Clients Navigating Gender Dysphoria: CE Training (4 CEs)",
+   "Instructor: Tobi Wyld (they/them)",
+   "Format: 4-hour in-person CE training in Chicago"
+  ],
+  "fp": "d6645f2d0b9a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004552980927": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.85,
+  "why_go": "Dr Libby Nugent, a clinical psychologist, group analyst and writer, explores reflective practice through fairy tales and family stories. This session suits clinicians, therapists, and practitioners interested in narrative approaches and reflective tools for mental health. It offers a creative perspective on psychological systems and clinical work.",
+  "evidence": [
+   "Dr Libby Nugent is a clinical psychologist, group analyst and writer"
+  ],
+  "fp": "031d65c9c5be",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-x5yJF69c8GVjrkP": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This hands-on course covers applied facial anatomy, precision injection techniques, safety protocols, and both cosmetic and therapeutic applications of botulinum toxin. Stephen Cosentino, founder of Empire Medical Training, which provides continuing medical education for healthcare professionals, leads the organization. It suits licensed clinicians—including physicians, nurses, physician assistants, and dentists—looking to integrate aesthetic medicine procedures into their clinical practice.",
+  "evidence": [
+   "Event: Botulinum Toxin Training - Philadelphia, PA by Empire Medical Training",
+   "Organizer: Empire Medical Training, a provider of continuing medical education for healthcare professionals founded by Stephen Cosentino"
+  ],
+  "fp": "407041ba42d9",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-8e1gSaLaLm1zEOD": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Connect with local peers for informal networking, collaborative peer consultation, and shared professional support over light breakfast refreshments. You can bring a de-identified clinical case or question, or simply participate in the discussion. This suits mental health professionals in the Houston area looking to build meaningful referral relationships and a supportive local community.",
+  "evidence": [
+   "Event topic: consultation and connection space for mental health professionals",
+   "Host: Monique Dunn, LCSW-S | Destination Therapy"
+  ],
+  "fp": "4eec2d1aa142",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-WJztGYft7jjyaaH": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This hands-on clinical training course covers facial anatomy, precision injection techniques, treatment planning, and complication management for aesthetic procedures like botulinum toxin. It is led by Empire Medical Training, which provides continuing medical education for healthcare professionals. It suits licensed healthcare professionals such as physicians, nurses, dentists, and nurse practitioners looking to integrate aesthetic medicine and therapeutic procedures into their clinical practice.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Event provides Botox Training and certification for physicians, nurses, dentists and other licensed healthcare professionals"
+  ],
+  "fp": "28bb28edd416",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-uSpaePRWUYr7Ygy": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f7e02efa1d8b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-74VraGgCJRODlAu": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on clinical experience in facial anatomy, injection methods, and complication management for dermal fillers through Empire Medical Training, a provider of continuing medical education for physicians and other healthcare professionals. Learn advanced techniques for facial rejuvenation, product selection, and patient safety to integrate aesthetic procedures into a medical practice. This session suits licensed healthcare professionals such as physicians, nurses, and dentists looking to expand their clinical skill set in aesthetic medicine.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Stephen Cosentino: founder of Empire Medical Training"
+  ],
+  "fp": "f2490c5e4520",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-lDtRg4jCZt8UFIs": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "61c22e156a9d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-OXtYP8dEZVR7Pew": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This session explores how biotechnology, genomic sequencing, and artificial intelligence are applied to aquatic animal health, disease detection, and fishery management. Hear from Washington State University professors Thomas Waltzek, who studies emerging diseases in aquatic animals and rapid diagnostics, and Michael Phelps, whose laboratory uses genetics and biotechnology in salmon biology. It suits researchers, conservation scientists, and biotechnology professionals interested in genomics and aquaculture health.",
+  "evidence": [
+   "Event topic: biotechnology, aquatic animal health, and salmon genetics",
+   "Speaker Thomas Waltzek: WSU professor studying emerging diseases in aquatic animals using genomic sequencing and rapid diagnostics",
+   "Speaker Michael Phelps: researcher at Phelps Laboratory using biotechnology, genetics, genome editing, and AI in salmon biology"
+  ],
+  "fp": "210580992149",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-ysDz7WuQ9Lcag1u": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Empire Medical Training, a provider of continuing medical education and procedural training for healthcare professionals, hosts a hands-on session on dermal filler techniques and facial rejuvenation. Attendees will cover facial anatomy, product selection, injection methods, and complication management protocols. This session suits physicians, nurses, dentists, and other licensed healthcare professionals looking to expand their clinical skill set into aesthetic medicine.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Event topic: Complete Dermal Filler Training covering facial anatomy, hyaluronic acid products, and injection techniques",
+   "Target audience: physicians, nurses, dentists, and other licensed healthcare professionals"
+  ],
+  "fp": "dbe34fcbd5fd",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-8ngB0La20yhGNLJ": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Learn how to build and operate mobile and concierge practices spanning aesthetics, wellness, and longevity with industry practitioners. You will hear from Kimberly Mello PA-C, co-founder of Movel Medical Aesthetics, and Dr. Gideon Kwok, co-founder of AI Wellness, which focuses on longevity concepts. It suits clinicians, nurses, aestheticians, and wellness business owners looking to expand into alternative practice models.",
+  "evidence": [
+   "Event topic covers mobile and concierge business models across aesthetics, wellness, and longevity",
+   "Host and speaker Gideon Kwok: co-founder of AI Wellness",
+   "Speaker Kimberly Mello PA-C: co-founder of Movel Medical Aesthetics"
+  ],
+  "fp": "3a960be4b48d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006773428345": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This meeting focuses on advancements in radiology, offering a space to learn and network within the field. It suits practicing radiologists, radiology researchers, and medical students looking to stay current on clinical practices.",
+  "evidence": [
+   "Event name: Tennessee Radiological Society 2027 Annual Scientific Meeting",
+   "Description: advance in the field of radiology"
+  ],
+  "fp": "aa2279499917",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004556870561": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description mentions adjusting skills training with no indication of health, healthcare, health tech, tech-for-health, or life sciences relevance."
+  ],
+  "fp": "f116f8b25bd2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006671748217": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.9,
+  "why_go": "This workshop explores how the future of artificial intelligence may incorporate human neurons. It suits students and curious learners interested in the intersection of biology and computing technology. The event is relevant for exploring cutting-edge concepts in neurotechnology and biological computing.",
+  "evidence": [
+   "Event topic: Computing with biology, learning how future of AI may have human neurons inside"
+  ],
+  "fp": "48cba3e88306",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005294825805": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This practical skills check offers essential Basic Life Support (BLS) training specifically designed for healthcare providers. It suits clinicians, medical students, and healthcare professionals who need to maintain their active certification in a hands-on setting. It is relevant for ensuring readiness in emergency clinical care.",
+  "evidence": [
+   "Event name: BLS for Healthcare Providers (Skills Check)"
+  ],
+  "fp": "8f8777f7cc77",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-AJRQi13BBvdE93B": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on clinical experience with advanced botulinum toxin and dermal filler techniques, covering complex aesthetic indications, facial contouring, and therapeutic applications such as TMJ and migraine management. The course is hosted by Empire Medical Training, which provides continuing medical education for healthcare professionals. This training suits licensed clinicians, including physicians, nurses, physician assistants, and dentists looking to expand procedural service offerings and integrate aesthetic treatments into their practice.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Stephen Cosentino: founder of Empire Medical Training"
+  ],
+  "fp": "323234f1ffad",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-ESmR6V2yO3tM9sb": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow runners, operators, founders, and investors working across healthcare, biotech, and health-tech during a 3-5 mile conversational run along the West Side Highway. Afterward, grab coffee and light bites with peers from companies ranging from startups to Fortune 500s. This suits health tech professionals, scientists, founders, and investors looking to build relationships in an active, casual setting.",
+  "evidence": [
+   "Bio-Health Athletic Club is a community of runners and wellness enthusiasts in NYC/SF working in healthcare, biotech, and health-tech.",
+   "Event description mentions operators, founders, investors, scientists, doctors, and researchers across healthcare and biotech."
+  ],
+  "fp": "697791870728",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-Fa3NzNUKVd9WJtw": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Master advanced facial sculpting, therapeutic applications for migraines and TMJ, and complication management using botulinum toxin and dermal fillers. The curriculum covers high-risk treatment zones and hands-on practice with live models under supervision. It suits licensed clinicians—including physicians, nurse practitioners, physician assistants, and dentists—looking to expand their clinical procedures and medical aesthetics offerings.",
+  "evidence": [
+   "Event: Advanced Botulinum Toxin-A and Dermal Filler Training - San Diego, CA",
+   "Organizer: Empire Medical Training, a provider of continuing medical education and procedural training for healthcare professionals",
+   "Host: Stephen Cosentino, founder of Empire Medical Training"
+  ],
+  "fp": "2d16630909fa",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-HGoUrEp4mnTiMOk": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a fashion and personal styling workshop about closets and wardrobes.",
+   "Hosts and speakers work in personal styling and fashion (Wardrose, I Want Her Shoes, Styling with Camila, Maison Vue Personal Styling, Mel Rose Styling Co.).",
+   "No connection to healthcare, health tech, tech-for-health, or life sciences in the event topic, hosts, or descriptions."
+  ],
+  "fp": "b530b52ea1b5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-Y09MGTYxo6V2FH8": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on training in regenerative facial contouring using collagen biostimulators, exosomes, and PDRN through Empire Medical Training, which provides continuing medical education and procedural training for healthcare professionals. Learn preparation, administration, and safety protocols from board-certified physician faculty. This workshop suits licensed healthcare professionals including physicians, nurse practitioners, physician assistants, nurses, and dentists looking to expand their procedural skills in aesthetic medicine.",
+  "evidence": [
+   "Empire Medical Training: provider of continuing medical education and procedural training for healthcare professionals",
+   "Event topic: Facial Contouring Injectables Certification Workshop covering Sculptra, Radiesse, Exosomes, and PDRN"
+  ],
+  "fp": "783f04ad095b",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-LHlrGG0UnDuW2Vh": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain hands-on certification in regenerative facial contouring, learning techniques for collagen biostimulators, exosomes, and PDRN from Empire Medical Training, which provides continuing medical education for healthcare professionals. This session covers safety protocols, injection methods, and complication management for clinical practice. It suits licensed clinicians, including physicians, nurse practitioners, physician assistants, nurses, and dentists looking to expand their procedural aesthetic offerings.",
+  "evidence": [
+   "Empire Medical Training operates as a provider of continuing medical education and procedural training for healthcare professionals",
+   "Workshop covers collagen biostimulators, Exosomes and PDRN taught by board-certified physician faculty"
+  ],
+  "fp": "fd47c2361d16",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005645189753": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "The 24th Annual Health Care Conference at Harvard Business School brings together professionals and students to discuss key topics in the health sector. Attendees can hear diverse perspectives on healthcare business, innovation, and industry trends. It suits students, founders, and investors focused on health and healthcare markets.",
+  "evidence": [
+   "Event name: 24th Annual Health Care Conference at HBS",
+   "Description: a student-run conference at Harvard Business School, on February 14th, 2027"
+  ],
+  "fp": "fc864898a5df",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-1ABieL9XtgBjbF2": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Take a casual, outdoor walk in Chicago to connect with local tech professionals, including co-host Chrystal Price, Senior Director at ArborMetrix, which has expertise in clinical informatics. It offers a relaxed alternative to traditional networking for tech and SaaS practitioners looking to expand their local community. Suited for tech and health tech professionals, operators, and founders based in the area.",
+  "evidence": [
+   "Event host Chrystal Price: Senior Director at ArborMetrix with expertise in Clinical Informatics",
+   "TechWalk is a networking community for tech and SaaS professionals offering outdoor walking events"
+  ],
+  "fp": "1aaaa7e8d743",
+  "triage": "maybe",
+  "researched": [
+   "Christine Farrier Rosemin",
+   "Chrystal Price"
+  ]
+ },
+ "eventbrite:2006609567232": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7cd54e0cf49a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003994048144": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a498225b18bb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1987939375185": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general professional networking event for tech, entrepreneurs, and artists with no healthcare, healthtech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "5926face5d1d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007250198377": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event topic is about tariffs, the pink tax, and the global gender wage gap with no mention of healthcare, health tech, tech-for-health, or life sciences in the name, description, hosts, or research."
+  ],
+  "fp": "2ab6c2e52def",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-6HXQmCQgPwZ5aYP": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear Hirofumi Tanaka, Professor at the University of Texas at Austin, discuss how aerobic fitness and physical activity influence longevity and age-related decline. You will learn practical takeaways on maintaining function and why fitness serves as a key predictor of survival. This event suits researchers, clinicians, and health-conscious founders interested in the physiological science of aging and cardiovascular health.",
+  "evidence": [
+   "Hirofumi Tanaka, Professor, University of Texas at Austin",
+   "Dr. Tanaka is a Professor of Exercise Physiology at The University of Texas at Austin and Director of the Cardiovascular Aging Research Laboratory"
+  ],
+  "fp": "1ffad66a5f34",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:1990853869516": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event topic is about sustainable delivery systems for fertilising products in agriculture, with no healthcare, health tech, or life sciences connection."
+  ],
+  "fp": "4e6936f15d71",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003437733191": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Meet local scientists and founders who are building the life-science community in Palm Beach County. It suits local researchers, founders, and investors looking to connect with the region's biotechnology ecosystem and discover early-stage developments.",
+  "evidence": [
+   "Event description: 'Meet the scientists and founders growing Palm Beach County’s life-science community.'"
+  ],
+  "fp": "996c5da39b68",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-aRGB5RBXGEbE3ZZ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "770eb247d779",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2001407590981": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b44d91a7d803",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006230221599": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2939d7444531",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004696725872": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "03b965f72794",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-PmHCyUv4CKuZdPP": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "04231a93b2ec",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-EFiOjz38Srod3X9": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8a65df58e37d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-sny23Ar8uZnC82q": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.95,
+  "why_go": "Gain a clear insider perspective on how medications, information, and financial resources move through the pharmacy industry. Learn where AI innovators can identify meaningful problem areas and discover how AI interpretability supports the development of reliable, trustworthy solutions. This event suits healthcare founders, technology builders, and industry professionals looking to navigate the pharmacy ecosystem.",
+  "evidence": [
+   "Event topic focuses on the pharmacy ecosystem, how medications, information, and money flow, and where AI innovators can find opportunities.",
+   "Host Harry Travis: founder of the RxRoundtable."
+  ],
+  "fp": "2aa268ba7f96",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004526361307": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This gathering focuses on nursing and healthcare employment in Chicago, making it a practical option for connecting with clinical hiring managers and healthcare organizations. It suits healthcare recruiters, nursing professionals, and employers looking to network within the local clinical talent market.",
+  "evidence": [
+   "Event name: HealthX - Chicago (Nursing) - Employer Ticket - 2/17",
+   "City: Chicago"
+  ],
+  "fp": "63f1db38ae75",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007177108764": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a symposium on Ancient Greek vases, antiquarianism, archaeology, and AI with no healthcare, health tech, or life sciences connection provided in the text."
+  ],
+  "fp": "2a3c6a721936",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-F4GZAWljd1WZzlg": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "900d2957da7e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-L39QxhQePgSBwGi": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This executive panel discussion focuses on how healthcare and healthtech organizations can safely adopt artificial intelligence while protecting patient data and maintaining regulatory compliance. Attendees will gain practical insights into AI governance, PHI protection, and vendor risk management from senior leaders in the field. It suits healthcare executives, technology leaders, and security professionals navigating responsible AI integration.",
+  "evidence": [
+   "Event topic: Cybersecurity & AI for Healthcare",
+   "Focus on healthcare and healthtech organizations adopting AI while protecting patient data and strengthening cybersecurity",
+   "Host SIM South Florida connects IT leaders for professional development and education"
+  ],
+  "fp": "87437eae4010",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-6EwPh8LRxBxifkC": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a personal birthday album release show for a spoken word performance.",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or participants are mentioned in the evidence."
+  ],
+  "fp": "56b1a515243e",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004310787520": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This certification and recertification course focuses on advanced life support provider training specifically tailored for cardiac surgery units. It aims to build practical confidence in managing critically ill patients. It suits clinicians, nurses, and healthcare practitioners working in critical care or surgical settings.",
+  "evidence": [
+   "Event is titled 'Cardiac Surgery Unit Advanced Life Support Provider Course'",
+   "Description states it is a certification/recertification course aiming to empower practitioners in treating critically ill patients"
+  ],
+  "fp": "7816848c0c31",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003012741028": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn how to select and interpret ADHD and autism assessments for both child and adult cases through a small, two-day workshop offering 11 continuing education hours for licensed professional counselors, marriage and family therapists, and clinical social workers in Texas. This suits mental health clinicians and counselors practicing in Texas who want to deepen their diagnostic testing skills.",
+  "evidence": [
+   "Event topic: Select and interpret ADHD and autism tests in child and adult cases",
+   "11 CE hours for Texas LPCs, LMFTs, and LCSWs"
+  ],
+  "fp": "f43d9680a8fd",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004026378846": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn practical skills to identify, understand, and respond to signs of mental health and substance use challenges through a structured virtual training. Participants complete a self-paced online course followed by an instructor-led virtual session. This training suits clinicians, healthcare staff, and community members looking to strengthen their foundational knowledge in mental health support.",
+  "evidence": [
+   "Event topic: Mental Health First Aid virtual training",
+   "Format: 2-hour self-paced online course and 5-hour virtual instructor-led training"
+  ],
+  "fp": "b6bc9e036bf0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004872047263": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This conference brings together industry leaders to discuss the future of the healthcare sector. It suits students, founders, and professionals looking to connect with peers and leaders in health business.",
+  "evidence": [
+   "Event name: Wharton Health Care Business Conference 2027",
+   "Description: One of the largest student-run MBA health care conferences in the U.S., bringing together leaders shaping the future of health care."
+  ],
+  "fp": "1347a6baef11",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005659527638": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with practitioners, founders, and investors focused on healthcare and longevity innovation. Discuss the future of extending health spans rather than solely treating disease. Suits clinicians, founders, investors, and researchers working at the intersection of health and technology.",
+  "evidence": [
+   "Event name: Boston Health Innovation Night: Extending Health, Not Just Treating Disease",
+   "Description: An evening for healthcare & longevity innovators, enthusiasts, practitioners, and investors to get together and talk about the future"
+  ],
+  "fp": "87200865edda",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004954226062": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general LLMs, RAG, and AI agents without any healthcare, healthtech, life sciences, or health-investing context in the description or participants."
+  ],
+  "fp": "38c7d5b138a6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-82mJ9wVweBkIoe3": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2bf9fef641a3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-gblq27nYe9Lz26F": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup founder and investor basketball networking event with no mention of healthcare, health tech, or life sciences in the description or host details."
+  ],
+  "fp": "17118c080297",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004585508217": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "067ea31b4ff2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002474888296": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This symposium focuses on complex scenarios in oncology care, hosted jointly by Fred Hutch Cancer Center and BC Cancer. Attendees can examine difficult clinical cases and discuss management strategies with peers in the field. It suits oncologists, clinicians, and oncology researchers looking to deepen their clinical practice.",
+  "evidence": [
+   "Event name: Challenging Cases in Oncology Care Symposium",
+   "Organizers: Fred Hutch Cancer Center and BC Cancer"
+  ],
+  "fp": "fc8d79f3a286",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005107377141": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This continuing medical education program focuses on advanced heart disease for clinicians. It suits general cardiologists, primary care physicians, and allied health professionals seeking to update their clinical knowledge in cardiology.",
+  "evidence": [
+   "Event title: 2027 Success With Failure- CSI : Cardiac Science Investigations",
+   "Description: CME program on Advanced Heart Disease for general cardiologists, primary care physicians and allied health professionals"
+  ],
+  "fp": "30bf87288ffb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-CbcpmGsHsIE82Lk": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Hear discussions addressing current legal and regulatory issues in the pharmaceutical and technology sectors. It suits lawyers, founders, and researchers navigating intellectual property and innovation in healthcare and tech. Discover how legal frameworks intersect with modern pharmaceutical developments.",
+  "evidence": [
+   "Event includes a session on 'Current Issues in Pharma and Tech'",
+   "Organized by Rutgers Institute for Information Policy and Law (RIIPL), which focuses on intellectual property and competition in industries including pharmaceuticals"
+  ],
+  "fp": "dde679d44c65",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-mm2SmH4lGcUSVmZ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is not relevant to healthcare, health tech, or life sciences based on the provided evidence.",
+  "evidence": [
+   "Event is a hypnosis certification workshop with no mentioned healthcare, health tech, or life sciences context, hosts, or organizations."
+  ],
+  "fp": "bb42b4b9d5bb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-RIVInW4PzerMXbK": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses exclusively on financial technology solutions for community banks and credit unions. It does not feature speakers, organizers, or a thematic focus related to healthcare, health tech, or life sciences.",
+  "evidence": [
+   "Event description specifies focus on 'FI-oriented fintech' for 'community banks and credit unions'.",
+   "Organizer North American Fintech Coalition connects early-stage fintech to community banks and credit unions."
+  ],
+  "fp": "f7e02efa1d8b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-2T5hF7yIPX4NpEu": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This two-day, hands-on training event provides foot and ankle surgeons with guided practice and direct feedback on minimally invasive surgical techniques, including bunion correction and hammertoe procedures. Attendees will participate in both didactic education and faculty-guided cadaver practice while earning up to 10 CE credit hours. It suits podiatric surgeons and foot and ankle specialists looking to refine their surgical skills and practice planning.",
+  "evidence": [
+   "Event topic: MIS Intensive Private Group Cadaver Lab for foot and ankle surgeons",
+   "Host: TJ Ahn, founder and private practice growth strategist focusing on MIS",
+   "Details: hands-on cadaver practice, CPME-approved for up to 10 CE credit hours"
+  ],
+  "fp": "12b32fba7712",
+  "triage": "health",
+  "researched": []
  }
 }
