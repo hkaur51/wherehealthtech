@@ -1,76 +1,76 @@
-run 2026-12-20T20:43:02Z
+run 2026-12-21T20:16:56Z
 == luma
   luma nyc          health          +50
-  luma nyc          healthcare      +38
-  luma nyc          healthtech      +13
+  luma nyc          healthcare      +40
+  luma nyc          healthtech      +14
   luma nyc          medtech         +0
   luma nyc          biotech         +4
-  luma nyc          life sciences   +37
-  luma nyc          clinical        +32
+  luma nyc          life sciences   +36
+  luma nyc          clinical        +31
   luma nyc          medicine        +11
   luma nyc          pharma          +0
-  luma nyc          city feed       +24
+  luma nyc          city feed       +25
   luma sf           health          +50
-  luma sf           healthcare      +32
+  luma sf           healthcare      +29
   luma sf           healthtech      +8
-  luma sf           medtech         +11
-  luma sf           biotech         +17
+  luma sf           medtech         +12
+  luma sf           biotech         +15
   luma sf           life sciences   +13
-  luma sf           clinical        +16
-  luma sf           medicine        +26
-  luma sf           pharma          +10
-  luma sf           city feed       +22
+  luma sf           clinical        +18
+  luma sf           medicine        +27
+  luma sf           pharma          +11
+  luma sf           city feed       +25
   luma boston       health          +50
-  luma boston       healthcare      +5
+  luma boston       healthcare      +14
   luma boston       healthtech      +7
   luma boston       medtech         +0
   luma boston       biotech         +2
   luma boston       life sciences   +26
-  luma boston       clinical        +3
+  luma boston       clinical        +4
   luma boston       medicine        +0
   luma boston       pharma          +0
   luma boston       city feed       +8
   luma la           health          +50
   luma la           healthcare      +37
-  luma la           healthtech      +3
+  luma la           healthtech      +2
   luma la           medtech         +2
   luma la           biotech         +0
-  luma la           life sciences   +38
-  luma la           clinical        +11
+  luma la           life sciences   +40
+  luma la           clinical        +12
   luma la           medicine        +25
   luma la           pharma          +0
   luma la           city feed       +21
-  luma sd           health          +38
+  luma sd           health          +37
   luma sd           healthcare      +0
   luma sd           healthtech      +1
   luma sd           medtech         +0
   luma sd           biotech         +2
-  luma sd           life sciences   +17
+  luma sd           life sciences   +16
   luma sd           clinical        +3
   luma sd           medicine        +1
   luma sd           pharma          +0
-  luma sd           city feed       +5
-  luma chicago      health          +39
+  luma sd           city feed       +6
+  luma chicago      health          +42
   luma chicago      healthcare      +4
   luma chicago      healthtech      +34
   luma chicago      medtech         +0
   luma chicago      biotech         +1
-  luma chicago      life sciences   +33
+  luma chicago      life sciences   +30
   luma chicago      clinical        +3
   luma chicago      medicine        +0
   luma chicago      pharma          +0
   luma chicago      city feed       +11
-  luma austin       health          +39
+  luma austin       health          +41
   luma austin       healthcare      +2
   luma austin       healthtech      +7
   luma austin       medtech         +0
   luma austin       biotech         +0
   luma austin       life sciences   +35
-  luma austin       clinical        +1
+  luma austin       clinical        +2
   luma austin       medicine        +0
   luma austin       pharma          +0
-  luma austin       city feed       +9
-  luma atlanta      health          +32
+  luma austin       city feed       +8
+  luma atlanta      health          +36
   luma atlanta      healthcare      +0
   luma atlanta      healthtech      +1
   luma atlanta      medtech         +0
@@ -79,18 +79,18 @@ run 2026-12-20T20:43:02Z
   luma atlanta      clinical        +0
   luma atlanta      medicine        +0
   luma atlanta      pharma          +0
-  luma atlanta      city feed       +5
+  luma atlanta      city feed       +6
   luma las-vegas    health          +50
-  luma las-vegas    healthcare      +10
+  luma las-vegas    healthcare      +12
   luma las-vegas    healthtech      +8
   luma las-vegas    medtech         +0
   luma las-vegas    biotech         +0
-  luma las-vegas    life sciences   +15
+  luma las-vegas    life sciences   +17
   luma las-vegas    clinical        +2
   luma las-vegas    medicine        +2
   luma las-vegas    pharma          +0
-  luma las-vegas    city feed       +10
-  luma dc           health          +34
+  luma las-vegas    city feed       +11
+  luma dc           health          +35
   luma dc           healthcare      +1
   luma dc           healthtech      +4
   luma dc           medtech         +0
@@ -99,43 +99,43 @@ run 2026-12-20T20:43:02Z
   luma dc           clinical        +0
   luma dc           medicine        +0
   luma dc           pharma          +0
-  luma dc           city feed       +9
+  luma dc           city feed       +10
   luma philadelphia health          +34
   luma philadelphia healthcare      +5
   luma philadelphia healthtech      +0
   luma philadelphia medtech         +0
   luma philadelphia biotech         +1
-  luma philadelphia life sciences   +29
+  luma philadelphia life sciences   +28
   luma philadelphia clinical        +0
   luma philadelphia medicine        +0
   luma philadelphia pharma          +0
   luma philadelphia city feed       +6
-  luma seattle      health          +48
-  luma seattle      healthcare      +3
-  luma seattle      healthtech      +17
+  luma seattle      health          +43
+  luma seattle      healthcare      +4
+  luma seattle      healthtech      +7
   luma seattle      medtech         +0
   luma seattle      biotech         +1
-  luma seattle      life sciences   +21
+  luma seattle      life sciences   +22
   luma seattle      clinical        +1
   luma seattle      medicine        +0
   luma seattle      pharma          +0
-  luma seattle      city feed       +10
+  luma seattle      city feed       +11
   luma miami        health          +50
   luma miami        healthcare      +32
   luma miami        healthtech      +6
   luma miami        medtech         +0
   luma miami        biotech         +0
-  luma miami        life sciences   +17
+  luma miami        life sciences   +16
   luma miami        clinical        +1
   luma miami        medicine        +0
   luma miami        pharma          +0
-  luma miami        city feed       +10
-  luma denver       health          +19
+  luma miami        city feed       +9
+  luma denver       health          +20
   luma denver       healthcare      +1
   luma denver       healthtech      +0
   luma denver       medtech         +0
-  luma denver       biotech         +0
-  luma denver       life sciences   +11
+  luma denver       biotech         +1
+  luma denver       life sciences   +12
   luma denver       clinical        +0
   luma denver       medicine        +1
   luma denver       pharma          +0
@@ -145,7 +145,7 @@ run 2026-12-20T20:43:02Z
   luma houston      healthtech      +2
   luma houston      medtech         +0
   luma houston      biotech         +1
-  luma houston      life sciences   +37
+  luma houston      life sciences   +36
   luma houston      clinical        +0
   luma houston      medicine        +0
   luma houston      pharma          +0
@@ -162,8 +162,8 @@ run 2026-12-20T20:43:02Z
   luma calendar cal-xqT08yu6UzgH9fx    +0
   luma calendar cal-MpA9GMz5jRaKeJn    +2
   luma calendar cal-ftCm1tx0EOoXGtb    +4
-  luma: 1506 descriptions reused, 69 fetched
-   1696 events from luma
+  luma: 1522 descriptions reused, 95 fetched
+   1713 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -256,36 +256,36 @@ run 2026-12-20T20:43:02Z
   eventbrite online             digital-health  +0
   eventbrite online             biotech         +0
   eventbrite online             life-sciences   +0
-   eventbrite gave nothing today; keeping 2016 upcoming events from the last run
-   2016 events from eventbrite
+   eventbrite gave nothing today; keeping 1941 upcoming events from the last run
+   1941 events from eventbrite
 == localist
-  localist calendar.mit.edu             +20
+  localist calendar.mit.edu             +19
   localist calendar.northeastern.edu    +0
-  localist events.stanford.edu          +7
+  localist events.stanford.edu          +8
   localist events.cornell.edu           +1
   localist events.weill.cornell.edu     +5
-  localist calendar.utexas.edu          +2
+  localist calendar.utexas.edu          +3
   localist calendar.gwu.edu             +6
-   41 events from localist
+   42 events from localist
 == meetup
   meetup New York City    health tech    +6
   meetup New York City    digital health +6
   meetup New York City    biotech        +6
   meetup San Francisco Bay Area health tech    +6
-  meetup San Francisco Bay Area digital health +5
+  meetup San Francisco Bay Area digital health +6
   meetup San Francisco Bay Area biotech        +6
   meetup Boston           health tech    +6
-  meetup Boston           digital health +5
+  meetup Boston           digital health +3
   meetup Boston           biotech        +6
   meetup Los Angeles      health tech    +6
   meetup Los Angeles      digital health +6
   meetup Los Angeles      biotech        +6
   meetup San Diego        health tech    +6
-  meetup San Diego        digital health +3
+  meetup San Diego        digital health +5
   meetup San Diego        biotech        +6
   meetup Chicago          health tech    +6
-  meetup Chicago          digital health +4
-  meetup Chicago          biotech        +6
+  meetup Chicago          digital health +5
+  meetup Chicago          biotech        +4
   meetup Austin           health tech    +6
   meetup Austin           digital health +6
   meetup Austin           biotech        +6
@@ -293,23 +293,79 @@ run 2026-12-20T20:43:02Z
   meetup Atlanta          digital health +6
   meetup Atlanta          biotech        +6
   meetup Nashville        health tech    +6
-  meetup Nashville        digital health +2
+  meetup Nashville        digital health +4
   meetup Nashville        biotech        +4
   meetup Washington DC    health tech    +6
-  meetup Washington DC    digital health +6
+  meetup Washington DC    digital health +5
+  meetup Washington DC    biotech        +6
   meetup: time budget used
-   161 events from meetup
+   168 events from meetup
 == discover
-  discover: 9 candidate links
-  discover: 9 events read from links
-   9 events from discover
-saved 3923 raw events
-triage: {'health': 177, 'maybe': 174, 'no': 25, 'cached': 2589} -> LLM queue 351
+  discover: 137 candidate links
+  ! gave up on https://medium.com/the-iot-magazine/hitlab-fall-innovators-summit-2026-is-underway-in-new-: HTTP 403
+  ! gave up on https://arclight.events/event/health2tech-boston-november-19-2026-9aelwv: 522 Server Error: <none> for url: https://arclight.events/event/health2tech-boston-november-19-2026-9aelwv
+  ! gave up on https://conferencealerts.co.in/los-angeles/healthcare/december: HTTP 403
+  ! gave up on https://wyrl.io/discover/health2tech-chicago-december-10-2026: 404 Client Error: Not Found for url: https://wyrl.io/discover/health2tech-chicago-december-10-2026
+  ! gave up on https://moments.community/event/70c026fc-ad89-491b-b39e-68913dc58308: HTTP 403
+  ! gave up on https://r5.ieee.org/event/ieee-2026-year-end-tech-meetup: HTTPSConnectionPool(host='r5.ieee.org', port=443): Read timed out. (read timeout=30)
+  ! gave up on https://ecvc.wsgr.com/events/seattle-tech-week-2026: HTTP 403
+  ! gave up on https://www.wsgr.com/en/events/seattle-tech-week-2026.html: HTTP 403
+  discover: time budget used
+  discover: 56 events read from links
+   56 events from discover
+saved 3920 raw events
+triage: {'health': 92, 'maybe': 113, 'no': 58, 'cached': 2671} -> LLM queue 205
 tavily key: yes
-  skip [health] Women Who Lead: Holiday Female Founder Reset by After Hours 
-  KEEP [maybe] Open Insulin Lab Meeting
-  skip [maybe] The Art of Public Speaking - # 1 SKILL IN AI ERA
-  skip [maybe] Parallel Transmissions
+  skip [maybe] Rattle Research & Development Meeting
+  skip [maybe] San Diego Tech Coffee Online
+  skip [health] General Business Networking - San Francisco
+  skip [health] General Business Networking - San Francisco
+  skip [maybe] Become an AI Builder in 2027: Inside the ODSC AI Accelerator
+  skip [maybe] Become an AI Builder in 2027: Inside the ODSC AI Accelerator
+  skip [maybe] TechConnect: Global Virtual Job & Networking Event for Data,
+  skip [maybe] Tech Networking Event by Startup Valley in Los Angeles
+  skip [maybe] Free Live AI Workshop: Build Your AI Workforce
+  KEEP [maybe] Physics Rules: Hardware in a Post-Cloud World | CES Breakfas
+  skip [maybe] Conversational AI & Physical AI Mixer @ CES 2027
+  skip [maybe] DIY Bracelet & Stress Ball Night for Women in AI
+  skip [health] Netherlands Networking Drinks @ The Front Yard
+  KEEP [maybe] SV VIP Club 2027 CES AI Leaders Reception
+  skip [maybe] Founders Friday at Three Cities Social
+  skip [maybe] Secure Your Code with AI: Automating Security Testing with P
+  KEEP [health] Venture Signal | Pre-JPM Healthcare Startup Showcase
+  KEEP [health] AI for FemTech: Monthly Meetup
+  KEEP [maybe] Physics Rules: One Last Coffee Before You Go | CES 2027
+  KEEP [health] Hlx Biopharma Leadership Breakfast 2027
+  KEEP [health] JPM Healthcare Breakfast by Alterra Labs
+  KEEP [health] Investors meet Lifesciences CVC's/VC's/Angels/Family Offices
+  KEEP [health] Founders & Fuel: A JPM Healthcare Week Coffee Meetup
+  KEEP [maybe] Safe by Design: A Multi-Stakeholder Mixer on the Future of A
+  skip [maybe] From Rough Sketch to Working Product
+  KEEP [health] Letting go of health guilt
+  KEEP [health] Europe's Next Wave of Healthcare Innovation
+  KEEP [health] Therapeutics: Designed in the USA, Made in China?
+  skip [maybe] ATX: Beyond the Label - Mysha x Realfoodology
+  KEEP [health] NYC Lunch & Connect: Well Together, A Functional Approach to
+  skip [maybe] Her Story - Premiere Night
+  skip [maybe] Creative Builders x Product Design Engineering Book Launch &
+  KEEP [health] Seattle Healthcare Job Fair - Seattle Career Fair
+  skip [maybe] Avealto Private Investor Briefing - NYC
+  skip [maybe] MIA: Your Financial Vital Signs: A Dinner & Workshop
+  skip [maybe] Bring Your Task: Free Hands-On AI Automation Workshop for Pr
+  skip [maybe] Understand Energy Staff Learning Series
+  skip [maybe] MIA: Move & Connect with LG Method | A January Reset for Min
+  skip [maybe] Lucid: A breathwork journey (90 mins)
+  KEEP [health] San Francisco HealthTech Connect: Networking for Startups, I
+  KEEP [health] San Francisco HealthTech Connect: Networking for Startups, I
+  skip [maybe] Rattan L. Khosa SeedCon 2027
+  KEEP [maybe] "Overburden" presented by Gregg Mitman, University of Wiscon
+  skip [maybe] Swurl During Sundance In Boulder - Engineers, Founders, Scie
+  KEEP [health] Mama SoKo
+  skip [maybe] Fashion and Business Networking | Elevating Your Potential -
+  skip [maybe] Finance and Business Networking | Elevating Your Potential -
+  KEEP [health] Healthcare and Business Networking | Elevating Your Potentia
+  skip [maybe] Multi-Vertical Business Networking | Elevating Your Potentia
+  skip [maybe] AI & Tech Networking Event in NYC by Ascent Valley
   llm HTTP 503 gemini-3.5-flash-lite {
   "error": {
     "code": 503,
@@ -318,206 +374,152 @@ tavily key: yes
   }
 }
 
-  skip [maybe] Become an AI Builder in 2027: Inside the ODSC AI Accelerator
-  skip [maybe] Startup Pitch & Networking in Los Angeles
-  KEEP [health] JPM2027 Afternoon Tea
+  skip [maybe] AI & Tech Networking Event in San Francisco by Ascent Valley
+  KEEP [health] ILAPT 2027 Annual Conference
+  KEEP [health] The Pediatric Case Collaborative-Bucktown
+  KEEP [health] Reduce Monitoring Costs With Remote, AI-Assisted SDV
+  KEEP [health] Address Emerging Barriers in Alzheimer’s Disease Drug Develo
+  KEEP [maybe] GWebinar - Thriving Through Menopause: Practical Strategies 
+  skip [maybe] Tech Networking Event by Startup Valley in Miami
+  KEEP [health] San Diego Healthcare, Pharma & Business Networking Event
+  KEEP [health] Miami Healthcare, Pharma & Business Networking Event
+  KEEP [health] Bits in Bio Colorado: Pizza, Pickleball and Biotech
+  KEEP [health] ACHE San Diego 2027 Annual Conference
+  skip [maybe] Digital Media Training
+  KEEP [health] Stronger Systems, Healthier Children
+  KEEP [health] Breast MRI Course
+  KEEP [health] European Healthcare 2027
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] Neurodiversity Collective Conference '27
+  skip [health] Professionals Book Club for Therapists With Discussion and C
+  skip [health] Language Processing and Its Neural Underpinnings
+  KEEP [health] Considerations for Midlife Mental & Physical Health Workshop
+  skip [maybe] Coral Reefs of the Future
+  KEEP [health] Healthcare Recruitment
+  KEEP [health] 2027 Online Conference for Music Therapy
+  skip [maybe] ZEW Wet Lab 2027
+  skip [maybe] DistrictCon Year 2
+  KEEP [health] Saturday DNA! Passaic - Barcodes & Bricks
+  skip [maybe] VALDCON X | Philadelphia
+  skip [maybe] YEAT UP STEM Discovery Day | Hands-On STEM, Robotics & Creat
+  KEEP [health] Get Down With DNA
+  skip [health] For the Love of Parker Gala
+  skip [maybe] 35th Annual Tech Conference at Harvard Business School
   KEEP [maybe] Sunday Coffee and Beach Walk with Coach Mark
-  KEEP [maybe] HYROX Race Prep with Dr. Joe
-  KEEP [health] Advanced Burn Life Support Provider Course
-  KEEP [health] How to Find High-Value Freelance Clients in Pharma, Biotech,
-  KEEP [health] Roxbury Community College In-Person Nursing Information Sess
-  skip [maybe] The Salon Connection: Collaboration, Community & Culture
-  skip [health] After5Philly - How Two Brains Connect: The Hidden Science of
-  KEEP [health] Houston HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Chicago HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] San Diego HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Denver HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] HealthTech, AI & Medical Innovation Networking & Pitch Event
-  KEEP [health] HealthTech, AI & Medical Innovation Networking & Pitch Event
-  KEEP [health] Houston HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Denver HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] San Diego Healthcare, Technology & Business Networking Event
-  KEEP [health] Atlanta Healthcare, Technology & Business Networking Event
-  KEEP [health] Denver Healthcare, Technology & Business Networking Event
-  KEEP [health] Houston Healthcare, Technology & Business Networking Event
-  KEEP [health] Miami Healthcare, Technology & Business Networking Event
-  KEEP [health] NYC Healthcare, Technology & Business Networking Event
-  KEEP [health] Chicago HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Atlanta HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Austin HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] LA HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Miami HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] NYC HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] San Diego HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] SF HealthTech, MedTech Networking & Pitch Event
-  KEEP [health] Healthcare Industry Networking & Pitch Event Chicago
-  KEEP [health] Healthcare Industry Networking & Pitch Event Atlanta
-  KEEP [health] Healthcare Industry Networking & Pitch Event Austin
-  KEEP [health] Healthcare Industry Networking & Pitch Event Denver
-  KEEP [health] Healthcare Industry Networking & Pitch Event Houston
-  KEEP [health] Healthcare Industry Networking & Pitch Event Los Angeles
-  KEEP [health] Healthcare Industry Networking & Pitch Event Miami
-  KEEP [health] Healthcare Industry Networking & Pitch Event NYC
-  KEEP [health] Healthcare Industry Networking & Pitch Event San Diego
-  KEEP [health] Atlanta MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] Austin MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] LA MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] Miami MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] NYC MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] HealthTech, AI & Medical Innovation Networking LA
-  KEEP [health] HealthTech, AI & Medical Innovation Networking Denver
-  KEEP [health] SF MedTech, HealthTech & Healthcare Industry Networking
-  KEEP [health] HealthTech, AI & Medical Innovation Networking Houston
-  KEEP [health] HealthTech, AI & Medical Innovation Networking Miami
-  KEEP [health] HealthTech, AI & Medical Innovation Networking NYC
-  KEEP [health] HealthTech, AI & Medical Innovation Networking SF
-  KEEP [health] BRIDGES Teacher/Facilitator Training Cookeville, TN, January
-  KEEP [health] Mental Health First Aid at Work: Workplace Support in Philad
-  KEEP [health] AI for hospital doctors - balancing risks and opportunities
-  skip [maybe] Studying Everyday Life Through Ethnography
-  skip [maybe] Rocks and Minerals Exploration - Lunchtime Program for Adult
-  KEEP [health] From Clinical Notes to Research-Ready Evidence: Unlocking 1.
-  KEEP [health] Liverpool Life Sciences UTC and The Studio Sixth Form Virtua
-  skip [maybe] Greater Austin STEM Ecosystem Networking Forum
-  skip [maybe] Austin Tech Mixer 2027
-  KEEP [health] After5Houston-Inside the FDA: The Agency Behind Everything Y
-  skip [health] Microdosing 101: A Grounded Introduction
-  skip [maybe] AI & Tech Networking Event in Boston by Ascent Valley
-  skip [maybe] Startup & Business Networking in Boston
-  KEEP [health] Breakthrough T1D Discovery Event: T1D Technology
-  skip [maybe] Denver Wellness, Nutrition & Lifestyle Industry Networking E
-  skip [maybe] SF Wellness, Nutrition & Lifestyle Industry Networking Event
-  KEEP [health] Health & Wellness Industry Business Networking Event Atlanta
-  skip [health] Health & Wellness Industry Business Networking Event Austin
-  KEEP [health] Health & Wellness Industry Business Networking Event Chicago
-  KEEP [health] Health & Wellness Industry Business Networking Event Denver
-  KEEP [health] Health & Wellness Industry Business Networking Event LA
-  KEEP [health] Health & Wellness Industry Business Networking Event San Die
-  skip [health] Climate Change on Purpose?
-  skip [maybe] Space to Build: What's Next in Aerospace
-  KEEP [health] ADULT  Mental Health First Aid (01-27-27) VIRTUAL
-  KEEP [health] Weston Park - FRCR Part 2 -  Clinical Oncology Exam Preparat
-  skip [health] Mental Health and Human Rights in the Workplace
-  KEEP [maybe] Harris Health & Harris County Precinct 2 Biz2Empower
-  skip [maybe] Wizard of Words Miami: How to Inspire Millions with Your Sto
-  KEEP [health] Meet n Greet: Cool Springs IOP
-  skip [health] Morphology
-  skip [health] Where the smart money is betting
-  skip [maybe] Pixels and Poetics at NYPL: Sudek and New Technologies [disc
-  KEEP [health] After5Houston - Neurogenesis: Can We Grow New Brain Cells?
-  skip [maybe] Sci Fi Story Club: Aesthetics + Pizza
-  KEEP [health] Ultrasound IV Placement  CME  Workshop
-  KEEP [health] After5Chicago - The Science of Gene Editing: Designer Babies
-  skip [maybe] Tech Networking Event by Startup Valley in San Francisco
-  skip [maybe] Startup Pitch & Networking San Francisco
-  skip [maybe] Leading Tomorrow
-  skip [health] Digital Presence Practice
-  KEEP [health] HITLAB January Symposium 2027
-  skip [maybe] The Art & Science of Pricing - KWMC Alexandria
-  KEEP [health] The Mental Health & Wellbeing Network - Online Event
-  KEEP [maybe] AEG NY 27Q1: Critical Infrastructure, Power & Affordability
-  skip [maybe] AI Cafe: How to Build a Lean, AI-Native Company
-  skip [maybe] Bird Acoustic ID: Garden Birds
-  skip [maybe] Women in Tech SF 2027
-  skip [maybe] SF Startup & Tech Mixer 2027
-  skip [maybe] Women in Tech Miami 2027
-  skip [maybe] Chicago Tech Mixer 2027
-  KEEP [health] Breaking into Healthtech and Regulation
-  skip [maybe] Venice Tech Mixer 2026
-  skip [maybe] Miami Law, Real Estate & Construction Networking Event
-  skip [maybe] The Blob and Bird-Apocalypse
-  KEEP [health] iGEM Information Session - virtual session
-  KEEP [health] Stronger Pelvic Floor
-  KEEP [health] Is Your Board Ready for 2027? AI, Risk, Resilience.
-  KEEP [health] SD Entry-Level Biotech Night
-  skip [maybe] 2027 Research Summit
-  skip [maybe] 'Occult Science' BSLS Winter Symposium 2027
-  KEEP [maybe] Online Assistive Technology Showcase (2)
-  skip [maybe] 2027 C.J. Lempera Endowed Lecture
-  skip [health] Baby Goat Bingoat: Bingo + Goats
-  KEEP [health] Philadelphia Healthcare, Pharma & Business Networking Event
-  skip [maybe] Chicago AI, Tech & Finance Networking Event
-  KEEP [health] Denver Healthcare, Pharma & Business Networking Event
-  skip [maybe] Seattle AI, Tech & Finance Networking Event
-  KEEP [health] What's Happening East of 101? A Biotech Speaker Series ft. S
-  KEEP [health] Botulinum Toxin Training - San Francisco, CA
-  KEEP [health] Botulinum Toxin Training - Alexandria, VA
-  KEEP [health] 2027 Neuro-Endocrine Pituitary Conference
-  KEEP [health] Entering the Dark Depths of the Hun and Po
-  KEEP [health] SADDS 2027 Great Expectations: Career Connections & Networki
-  KEEP [health] POLISH AMERICAN YOUTH ACADEMIC SUMMIT 2027
-  skip [health] Learn & Connect
-  KEEP [health] Make Golden Bread with Vita Yeast (Ages 10-14)
-  skip [maybe] Tri-Rail Day at the Phillip and Patricia Frost Museum of Sci
-  skip [health] Mental Health Meets Hip-Hop at the Harold Washington Cultura
-  KEEP [maybe] 2027 Vanderbilt Otolaryngology Symposium (48 th Annual Sisso
-  KEEP [health] 29th Annual Obstetric Ultrasound: Setting the Standard for 2
-  skip [health] The Checkout Lounge: Match My Therapist!
-  KEEP [maybe] Sunday Coffee and Beach Walk with Coach Mark
-  skip [health] The Neuroscience of Running
-  KEEP [health] PIQUED IRL: Heartbeat Summit at Lincoln Center
-  KEEP [maybe] Fight Like a Machine: The Future of the Human Body in War, w
-  KEEP [maybe] VFS' Creator Economy: Medical Illustration & Animation (onli
-  skip [health] TAMEST 2027 Annual Conference
-  skip [maybe] Denver AI & Tech Industry Professionals Networking Event
-  skip [maybe] Houston Tech, AI & Digital Innovation Networking Event
-  skip [maybe] Atlanta Tech, AI & Digital Innovation Networking Event
-  skip [maybe] LA Tech, AI & Digital Innovation Networking Event
-  skip [maybe] NYC Tech, AI & Digital Innovation Networking Event
-  skip [maybe] San Diego Tech, AI & Digital Innovation Networking Event
-  skip [maybe] SF Tech, AI & Digital Innovation Networking Event
-  skip [maybe] AI, Emerging Technologies & Business Innovation Networking C
-  skip [maybe] LA AI & Tech Startups, Investors, Innovators Networking Mixe
-  skip [maybe] Chicago AI & Tech Startups, Investors, Innovators Networking
-  skip [maybe] Miami AI & Tech Startups, Investors, Innovators Networking M
-  KEEP [health] Optimize Oncology Clinical Trial Design From Dose Finding to
-  skip [maybe] British Science Week: Developing Creativity in Primary Scien
-  KEEP [health] Women in Consciousness with Gaby Poler
-  KEEP [health] Expert Nurse Witness Academy: Become a Nurse or Midwife Expe
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking Chicago
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking Atlanta
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking Austin
-  skip [maybe] San Diego Women in Tech: Founders & Professionals Networking
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking LA
-  skip [maybe] Denver Women in Tech: Founders & Professionals Networking Ni
-  skip [maybe] Miami Women in Tech: Founders & Professionals Networking Nig
-  skip [maybe] Austin Women in Tech: Founders & Professionals Networking Ni
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking San Diego
-  skip [maybe] Atlanta Women in Tech: Founders & Professionals Networking N
-  skip [maybe] Chicago Women in Tech: Founders & Professionals Networking N
-  skip [maybe] Houston Women in Tech: Founders & Professionals Networking N
-  skip [maybe] LA Women in Tech: Founders & Professionals Networking Night
-  skip [maybe] NYC Women in Tech: Founders & Professionals Networking Night
-  skip [maybe] Women in AI, Tech & Digital Innovation Networking Houston
-  skip [maybe] SF Women in Tech: Founders & Professionals Networking Night
-  KEEP [health] 2027 Miami International Child & Adolescent Mental Health Co
-  KEEP [health] Adult Mental Health First Aid @ Friends Hospital
-  KEEP [health] Top Tips to make a successful application to Accelerate@Babr
-  skip [maybe] Headshots & Happy Hour
-  skip [maybe] Media and Business Networking | Elevating Your Potential - A
-  skip [maybe] Tech and Business Networking | Elevating Your Potential - Au
-  skip [maybe] Law and Business Networking | Elevating Your Potential - Aus
-  skip [maybe] Real Estate and Business Networking | Elevating Your Potenti
-  skip [maybe] Multi-Vertical Business Networking | Elevating Your Potentia
-  KEEP [health] Healthcare and Business Networking | Elevating Your Potentia
-  skip [maybe] Law and Business Networking | Elevating Your Potential - Lin
-  skip [maybe] Tech and Business Networking | Elevating Your Potential - Li
-  KEEP [health] Healthcare and Business Networking | Elevating Your Potentia
-  skip [maybe] Music and Business Networking | Elevating Your Potential - L
-  KEEP [health] Healthcare and Business Networking | Elevating Your Potentia
-  skip [maybe] Media and Business Networking | Elevating Your Potential - L
-  skip [maybe] Acting, Production & Business Networking - Los Angeles
-  skip [maybe] Tech and Business Networking | Elevating Your Potential - Lo
-  KEEP [health] Healthcare and Business Networking | Elevating Your Potentia
-  skip [maybe] Multi-Vertical Business Networking | Elevating Your Potentia
-  skip [maybe] Non-Profits and Business Networking | Elevating Your Potenti
-  skip [maybe] Finance and Business Networking | Elevating Your Potential -
-  skip [maybe] Real Estate and Business Networking | Elevating Your Potenti
-  skip [maybe] Law and Business Networking | Elevating Your Potential - Mia
-  daily LLM budget reached; the rest wait for tomorrow
-llm calls 220 (free cap 220/day), searches 30 (this month 460/900, free plan 1,000)
-dropped: {'not healthtech': 2831, 'past': 1, 'too far out': 344, 'no US city match': 73, 'duplicate': 55}
-scored 3923; 619 pass the healthtech filter for the site
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  skip [maybe] Launch Lab 2027 | Guest Registration
+  skip [maybe] Digital Inclusion Forum
+  skip [maybe] Certified Scrum Product Owner CSPO (IN-PERSON Washington DC)
+  skip [maybe] Denver Tech Startups Networking & Elevator Pitches Event
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking H
+  skip [maybe] Miami Tech Startups Networking & Elevator Pitches Event
+  skip [maybe] San Diego Tech Startups Networking & Elevator Pitches Event
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking M
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking C
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch LA
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch Housto
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch Chicag
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking A
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking D
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking L
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking N
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking S
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  skip [maybe] Tech Startups, Investors, Professionals Pitch & Networking S
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch Austin
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch Denver
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch Miami
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch NYC
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch San Di
+  skip [maybe] Tech Founders & Digital Innovation Networking & Pitch SF
+  skip [maybe] Austin Tech Founders, Startups & Innovators Networking Mixer
+  skip [maybe] NYC Tech Founders, Startups & Innovators Networking Mixer
+  skip [maybe] LA Tech Founders, Startups & Innovators Networking Mixer
+  skip [maybe] Chicago Tech Founders, Startups & Innovators Networking Mixe
+  skip [maybe] Houston Tech Founders, Startups & Innovators Networking Mixe
+  skip [maybe] Denver Tech Founders, Startups & Innovators Networking Mixer
+  skip [maybe] Chicago Tech Startups, Investors, Experts Networking & Pitch
+  skip [maybe] Miami Tech Founders, Startups & Innovators Networking Mixer
+  skip [maybe] San Diego Tech Founders, Startups & Innovators Networking Mi
+  KEEP [health] Northern Colorado Nurse Well-Being Conference
+  skip [health] Digital meeting: Quick Detection – Quick Decision
+  skip [maybe] BROOKLYN TECH EXPO - "TECH4LIFE" Edition -  Feb 9, 2027
+  skip [maybe] Secondary Science: Embedding oracy in the science classroom
+  KEEP [health] GW MED Talk: Atul Gawande, MD, MPH
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] Dental Interdisciplinary Considerations for Craniofacial Pat
+  KEEP [health] HealthX - Houston (Nursing) - Employer Ticket - 2/9
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  KEEP [health] Advancing Women in Science and Biotech
+  KEEP [health] Houston BioTech, Life Sciences, Healthcare Industry Networki
+  skip [health] Techno Sapiens
+  KEEP [health] Longevity Global Innovation Panel
+  KEEP [health] Entrepreneurs Roundtable 222 - New York City’s Longest-Runni
+  KEEP [maybe] TCM For Founders
+  KEEP [maybe] INSPIRE T1D: 1st Annual Exercise and T1D Conference (Online)
+  skip [maybe] 2027 Integrative Development, Regeneration and Repair Sympos
+  skip [health] Diagnosing Plant Problems: Building Trust, Better Recommenda
+  KEEP [health] ImmunoMark San Diego 2027: Immuno-Oncology & Biomarker Summi
+  KEEP [health] Egg Freezing, Egg Health, and Reproductive Timelines
+  skip [maybe] Tech Networking Event by Startup Valley in Boston
+  skip [maybe] Startup & Business Networking in Los Angeles
+  skip [maybe] AI & Tech Networking Event in Los Angeles by Ascent Valley
+  skip [maybe] Ops Builder Session NYC: Build the Tools Your Team Actually 
+  skip [maybe] Colorado AI Builders - Boulder Edition
+  KEEP [health] Reimagining Whole Life Carbon: Medical Imaging Equipment
+  skip [maybe] Surveying for Newts
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  llm error gemini-3.1-flash-lite HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+  llm HTTP 404 gemma-3-27b-it {
+  "error": {
+    "code": 404,
+    "message": "models/gemma-3-27b-it is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avai
+  free Gemini quota used up for today; remaining events wait for tomorrow's run
+llm calls 193 (free cap 220/day), searches 30 (this month 506/900, free plan 1,000)
+dropped: {'not healthtech': 2792, 'past': 19, 'too far out': 347, 'no US city match': 79, 'duplicate': 59}
+scored 3920; 624 pass the healthtech filter for the site
   calendar picks: 14
   approved submissions: 1
-site/index.html: 634 events (64 curated + scraped)
+site/index.html: 658 events (64 curated + scraped)
