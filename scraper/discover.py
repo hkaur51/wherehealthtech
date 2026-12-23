@@ -93,9 +93,26 @@ def resolve_all(links):
     return out
 
 
+def list_page_links(cfg):
+    """Public event-list pages (e.g. Cerebral Valley's events page): collect the event links on them."""
+    links = []
+    for p in cfg.get("event_list_pages", []):
+        html = get(p["url"], pause=0.5) or ""
+        found = []
+        for m in re.finditer(r'https?://(?:lu\.ma|luma\.com|partiful\.com/e|(?:www\.)?meetup\.com/[^/"\s]+/events|(?:www\.)?eventbrite\.com/e)/[A-Za-z0-9_\-/]+', html):
+            u = m.group(0).rstrip("/")
+            if re.search(r"(lu\.ma|luma\.com)/(discover|signin|home|create|calendar|user|explore|pricing)$", u):
+                continue
+            if u not in found:
+                found.append(u)
+        print(f"  {p['name']}: {len(found)} event links")
+        links += [(u, f"list:{p['name']}") for u in found[: p.get("max", 120)]]
+    return links
+
+
 def scrape(cfg):
     out, seen = [], set()
-    links = resolve_all(newsletter_links(cfg)) + search_links(cfg)
+    links = resolve_all(newsletter_links(cfg)) + list_page_links(cfg) + search_links(cfg)
     print(f"  discover: {len(links)} candidate links")
     for url, how in links:
         if over_time("discover"):

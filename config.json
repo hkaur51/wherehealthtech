@@ -128,7 +128,9 @@
   "cal-TX7EOzAD2OJswUs",
   "cal-xqT08yu6UzgH9fx",
   "cal-MpA9GMz5jRaKeJn",
-  "cal-ftCm1tx0EOoXGtb"
+  "cal-ftCm1tx0EOoXGtb",
+  "cerebralvalley",
+  "cerebral-valley"
  ],
  "eventbrite_queries": [
   "healthcare",
@@ -365,5 +367,11 @@
  "search_queries": [
   "healthtech event {city} {month}",
   "digital health meetup {city} {month}"
+ ],
+ "event_list_pages": [
+  {
+   "url": "https://cerebralvalley.ai/events",
+   "name": "Cerebral Valley"
+  }
  ]
 }
