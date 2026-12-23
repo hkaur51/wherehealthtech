@@ -167,75 +167,69 @@ run 2026-12-23T17:28:28Z
   luma: 1526 descriptions reused, 95 fetched
    1743 events from luma
 == eventbrite
-  ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
-  eventbrite ny--new-york       healthcare      +0
-  ! gave up on https://www.eventbrite.com/d/ny--new-york/health-tech/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/health-tech/
-  eventbrite ny--new-york       health-tech     +0
-  ! gave up on https://www.eventbrite.com/d/ny--new-york/digital-health/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/digital-health/
-  eventbrite ny--new-york       digital-health  +0
-  ! gave up on https://www.eventbrite.com/d/ny--new-york/biotech/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/biotech/
-  eventbrite ny--new-york       biotech         +0
-  !! www.eventbrite.com keeps refusing (405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/life-sciences/); skipping it for the rest of this run
-  ! gave up on https://www.eventbrite.com/d/ny--new-york/life-sciences/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/life-sciences/
-  eventbrite ny--new-york       life-sciences   +0
-  eventbrite ca--san-francisco  healthcare      +0
-  eventbrite ca--san-francisco  health-tech     +0
-  eventbrite ca--san-francisco  digital-health  +0
-  eventbrite ca--san-francisco  biotech         +0
-  eventbrite ca--san-francisco  life-sciences   +0
-  eventbrite ma--boston         healthcare      +0
-  eventbrite ma--boston         health-tech     +0
-  eventbrite ma--boston         digital-health  +0
-  eventbrite ma--boston         biotech         +0
-  eventbrite ma--boston         life-sciences   +0
-  eventbrite ca--los-angeles    healthcare      +0
-  eventbrite ca--los-angeles    health-tech     +0
-  eventbrite ca--los-angeles    digital-health  +0
-  eventbrite ca--los-angeles    biotech         +0
-  eventbrite ca--los-angeles    life-sciences   +0
-  eventbrite ca--san-diego      healthcare      +0
-  eventbrite ca--san-diego      health-tech     +0
-  eventbrite ca--san-diego      digital-health  +0
-  eventbrite ca--san-diego      biotech         +0
-  eventbrite ca--san-diego      life-sciences   +0
-  eventbrite il--chicago        healthcare      +0
-  eventbrite il--chicago        health-tech     +0
-  eventbrite il--chicago        digital-health  +0
-  eventbrite il--chicago        biotech         +0
-  eventbrite il--chicago        life-sciences   +0
-  eventbrite tx--austin         healthcare      +0
-  eventbrite tx--austin         health-tech     +0
-  eventbrite tx--austin         digital-health  +0
-  eventbrite tx--austin         biotech         +0
-  eventbrite tx--austin         life-sciences   +0
-  eventbrite ga--atlanta        healthcare      +0
-  eventbrite ga--atlanta        health-tech     +0
-  eventbrite ga--atlanta        digital-health  +0
+  eventbrite ny--new-york       healthcare      +40
+  eventbrite ny--new-york       health-tech     +28
+  eventbrite ny--new-york       digital-health  +26
+  eventbrite ny--new-york       biotech         +7
+  eventbrite ny--new-york       life-sciences   +26
+  eventbrite ca--san-francisco  healthcare      +40
+  eventbrite ca--san-francisco  health-tech     +28
+  eventbrite ca--san-francisco  digital-health  +26
+  eventbrite ca--san-francisco  biotech         +16
+  eventbrite ca--san-francisco  life-sciences   +19
+  eventbrite ma--boston         healthcare      +40
+  eventbrite ma--boston         health-tech     +28
+  eventbrite ma--boston         digital-health  +26
+  eventbrite ma--boston         biotech         +36
+  eventbrite ma--boston         life-sciences   +21
+  eventbrite ca--los-angeles    healthcare      +40
+  eventbrite ca--los-angeles    health-tech     +26
+  eventbrite ca--los-angeles    digital-health  +20
+  eventbrite ca--los-angeles    biotech         +4
+  eventbrite ca--los-angeles    life-sciences   +27
+  eventbrite ca--san-diego      healthcare      +40
+  eventbrite ca--san-diego      health-tech     +24
+  eventbrite ca--san-diego      digital-health  +22
+  eventbrite ca--san-diego      biotech         +26
+  eventbrite ca--san-diego      life-sciences   +15
+  eventbrite il--chicago        healthcare      +40
+  eventbrite il--chicago        health-tech     +26
+  eventbrite il--chicago        digital-health  +25
+  eventbrite il--chicago        biotech         +3
+  eventbrite il--chicago        life-sciences   +26
+  eventbrite tx--austin         healthcare      +40
+  eventbrite tx--austin         health-tech     +26
+  eventbrite tx--austin         digital-health  +21
+  eventbrite tx--austin         biotech         +3
+  eventbrite tx--austin         life-sciences   +19
+  eventbrite ga--atlanta        healthcare      +37
+  eventbrite ga--atlanta        health-tech     +30
+  eventbrite ga--atlanta        digital-health  +26
   eventbrite ga--atlanta        biotech         +0
-  eventbrite ga--atlanta        life-sciences   +0
-  eventbrite tn--nashville      healthcare      +0
-  eventbrite tn--nashville      health-tech     +0
-  eventbrite tn--nashville      digital-health  +0
+  eventbrite ga--atlanta        life-sciences   +25
+  eventbrite tn--nashville      healthcare      +23
+  eventbrite tn--nashville      health-tech     +30
+  eventbrite tn--nashville      digital-health  +16
   eventbrite tn--nashville      biotech         +0
-  eventbrite tn--nashville      life-sciences   +0
-  eventbrite nv--las-vegas      healthcare      +0
-  eventbrite nv--las-vegas      health-tech     +0
-  eventbrite nv--las-vegas      digital-health  +0
+  eventbrite tn--nashville      life-sciences   +28
+  eventbrite nv--las-vegas      healthcare      +27
+  eventbrite nv--las-vegas      health-tech     +32
+  eventbrite nv--las-vegas      digital-health  +32
   eventbrite nv--las-vegas      biotech         +0
-  eventbrite nv--las-vegas      life-sciences   +0
-  eventbrite dc--washington     healthcare      +0
-  eventbrite dc--washington     health-tech     +0
-  eventbrite dc--washington     digital-health  +0
-  eventbrite dc--washington     biotech         +0
-  eventbrite dc--washington     life-sciences   +0
-  eventbrite pa--philadelphia   healthcare      +0
-  eventbrite pa--philadelphia   health-tech     +0
-  eventbrite pa--philadelphia   digital-health  +0
-  eventbrite pa--philadelphia   biotech         +0
-  eventbrite pa--philadelphia   life-sciences   +0
-  eventbrite wa--seattle        healthcare      +0
-  eventbrite wa--seattle        health-tech     +0
-  eventbrite wa--seattle        digital-health  +0
+  eventbrite nv--las-vegas      life-sciences   +24
+  eventbrite dc--washington     healthcare      +40
+  eventbrite dc--washington     health-tech     +32
+  eventbrite dc--washington     digital-health  +31
+  eventbrite dc--washington     biotech         +7
+  eventbrite dc--washington     life-sciences   +32
+  eventbrite pa--philadelphia   healthcare      +40
+  eventbrite pa--philadelphia   health-tech     +28
+  eventbrite pa--philadelphia   digital-health  +24
+  eventbrite pa--philadelphia   biotech         +5
+  eventbrite pa--philadelphia   life-sciences   +28
+  eventbrite wa--seattle        healthcare      +40
+  eventbrite wa--seattle        health-tech     +35
+  eventbrite wa--seattle        digital-health  +30
   eventbrite wa--seattle        biotech         +0
   eventbrite wa--seattle        life-sciences   +0
   eventbrite fl--miami          healthcare      +0
