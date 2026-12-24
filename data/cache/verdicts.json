@@ -73350,5 +73350,739 @@
   "fp": "fdbbacd7dfa0",
   "triage": "health",
   "researched": []
+ },
+ "luma:evt-BkN03c7JNZ0WBjV": {
+  "fp": "6c40a632d60a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ynXMPVCs9mVPtpG": {
+  "fp": "9c1743545fe0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-b3SyxLfao6TR6V5": {
+  "fp": "cde852b23ebe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-hOKZET62nDGBLaZ": {
+  "fp": "5008c39a64a8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-LCPoFtbrzu3nsK3": {
+  "fp": "90ea0a6fde3d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AEppMKJFQ1DXWC3": {
+  "fp": "76d6a5b32773",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZTNFPOtgICEQ0qL": {
+  "fp": "4d952569f0c0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-IIXxVU2Y4WeeXyb": {
+  "fp": "4787618c9fa5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-PDoBlHLYlnfMAkM": {
+  "fp": "1cec2313d9a9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-rYy4grFI8s5kFF9": {
+  "fp": "7dad93b3cd77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xT0J4AjsDa4EIhN": {
+  "fp": "284d9db59699",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RQyQ7OEdtFmVNhH": {
+  "fp": "ec71ceb38dfd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-qwbVGQ5E3cR3VhZ": {
+  "fp": "78e82920dc0f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pcSEjhXUGN1zIyl": {
+  "fp": "019aa58a062d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-zlSi7p5EC5ygeWQ": {
+  "fp": "4bc67a6b0660",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-insuQEitzJHswOy": {
+  "fp": "f15710f1fe7e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-nm8EBgBenCrpfZ9": {
+  "fp": "f15710f1fe7e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BQFs58ddJorz9ao": {
+  "fp": "ee8069c2c7c6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-MIVMBuH1PAxsC6W": {
+  "fp": "3f984285aaf6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-06rmzMGpMfqu4QG": {
+  "fp": "417361da7e77",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pob7xNtfCEdFQ3q": {
+  "fp": "b8a303ef2595",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-AZmHKuk0zgOpia0": {
+  "fp": "b2ed5e5a3bc8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jeyAh6XXe1vDDtE": {
+  "fp": "53525d2ee038",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lsA94HZypaOFVpw": {
+  "fp": "87db2ae4db16",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-OjMxxWTqXlihw6u": {
+  "fp": "6d158b3d229d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lsyLosX6lyaQnal": {
+  "fp": "40a93e0f11da",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-63HiwMdSNnnEmq4": {
+  "fp": "965368017d95",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xEqFbNnoG9kUKAX": {
+  "fp": "5a6f8e6e8462",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-kytdHhEX3GixwUb": {
+  "fp": "bb066701d7ec",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-NKHEwCLqlAz1gQ0": {
+  "fp": "e8a5f9d76929",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-raKlQ6zhYSap7Iw": {
+  "fp": "609af5db564a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-wXmkfIpbv84pNoo": {
+  "fp": "1a4931780ab9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-f5wy4tChVM16Tgq": {
+  "fp": "9593937b5435",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-pV9LwWAF7tqw2T2": {
+  "fp": "8f84fe9b61fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jJWm9qNlCGTVMd5": {
+  "fp": "43e09857d9c0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-yOyz37PTY93n1Hi": {
+  "fp": "764ef000affc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-y2vZzYBNKeGyjWh": {
+  "fp": "7ce2083fb368",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-OYA3nXZLyJ4qHzS": {
+  "fp": "746b86cfe4f5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-F4DaAozEFUznfxg": {
+  "fp": "22834459d515",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-2nvVcNMxFHhM4oc": {
+  "fp": "5258b2466b54",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Txl5XJxoMBRMH9p": {
+  "fp": "94706895417b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xfUECDIHpJ5XJ7G": {
+  "fp": "d0db0ab52f95",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-KtjidCj7qWTEptK": {
+  "fp": "5c4d8b08a53a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-IOiufrSZUbIfLq6": {
+  "fp": "e95e5ba6bd0d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Wde6i703P0j6yb3": {
+  "fp": "45aaeb7390f3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-D5FLCXV5T3148Ne": {
+  "fp": "7708d45d8a91",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-wmtVcY7sEfyE7xR": {
+  "fp": "0590447a3bde",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-QvH5ncpl6QuvQ5y": {
+  "fp": "965a9dee4211",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Tvhoqvo47E71Y1b": {
+  "fp": "a623bbe27abf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-zCbahszZ7JvKY6G": {
+  "fp": "a4a30cf41cbf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bV9k0rNJ6OAYBMR": {
+  "fp": "7c2ad007b84f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZgySYV1qWHck1V6": {
+  "fp": "9022c354f08e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-kKN1sJaayjIJa0o": {
+  "fp": "938a106c1ece",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9Lsc7sZPBzVJ1de": {
+  "fp": "2f7ec719874d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004503610258": {
+  "fp": "23bfefe16096",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/san-francisco-health-and-wellness-having-fun-a-meetup-group/events/317710610/": {
+  "fp": "933a2bee63fa",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/baychi/events/317782288/": {
+  "fp": "b423d71d9e20",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/healing-movements-healthy-living-meetup/events/317942817/": {
+  "fp": "d5e368b64837",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/laughter-exercise-san-diego/events/317888220/": {
+  "fp": "e09d5a6acda5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/fab-lab-san-diego/events/312350906/": {
+  "fp": "783dce340491",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/chicago-tech-talk-for-entrepreneurs/events/317764606/": {
+  "fp": "99f1b53f4a9a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/communities-for-recovery/events/317705693/": {
+  "fp": "2001277c8acf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-psychics/events/317867098/": {
+  "fp": "3683fec78792",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-social-30s-40s/events/317737203/": {
+  "fp": "09056e59c6ab",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/dmv-women-wealth-meetup-group/events/317381882/": {
+  "fp": "df030b28a6a5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/https-108community-org/events/317783205/": {
+  "fp": "3ba94665e1e7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/pgparks-health-and-wellness/events/317729744/": {
+  "fp": "f89ead11827b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/luminis-health-community-health-improvement/events/316983279/": {
+  "fp": "91128b7da4b8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/west-coast-machine-learning-meetup/events/315814939/": {
+  "fp": "7ff4a6fad087",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/ac-cdg/events/317703393/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "327f1a23c362",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/nyc-search/events/317598621/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general virtual networking meetup for AI, data science, and tech professionals organized by Analytics.Club NYC Search & Discovery, with no healthcare, health tech, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "327f1a23c362",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/ac-sfo/events/317709573/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "327f1a23c362",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/ac-lhr/events/316209948/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general AI and data meetup hosted by Analytics.Club London with no healthcare, health tech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "327f1a23c362",
+  "triage": "maybe",
+  "researched": []
  }
 }
