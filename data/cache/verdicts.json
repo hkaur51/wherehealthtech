@@ -86726,5 +86726,2456 @@
   "fp": "379727feab00",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-jhalo2MJqknul3H": {
+  "fp": "3b94c5bb2f1d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-L3Oz9A83tEjMDiC": {
+  "fp": "b5f15f4f7fba",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7tx3FG6IK0G3iRP": {
+  "fp": "e29b2a79bc86",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-qd6hCXfEfYljWOe": {
+  "fp": "bf3cc440387a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-L4SbR2zimkuLxIB": {
+  "fp": "5eba02b2eac1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-0J99HVHo9d9MQqR": {
+  "fp": "5e526840ee22",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-oslIHVbcmHjQNi4": {
+  "fp": "24d63b0e095f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-mIa90Gn9l42IBaj": {
+  "fp": "2e4470fd61ae",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bu3I6Mc2i3zAgLJ": {
+  "fp": "283664e77432",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7qc3L30CUnwlabw": {
+  "fp": "b667a8e5e755",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7Ycm8tOK4eAUe2o": {
+  "fp": "c8a1ace8d693",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-qOnTX0Sc3CfbGIv": {
+  "fp": "58e27404dab2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-neHDsVyBRAWYyvb": {
+  "fp": "ec88baf9157d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-uZZQFl0eBKMA9tq": {
+  "fp": "52f6ad4207fd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-6iQDxhrAUJyI0CB": {
+  "fp": "2d0ac8728c52",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-PeAEAxRKSyXOx5t": {
+  "fp": "a457a04ce3a3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lsISdjMs3s4w1ai": {
+  "fp": "ba4fb342f7ab",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-D9H6QiLtzKQCurU": {
+  "fp": "abe4143fd11b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BkDwQoNmaBHIipp": {
+  "fp": "2d5e3fc284df",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xRB1FhMVmfMqk1N": {
+  "fp": "24f8f7e297a7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Ah3VeIuPuNbnMIf": {
+  "fp": "60460cef1314",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-7K7uiK0Q44gSC9n": {
+  "fp": "da3cabcc60e2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bHfIrNf1lDcnkGS": {
+  "fp": "5320e698e850",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-JF0LKPnw6qbBPHF": {
+  "fp": "4b4cc230c1d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Zd5ukyenrvkL1v5": {
+  "fp": "bf5dbd31ff00",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-eAVQPbocptBD5y1": {
+  "fp": "096ba07b230b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-uDJj4Z1PRi8cuPD": {
+  "fp": "1818536bc68f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-SSZwuGPKpqZLe0V": {
+  "fp": "a300b2755c2e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-iuAKkih1U36kime": {
+  "fp": "eab79c6eb3b7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006895653925": {
+  "fp": "cfe4b787354e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006899933726": {
+  "fp": "57d0969629cf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002893618730": {
+  "fp": "989a9554c2dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002893899570": {
+  "fp": "bbfbcf6ecb18",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007172939293": {
+  "fp": "13a28b507f18",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2005673961811": {
+  "fp": "6ef31817c97f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2007163927338": {
+  "fp": "40f0a9c0cebe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2004315386275": {
+  "fp": "bb007ff82b0e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2003210378166": {
+  "fp": "196645729c98",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/health-wellness-marin-meetup-group/events/315942086/": {
+  "fp": "2340cbaa72b8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/love-on-a-leash-san-diego-central-chapter/events/317434405/": {
+  "fp": "7bb893d283ff",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/love-on-a-leash-san-diego-central-chapter/events/317261877/": {
+  "fp": "424bc24fefbf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-board-walks-chicago/events/317361497/": {
+  "fp": "7bea9b48cc84",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/quantum-computing-chicago-illinois-and-beyond/events/317912513/": {
+  "fp": "91850aca1f57",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-board-walks-atlanta/events/316809156/": {
+  "fp": "d0b757b8cc2b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-activities-adventures/events/317794073/": {
+  "fp": "c7d0ca30b4fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/the-nashville-microsoft-azure-users-group/events/317501302/": {
+  "fp": "96104f5f4edf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-tech-builders/events/317934193/": {
+  "fp": "0705e63095f6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/inflectra-dc/events/317848915/": {
+  "fp": "3a8bee6dfd06",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ORpels9l0NHmhq7": {
+  "fp": "5f115f282b76",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/peak-brain/events/317739493/": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Explore mindfulness, neuroscience, and self-improvement techniques aimed at optimizing brain health in this interactive session. The event is hosted by Peak Brain LA, a neurotech gym and global leader in neurofeedback and QEEG services offering brain mapping, neurofeedback, and mindfulness instruction. It suits clinicians, founders, researchers, and individuals interested in practical applications of neuroscience and brain performance.",
+  "evidence": [
+   "Event organizer: Peak Brain LA",
+   "Peak Brain LA (Peak Brain Institute): neurotech gym and global leader in neurofeedback, QEEG services, and mindfulness instruction",
+   "Topic: mindfulness, neuroscience, and self-improvement techniques to optimize brain health"
+  ],
+  "fp": "e57af677b601",
+  "triage": "health",
+  "researched": []
+ },
+ "web:https://www.meetup.com/handsonprogrammingevents/events/317907095/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on technical debugging of AI hallucinations and open-weight models. As the organizer and topic do not involve healthcare, life sciences, or health technology professionals, it does not align with the focus of wherehealthtech.com.",
+  "evidence": [
+   "The event organizer, Silicon Valley Hands On Programming Events, focuses on general statistics, AI, and ML.",
+   "The event description covers debugging hallucinations with open-weight models and colab GPUs.",
+   "No hosts or speakers with backgrounds in healthcare, health tech, or life sciences are listed."
+  ],
+  "fp": "ecb538c9f90f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-iB9lD6yJ8CFTvKq": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5695600ba881",
+  "triage": "maybe",
+  "researched": [
+   "Arshi Chadha",
+   "Arshi Chadha",
+   "Yossi Eliaz",
+   "Arshia Bajaj"
+  ]
+ },
+ "luma:evt-pttfPJoveqcUZAT": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f1d984c5e5a1",
+  "triage": "maybe",
+  "researched": [
+   "Gidi Meital",
+   "Yuval Bekerman"
+  ]
+ },
+ "luma:evt-zPovqfF0HJcHSps": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "81164129449f",
+  "triage": "maybe",
+  "researched": [
+   "Mike Russell",
+   "Mike Russell"
+  ]
+ },
+ "luma:evt-gbRNB6z2jgAog7J": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "This workshop, led by Vaibhav Ali—an MD/MBA who supports healthcare innovation as an investor—explores how to deploy autonomous AI agents for administrative tasks. Attendees will learn how to automate workflows like inbox triage and reporting, which can help streamline operations. It suits clinicians, health tech founders, and researchers looking to integrate agentic AI into their professional practices to save time on manual work.",
+  "evidence": [
+   "Vaibhav Ali: MD/MBA and investor in healthcare innovation"
+  ],
+  "fp": "4ca6e6cc092d",
+  "triage": "maybe",
+  "researched": [
+   "Vaibhavv Ali",
+   "Vaibhavv Ali"
+  ]
+ },
+ "luma:evt-mNTduJSkhcRSoSY": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses entirely on AI infrastructure, governance, and workflow automation for finance and enterprise technology leaders. It does not touch upon healthcare, health tech, or life sciences. It suits senior finance and technology executives exploring enterprise AI deployment.",
+  "evidence": [
+   "Event topic is AI in finance and infrastructure for adoption, aimed at CFOs, CTOs, and finance operations leaders."
+  ],
+  "fp": "75a2303f60b1",
+  "triage": "maybe",
+  "researched": [
+   "Lionel Sim",
+   "Carl Dimick Enyegue"
+  ]
+ },
+ "web:https://www.meetup.com/palo-alto-ai-business-vibes/events/317811743/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "60aa8336794f",
+  "triage": "maybe",
+  "researched": [
+   "Monisha"
+  ]
+ },
+ "luma:evt-IIrwTXLdLnLTc3j": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0ba041dc1d9b",
+  "triage": "maybe",
+  "researched": [
+   "Jonathan K"
+  ]
+ },
+ "luma:evt-U3xvQcAbtASlKsA": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "121c7c051b16",
+  "triage": "maybe",
+  "researched": [
+   "The AI Collective",
+   "Abhishek Kumar",
+   "Sana Bagersh"
+  ]
+ },
+ "web:https://www.meetup.com/the-ai-business-society/events/317707395/": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Shai Reichert, co-founder of The Experience Design Studio (XDS), which provides design and engineering services for healthcare, medtech, biotech, and life sciences brands, will demonstrate how to build a professional website using AI. This session is practical for healthtech founders and life sciences entrepreneurs who need to establish a digital presence quickly without professional web design support. It suits early-stage founders and researchers looking to communicate their work effectively to patients, investors, or partners.",
+  "evidence": [
+   "Shai Reichert: co-founder of The Experience Design Studio (XDS), an AI-fluent design and engineering studio for healthcare, medtech, biotech and life sciences brands.",
+   "Event topic: Launching a business site using AI tools."
+  ],
+  "fp": "9cabb954669a",
+  "triage": "maybe",
+  "researched": [
+   "Shai"
+  ]
+ },
+ "luma:evt-VzCGAUnWc7OXT2b": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is a general meetup for freelancers and solo business owners to discuss how AI and technology have changed their work over the year, hosted by a freelance web designer. It is not connected to healthcare, health tech, or life sciences. It suits independent service providers and freelancers looking to reflect on business tech trends.",
+  "evidence": [
+   "Event description focuses on a meetup for freelancers and solo business owners discussing AI in business.",
+   "Host Daria is a freelance web designer running designwithdaria.com, with no stated healthcare or life sciences role or focus in the evidence."
+  ],
+  "fp": "3257972ed761",
+  "triage": "maybe",
+  "researched": [
+   "Daria",
+   "Daria"
+  ]
+ },
+ "luma:evt-cfSWOmDTX2wky0b": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "This workshop features movement and mindfulness led by Danyel Brisk, founder of Brisk AI Solutions, which builds AI and workflow automation systems for health practices and wellness centers. It suits wellness practitioners and holistic health founders looking to unwind and connect.",
+  "evidence": [
+   "Event leader Danyel Brisk: founder of Brisk AI Solutions, which builds AI and workflow automation systems for health practices and wellness centers"
+  ],
+  "fp": "dd937078f97f",
+  "triage": "maybe",
+  "researched": [
+   "Ian Mevorach",
+   "Danyel Brisk"
+  ]
+ },
+ "luma:evt-QjtJxXWVaLSrPSo": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "This event focuses on general technology, robotics, and entertainment in connection with CES. It features a general marketing agency and entertainment figures rather than healthcare, health tech, or life sciences professionals or topics. It suits general tech enthusiasts and brand leaders rather than healthcare practitioners or biotech founders.",
+  "evidence": [
+   "Event description: general tech, robotics demos, and entertainment guests",
+   "Host NotJustAgency: global creative marketing agency"
+  ],
+  "fp": "0e71a8369937",
+  "triage": "maybe",
+  "researched": [
+   "NotJustAgency",
+   "Natasha Henstridge",
+   "Tracie May-Wagner"
+  ]
+ },
+ "luma:evt-7PaDtUDUxC8PwyX": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4a5e5f92dd66",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-V2PIOAxFquLWuaI": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b5086c3f36bf",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-DCtrtETMkw8Ab22": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.85,
+  "why_go": "This pitch session features early-stage companies emerging from research, including QuantaQube, an AI platform for predicting orthodontic treatment outcomes, and PROFUSIO, which builds an extended depth-of-field computational imaging module. It suits investors, corporate partners, and founders looking to scout early-stage innovations in digital health and imaging from Korean university labs. Registration requires a valid CES 2027 badge and host approval from SID Partners, a startup accelerator.",
+  "evidence": [
+   "QuantaQube: AI platform for predicting orthodontic treatment outcomes",
+   "PROFUSIO: extended depth-of-field computational imaging module (CES 2027 Best of Innovation, Imaging)",
+   "SID Partners, a Korean startup accelerator"
+  ],
+  "fp": "67126105b42c",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-5aXHqmGyTf4R38O": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "aac6d8dbaf53",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/flushingtech/events/317901665/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "006ee3d1a2ec",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-k859SsgFiaWoMa6": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f970ee07cc2f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-JFpmxUJm7MIxSQB": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Hear Zeena Khazendar, a medical student at Stanford University, share firsthand insights on coordinating international medical evacuations for children with cancer from Gaza. The session also features a virtual discussion with a young Gaza volunteer who provided care at North Gaza's last remaining pediatric oncology hospital when no physicians were left. It suits clinicians, researchers, and students interested in humanitarian medicine, emergency care delivery, and global health logistics.",
+  "evidence": [
+   "Event topic: Medical evacuations out of Gaza",
+   "Zeena Khazendar: Stanford MD candidate and medical evacuation coordinator",
+   "Speaker involvement with pediatric oncology hospital patients in Gaza"
+  ],
+  "fp": "b40139b8ffcc",
+  "triage": "health",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/ascent-valley-startup-tech-ai-networking-boston/events/317602901/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup networking meetup with no specified healthcare, healthtech, or life sciences focus or participants mentioned in the evidence."
+  ],
+  "fp": "2962e232de47",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/austin-startup-pitch-and-networking-group/events/317775462/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "146b68679da8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-ptEV5myTvF8eFlv": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5164d71c95ea",
+  "triage": "maybe",
+  "researched": [
+   "Ian Mevorach",
+   "Danyel Brisk"
+  ]
+ },
+ "eventbrite:2005637909979": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "956504eb7732",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005638855808": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general startup and networking event with no mention of healthcare, health tech, or life sciences in the description, hosts, or organizers."
+  ],
+  "fp": "57deccb78241",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006928885321": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect directly with employers hiring across the Chicago healthcare sector. Discuss open clinical, administrative, and support roles with local organizations. It suits job seekers, healthcare professionals, and students looking to advance their careers in the region.",
+  "evidence": [
+   "Event name: Chicago Healthcare Job Fair",
+   "Description: Hiring in Chicago?"
+  ],
+  "fp": "f27b4a30ccf7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006931714784": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Explore career opportunities in the healthcare sector around the King of Prussia area. Meet local employers looking to fill open roles in clinical and support positions. It suits job seekers, healthcare professionals, and students looking to enter or advance within the local health industry.",
+  "evidence": [
+   "Event name: King of Prussia Healthcare Job Fair",
+   "Description: Hiring in King of Prussia?"
+  ],
+  "fp": "6a2a1d5f4867",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007093246931": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0f2adc2599db",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005665756268": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Learn about co-op and work experience opportunities in health sciences through this virtual information session. It suits students looking to gain practical experience in the health sector. The session provides details on how to navigate co-op placements within science and health fields.",
+  "evidence": [
+   "Event topic covers Health Sciences co-op opportunities",
+   "SFU Science, Environment & Health Sciences Co-op Information Session"
+  ],
+  "fp": "c0e41e31394e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007575812297": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general laboratory workflow automation without any stated connection to healthcare, health tech, or life sciences in the evidence provided."
+  ],
+  "fp": "c7c946bb1dcf",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007589892411": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Laboratories in research, biotech, and clinical diagnostics often get slowed down by repetitive manual processes. This session explores ways to streamline those workflows using automation to save time and resources. It suits lab managers, researchers, and operations leads looking to modernize their daily experimental or diagnostic pipelines.",
+  "evidence": [
+   "Event title: Making Laboratory Workflows More Efficient Through Automation",
+   "Description mentions laboratories relying on repetitive tasks that consume time and resources"
+  ],
+  "fp": "c7c946bb1dcf",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-YApTGpShL66mugc": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Hear from innovators building solutions for aging and longevity, including Liz Scully, Co-founder and CEO of January, which handles death-care services in metro Atlanta; Mike Forrest, Founder and CEO of Alma My Friend, which builds an AI companion to combat loneliness and guard against scams; and Jay Zigmont, Founder and CEO of Childfree Trust, an estate and fiduciary solution for childfree individuals. It suits founders, researchers, and funders working in longevity, senior care, and health tech who want to connect with the local ecosystem.",
+  "evidence": [
+   "Event focuses on the future of aging and longevity",
+   "Liz Scully: Co-founder and CEO of January, which handles post-death services in metro Atlanta",
+   "Mike Forrest: Founder and CEO of Alma My Friend, which builds an AI companion to combat loneliness and fraud",
+   "Jay Zigmont: Founder and CEO of Childfree Trust, which provides estate and fiduciary solutions"
+  ],
+  "fp": "54aa4ad928c1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000031907274": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7f9b036563f6",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000031927334": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, or life sciences topic, hosts, speakers, or attendees mentioned in the event data."
+  ],
+  "fp": "98b890d04552",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000032935349": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "73b0b26b9549",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000032942370": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0170ddb44f4d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2000033107865": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fedf192cc2c7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005717174060": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "d755974ce518",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006811507240": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This dinner program covers orthostatic hypotension and safe mobility with oncology patients, offering local professional education and networking. It suits clinicians, nurses, and healthcare providers working in oncology or patient mobility who want to connect with peers and expand their clinical knowledge.",
+  "evidence": [
+   "Event topic: Orthostatic Hypotension & Safe Mobility With Onc Pts",
+   "Organizer: SFBAONS (San Francisco Bay Area Oncology Nursing Society implied by acronym)"
+  ],
+  "fp": "355cc3d931e2",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007908539493": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals working in communications and public relations across healthcare, biopharma, life sciences, and health tech. Share strategies and kick off the new year with peers navigating similar industry communication challenges. It suits PR and communications professionals, marketers, and founders in health tech, biotech, and healthcare.",
+  "evidence": [
+   "Event focused on healthcare, biopharma, life sciences, and health tech communication and PR"
+  ],
+  "fp": "5e6b5573cfbd",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005427377270": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "13ad475d511e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007664083318": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn how innovative, non-invasive circulation technology like EECP works to support healthy aging and improve blood flow. Suitability: Ideal for health-conscious individuals, researchers, and clinicians interested in non-invasive cardiovascular health solutions.",
+  "evidence": [
+   "Event topic: The Power of Blood Flow — Use It or Lose It!",
+   "Description mentions healthy aging and non-invasive circulation technology (EECP) with Dr. R"
+  ],
+  "fp": "ca87ba06e970",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004503512967": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "91803c7341d0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006725979424": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a film, media, and TV networking event with no healthcare, healthtech, tech-for-health, or life sciences topics, hosts, speakers, or judges."
+  ],
+  "fp": "863afd15aae4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-EkhZgwDc5VDbXaJ": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event about IPO preparation for general growth-stage companies.",
+   "Host Asaf Wolff: President of Bereisheet Tech, a non-profit community connecting Israeli and American tech ecosystems."
+  ],
+  "fp": "9a99d83344dd",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004098062253": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "This certification course focuses on equipping practitioners with the skills to treat critically ill patients in a cardiac surgery unit. It suits clinicians and healthcare professionals seeking certification or recertification in advanced life support for critical cardiac care. It is relevant for hands-on clinical practice in hospital environments.",
+  "evidence": [
+   "Event name: Cardiac Surgery Unit Advanced Life Support Provider Course",
+   "Description: certification/recertification course that aims to empower all practitioner with confidence in treating critically ill patients"
+  ],
+  "fp": "7816848c0c31",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004915348779": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This session explores how artificial intelligence intersects with brain health and longevity, balancing everyday benefits like productivity against risks such as over-reliance. It suits individuals interested in the practical impacts of emerging technology on cognitive well-being and aging. It is relevant for those tracking how digital tools influence personal health and daily life.",
+  "evidence": [
+   "Event title: AI, Brain Health, and Longevity",
+   "Description mentions AI, daily life risks like scams and over-reliance, and benefits like productivity"
+  ],
+  "fp": "49826c6ff609",
+  "triage": "maybe",
+  "researched": []
+ },
+ "localist:calendar.mit.edu:54860761454223:2027-01-21": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "dc19d5d121a4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007772014142": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "57424c5d61d9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007342470365": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This global summit focuses on advancing rare disease therapies and launching new research accelerators while centering families in the drug development process. It suits researchers, biotech founders, and clinicians working in rare diseases who want to align clinical efforts with patient advocacy and accelerated therapy pipelines.",
+  "evidence": [
+   "Event name: Rare Disease Summit",
+   "Description: A global summit advancing rare disease therapies, putting families at the heart of research and launching Rare Disease Accelerators."
+  ],
+  "fp": "67a233a80573",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-kVPzlH5BrKs8Xi7": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general yoga and mindfulness class with no health tech, digital health, clinical medicine, or life sciences focus or participants."
+  ],
+  "fp": "d1782fead4e8",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-QXQ3vnuk3vbKeLq": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7ce306ef8e46",
+  "triage": "maybe",
+  "researched": []
+ },
+ "localist:calendar.gwu.edu:54856746178953:2027-01-21": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "Hear about funding opportunities for bold, transformative research in biotechnology, aging, and devastating diseases from Rafid Fadul, MD, MBA, Chief Medical Officer at Advanced Research Projects Agency for Health (ARPA-H), which funds high-impact biomedical and health research. It suits researchers, founders, and innovators seeking non-dilutive grant funding for high-risk, high-reward health solutions. Despite the city listing, the description notes this is a virtual event.",
+  "evidence": [
+   "Rafid Fadul, MD, MBA, Chief Medical Officer at ARPA-H",
+   "Event focuses on ARPA-H grants for biomedical and health research, biotechnology, reversing aging, and defeating devastating diseases"
+  ],
+  "fp": "bc704d0c1fed",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006133956668": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect with practitioners, innovators, and investors to discuss the evolving landscape of psychedelic care and mental health treatments. Explore emerging trends and network with peers focused on healthcare innovation in the Boston area. Suited for clinicians, healthcare innovators, and investors interested in the future of therapeutics.",
+  "evidence": [
+   "Event topic: The Future of Psychedelic Care",
+   "Target audience: healthcare innovators, enthusiasts, practitioners, and investors"
+  ],
+  "fp": "a7faa17fcb0d",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004498009506": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "eca7c07d828d",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007575238581": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general AI meetup with no healthcare, health tech, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "d9f7b47a148e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "meetup:https://www.meetup.com/chitownbio/events/317957793/": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "This meetup brings together people interested in bioinformatics for discussions and community connection. It suits researchers, students, and practitioners working in computational biology and life sciences looking to connect with local peers.",
+  "evidence": [
+   "Event name: ChiTownBio Presents: Chicago Open Bioinformatics",
+   "Description mentions the Chicago Bioinformatics Club"
+  ],
+  "fp": "f5a43ffddb36",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007429561858": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2fcbec2d3a92",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-5eESFCaxENIfg1A": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about knitting a mug cozy for beverages with instructor Emily H.",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, or speakers mentioned in the evidence."
+  ],
+  "fp": "2d49eacfc1d1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-9BMbXqAXwBqwjRm": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is 'Sound Bowl & Chill', a social and relaxing evening featuring sound bowl meditation and journaling with no health tech, life sciences, or healthcare topics or participants mentioned."
+  ],
+  "fp": "4fda68e3d311",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006100122469": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "4d9047882bbe",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007776234766": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Annual event exploring industry and nonprofit careers for PhDs in Behavioral and Brain Sciences. It suits graduate students and researchers looking to transition from academia into brain and behavioral science fields. This is relevant because the event's core topic focuses directly on behavioral and brain sciences.",
+  "evidence": [
+   "Event topic: careers for PhDs in Behavioral & Brain Sciences"
+  ],
+  "fp": "4130bd97a95e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-v1qE1927KlFFINx": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Explore how artificial intelligence and emerging technologies are reshaping investment, innovation, and clinical outcomes in women's health. The discussion covers how investors evaluate the clinical, regulatory, and commercial success of AI-enabled solutions while navigating real-world deployment challenges. This event suits founders, investors, and researchers focused on health technology and women's health innovations.",
+  "evidence": [
+   "Event topic: 'AI and emerging technologies reshaping women's health'",
+   "Host: Springboard Enterprises, nonprofit catalyst where founders, investors, advisors and donors build the future of health and technology together"
+  ],
+  "fp": "30d22efb9edf",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006591317647": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2cf9d0e3169e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-aNeAu0D37p3aniQ": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "At this inaugural hackathon hosted by PLAiGround, the Pediatric Lab for AI, participants will tackle challenges across early childhood, chronic disease, and adolescent mental health using artificial intelligence. Attendees will hear from experts and collaborate in groups over two days to build solutions for pediatric care. It suits clinicians, students, engineers, designers, founders, and healthcare leaders looking to apply AI to children's health.",
+  "evidence": [
+   "Event name: PLAiGround Hackathon",
+   "Organizer: PLAiGround (Pediatric Lab for AI)",
+   "Topic: explore how AI can thoughtfully be used to advance pediatric care",
+   "Tracks include early childhood, chronic disease, and adolescent mental health"
+  ],
+  "fp": "85ddda06f952",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002633528794": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1c9f86d4c189",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-zQDKHbnDnQ8nTzC": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event is a free, hands-on science program for children ages 5 to 11 featuring general experiments. It does not feature healthcare, health tech, tech-for-health, or life sciences topics, nor are any speakers or hosts connected to these fields.",
+  "evidence": [
+   "Event is hands-on science for children ages 5 to 11",
+   "Host is Hermosa Beach Friends of the Library, which promotes literacy, education, culture and community"
+  ],
+  "fp": "2be23ac6d0d9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-1b0NhxwkYosUduO": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "dabe611fe6c4",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006898889603": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "64bb02d5ccf9",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006854101641": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a2274a68798e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007476253514": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about a queer introduction to microcontrollers without healthcare, health tech, or life sciences context or speakers."
+  ],
+  "fp": "e4c77d2f5fc7",
+  "triage": "maybe",
+  "researched": []
+ },
+ "localist:events.stanford.edu:54720273381353:2027-01-25": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "This Stanford Engineering course covers modern artificial intelligence and machine learning principles, with applications explicitly spanning medical devices alongside search engines and financial services. You will learn foundational techniques in problem-solving, reasoning, and algorithm design that apply directly to healthcare technology. It suits engineers, technical founders, and researchers looking to build AI-driven tools and devices for the medical domain.",
+  "evidence": [
+   "Event description: AI applications are embedded in products across industries including medical devices",
+   "Organizer: Stanford Engineering Center for Global & Online Education"
+  ],
+  "fp": "8689e10d55b3",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006376369732": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event description focuses on the Agritech sector"
+  ],
+  "fp": "dd77670d8236",
+  "triage": "health",
+  "researched": []
+ },
+ "localist:events.stanford.edu:54674680307971:2027-01-25": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This seminar explores chemical synthesis using electrochemistry and microelectronics, featuring applications in the synthesis of medicinally relevant compounds. It suits researchers and students interested in chemical synthesis, drug discovery, and electrochemical methods.",
+  "evidence": [
+   "Stanford Energy Seminar: flagship program of the Precourt Institute for Energy",
+   "Talk details design principles for electrochemical transformations with a focus on applications in the synthesis of medicinally relevant compounds"
+  ],
+  "fp": "432bfe31bbcd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004397175910": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "c9379c015efa",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005769766365": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals working at the intersection of healthcare expertise, technological innovation, and entrepreneurship. Share ideas and build relationships across the local health and technology sectors. Suits clinicians, founders, investors, and researchers looking to expand their network in Chicago.",
+  "evidence": [
+   "Event name: Chicago Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition."
+  ],
+  "fp": "8237d40935de",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005770519618": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with professionals working at the intersection of healthcare expertise, technological innovation, and entrepreneurial ambition. Discuss current developments in medical solutions and business strategies in the local ecosystem. This gathering suits founders, clinicians, and investors looking to expand their network in the health and technology sectors.",
+  "evidence": [
+   "Event name: Los Angeles Healthcare, Technology & Business Networking Event",
+   "Description: Connecting healthcare expertise, technological innovation and entrepreneurial ambition."
+  ],
+  "fp": "08588f97890a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005863830714": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Connect directly with founders, startups, and professionals building businesses across health, fitness, beauty, and wellness. Discuss emerging medical innovations and share ideas in a dedicated networking environment. It suits founders, early-stage startups, and industry professionals looking to expand their local network in health and wellness.",
+  "evidence": [
+   "Event name: HealthTech, AI & Medical Innovation Networking Atlanta",
+   "Description focuses on connecting with health, fitness, beauty, and wellness founders, startups, and professionals"
+  ],
+  "fp": "3207e3f0171f",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005863841747": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with founders and professionals working across health, fitness, and wellness startups in a casual setting. It suits local entrepreneurs, startup operators, and industry professionals looking to collaborate and grow their businesses in the health and wellness space. The evening provides a focused environment for building local peer connections and discussing new medical and fitness innovations.",
+  "evidence": [
+   "Event topic explicitly focuses on health, fitness, beauty, and wellness founders, startups, and professionals.",
+   "Event name includes HealthTech, AI & Medical Innovation."
+  ],
+  "fp": "c9e2840e334b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007589971648": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "1f79ac5f1208",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005137212379": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Gain practical skills to support young people facing mental health challenges through an interactive virtual training session. Learn how to recognize warning signs and help friends or family members who may be struggling. Suited for community members, parents, and advocates looking to build foundational mental health support skills.",
+  "evidence": [
+   "Event topic: youth mental health first aid training",
+   "Focus on supporting people struggling with mental health"
+  ],
+  "fp": "901ed4035734",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003933270356": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Forefront Suicide Prevention hosts a focused webinar exploring lethal means safety and suicide prevention strategies. It suits clinicians, mental health professionals, and researchers working in behavioral health and public safety. This session is relevant for anyone seeking practical approaches to suicide prevention and clinical safety protocols.",
+  "evidence": [
+   "Event name: Lethal Means Safety Webinar",
+   "Description: Forefront Suicide Prevention invites you to our webinar on lethal means safety and suicide prevention"
+  ],
+  "fp": "9cd7e0934237",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007621491926": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Get hands-on training in essential life support skills, including CPR and automated external defibrillator (AED) use. It suits healthcare professionals and clinical providers looking to maintain or update their core resuscitation credentials. This session is relevant for frontline clinicians and care staff needing certified basic life support training.",
+  "evidence": [
+   "Event is Basic Life Support (BLS) for the Health Care Provider in Denver",
+   "Description: intended for care professionals, this course provides training in basic life support including CPR and AED use"
+  ],
+  "fp": "8797e9aa0ee8",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001402494738": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.95,
+  "why_go": "Discover how marine life is currently being used by scientists to study human disease and uncover new approaches to protecting health. This gathering suits researchers, life sciences professionals, and health innovators interested in unusual biological models for medical breakthroughs. It is relevant because it directly connects marine science to human health applications.",
+  "evidence": [
+   "Event description: 'See how marine life is helping scientists study human disease and explore new ways to protect health.'"
+  ],
+  "fp": "2fd9a561d4da",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004794711951": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0d389c5a20e5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007732882097": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6cfbe600222f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007739628275": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3e7e0022f131",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005910852357": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bfcaa4dbbe99",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005910964693": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "adecf2f42553",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005911830282": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "992fbbceed08",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005912031885": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3cdfd7e81d38",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005912107110": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "",
+  "evidence": [],
+  "fp": "ff7b3a74b0d8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006061054616": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "This gathering connects professionals, entrepreneurs, and businesses driving the health and wellness economy. It suits local founders, clinicians, and practitioners looking to build connections within the regional health sector.",
+  "evidence": [
+   "Event is a Health & Wellness Industry Business Networking Event in Houston",
+   "Focuses on professionals, entrepreneurs and innovative businesses driving the health and wellness economy"
+  ],
+  "fp": "1f3d386c0b67",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006061172970": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals, entrepreneurs, and innovative businesses driving the health and wellness economy in Miami. It suits local founders, entrepreneurs, and industry practitioners looking to build connections within the health and wellness sector.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event Miami",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy."
+  ],
+  "rip": false,
+  "fp": "48419c40b77c",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006061233150": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with professionals, entrepreneurs, and businesses driving the health and wellness economy in New York City. This gathering suits founders, operators, and industry practitioners looking to build local connections across the wellness sector. It offers a straightforward setting to discuss trends and forge partnerships in health and wellness.",
+  "evidence": [
+   "Event name: Health & Wellness Industry Business Networking Event NYC",
+   "Description: Connect with the professionals, entrepreneurs and innovative businesses driving the health and wellness economy.",
+   "City: New York City"
+  ],
+  "fp": "5fd974ff9951",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006833346562": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9957eb02d77c",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-rmuGKYCEw0m35AF": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "This recurring networking series is designed to support founders, funders, and builders as they grow the life sciences and health tech community in Los Angeles. It provides an ongoing space to connect with peers and discuss raising capital, building teams, and scaling operations. It suits startup founders, investors, and builders working in health tech and life sciences who want to plug into the local ecosystem.",
+  "evidence": [
+   "Event description: series supporting LA's life sciences and health tech community",
+   "Host BioscienceLA: independent not-for-profit catalyst for life sciences innovation in the greater LA area"
+  ],
+  "fp": "80e7e65d0a28",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-yejWGt8h3o6jL5O": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a3aad6e52dc8",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-zwYKuB2BpMbKlnF": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3a33fdf39a01",
+  "triage": "maybe",
+  "researched": [
+   "William Zhu"
+  ]
+ },
+ "luma:evt-xYsGaUgjf497l1z": {
+  "relevant": true,
+  "category": "tech x health",
+  "confidence": 0.8,
+  "why_go": "This executive dinner explores enterprise AI agent strategies, with key discussion topics explicitly covering healthcare alongside finance and manufacturing. It suits technology leaders, CIOs, and digital transformation heads looking to implement secure, compliant AI workflows. The session is hosted by Stack AI, which offers a platform for building enterprise AI agents with HIPAA compliance.",
+  "evidence": [
+   "Event key topics include AI Applications in Health Care",
+   "Organizer StackAI offers a platform ensuring compliance with standards such as HIPAA"
+  ],
+  "fp": "af76181aa2b3",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:1993474054560": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "Learn essential skills and confidence to start important conversations about mental health through a structured online training course. It suits clinicians, healthcare professionals, researchers, and anyone in health or tech wanting to better support mental well-being in their teams and communities.",
+  "evidence": [
+   "Event topic is Mental Health First Aid training focusing on mental health conversations"
+  ],
+  "fp": "5e0d50077be7",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2002729242075": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.95,
+  "why_go": "Hear Jacob Shen at Rhem Labs discuss building a home health robot for family caregiving, and Ali Mackanic at Mosaic Intelligence Labs talk about closing the loop between sensing and action in surgical robotics. Additional sessions cover multimodal timeseries data and physical AI infrastructure. It suits robotics engineers, health tech founders, and researchers working on medical and caregiving automation.",
+  "evidence": [
+   "Jacob Shen at Rhem Labs: Building a Home Health Robot for Family Caregiving",
+   "Ali Mackanic at Mosaic Intelligence Labs: Closing the Loop Between Sensing and Action in Surgical Robotics"
+  ],
+  "fp": "9bced980882b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005125105166": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9fe6779da0dd",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005811751945": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Discover how population genomics can help identify eligible patients and design more efficient clinical trials when facing complex genetic criteria. It suits clinical researchers, biotech developers, and trial operations professionals looking to de-risk and accelerate their clinical development pipelines.",
+  "evidence": [
+   "Event topic: Population Genomics to De-Risk and Accelerate Clinical Development",
+   "Description focuses on identifying eligible patients and designing efficient clinical trials with genetic eligibility criteria"
+  ],
+  "fp": "194b3b594444",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2001568094050": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about social sciences with no mention of healthcare, health tech, tech-for-health, or life sciences in the description, hosts, organizer, or research."
+  ],
+  "fp": "663faaf8f5cb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007220873666": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fad82bc72d58",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003936065717": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.8,
+  "why_go": "Connect with fellow professionals and newcomers in the healthcare space during an evening of casual networking at Armsby Abbey in Worcester. Discuss industry trends, share experiences, and build your local network over drinks. It suits local healthcare professionals, business builders, and students looking to expand their regional connections in a relaxed setting.",
+  "evidence": [
+   "Event title: Healthcare and Business Networking | Elevating Your Potential - Worcester",
+   "Description: Strive welcomes you to 'Healthcare and Business Networking', an event for tenured and newcomers at Armsby Abbey!"
+  ],
+  "fp": "1d136ec4cdeb",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006085035343": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8650cd49ce7a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007432715290": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general professional networking night with no mentioned healthcare, health tech, or life sciences focus, hosts, or speakers."
+  ],
+  "fp": "3129dc44b2ad",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007432723314": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "92902a37c4ba",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-02kuRag5hBBeERb": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "In this hands-on workshop built for professionals in life sciences, attendees learn to delegate recurring projects to Claude, such as evidence reviews, trial plan assessments, and regulatory drafts. The session covers briefing the AI, tracing claims back to sources, and setting up automated workflows. It suits researchers, clinicians, and life sciences teams looking to integrate AI tools into daily workflows to spend more time on the science.",
+  "evidence": [
+   "Event is 'Claude Workshop, Level 2 for Life Sciences: From Skills to Systems' built for everyone in life sciences",
+   "Led by Anthropic, focusing on life sciences projects like evidence reviews, trial plans, and regulatory documents"
+  ],
+  "fp": "4880406bed26",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004893091206": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general entrepreneur networking event hosted by Sum of Five with no mentioned healthcare, health tech, or life sciences topics, hosts, or speakers."
+  ],
+  "fp": "1550a16bfe83",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007250029873": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "b8ee54657542",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007432137562": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "da10ab0da577",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007564702066": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Connect with professionals working across the healthcare and pharma sectors at this casual evening meetup hosted by Sum of Five. It suits local practitioners, business developers, and industry professionals looking to expand their network in healthcare and life sciences. The event offers a straightforward setting to exchange ideas and build relationships within the regional health business community.",
+  "evidence": [
+   "Event name: Orange County Healthcare Pharma & Business Networking Event",
+   "Description: SUM OF FIVE | Meet Established Professionals In Healthcare, Pharma & Business"
+  ],
+  "fp": "8cb12fd6e682",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-OqXEfD0MIKHUdbZ": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "Connect with peers and discuss general AI trends alongside host Lyla, an AI governance and quality engineering leader with 15 years of experience across healthcare technology. It suits NYC-based founders, builders, and professionals interested in the intersection of artificial intelligence and regulated fields like healthcare technology.",
+  "evidence": [
+   "Host Lyla: AI governance and quality engineering leader with 15 years of experience across insurance, finance, and healthcare technology"
+  ],
+  "fp": "63f262da59ca",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004820042716": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a wellness workshop for first responders focusing on trauma and stress, with no healthcare, health tech, biotech, pharma, medtech, or relevant industry speakers/hosts mentioned."
+  ],
+  "fp": "afee064e5c82",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003995997976": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "411ad00e7250",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006876063329": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Explore healthcare innovation across Nashville and Leeds through startup spotlights and founder insights. Connect with peers working on transatlantic healthcare solutions and international market growth. Suitable for founders, investors, and health tech operators looking to understand cross-border opportunities.",
+  "evidence": [
+   "Event name: Nashville & Leeds: Health Innovation Without Borders",
+   "Description: Explore healthcare innovation across Nashville and Leeds through startup spotlights, founder insights, and transatlantic connections."
+  ],
+  "fp": "c66bbe865437",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007685195465": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about building a Grok Bot for women founders generally without any healthcare, healthtech, tech-for-health, or life sciences focus or participants."
+  ],
+  "fp": "108f8ecf771b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003509139770": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9d170cb24bd9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004629272116": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "Assoc Prof Ronald Ma (University of Melbourne) and Glen Charlton (Intersect) discuss how health researchers use Nectar for COVID analysis and code assistance. It suits health researchers, data scientists, and developers interested in digital research infrastructure and tooling for health analysis. This event is relevant for learning practical computational workflows used in health research.",
+  "evidence": [
+   "Event name: Nectar in Action: COVID Analysis and Code Assistant for Health Researchers",
+   "Assoc Prof Ronald Ma (University of Melbourne)",
+   "Glen Charlton (Intersect)"
+  ],
+  "fp": "d8bebabe6f70",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-MXcCDXTMI0JAx50": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a community yoga and movement class by donation at Common Street Spiritual Center, a religious institution.",
+   "Description and bios focus on gentle movement, breath work, mindfulness, and clinical herbalism/traditional yoga training, with no healthcare, health tech, biotech, or life sciences industry connection."
+  ],
+  "fp": "d1782fead4e8",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-DLnnVBnnVWC0SHS": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f9f0c0f00ec9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007575263656": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 1.0,
+  "why_go": "Connect with healthcare IT and digital health leaders in Philadelphia for an evening of networking and conversation. It suits professionals, founders, and technologists working in digital health and healthcare IT who want to build local connections. The event is relevant because it is hosted by NJDVHIMSS, a chapter focused on healthcare information and management systems.",
+  "evidence": [
+   "Event name: NJDVHIMSS Micro Event: Networking at Mindspace Wanamaker",
+   "Description: evening of networking and conversation with healthcare IT and digital health leaders in Philadelphia"
+  ],
+  "fp": "a68beab0285a",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007762376315": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8cf305b37707",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003680195402": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6d769b453508",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003686068970": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general tech networking gathering with no specified health, healthtech, or life sciences focus or participants in the provided text."
+  ],
+  "fp": "bc6d7a0e98cf",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004794607639": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "No healthcare, health tech, or life sciences context or participants mentioned in the event description."
+  ],
+  "fp": "526bd6d526a0",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004794649765": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general women in tech networking event with no specified healthcare, health tech, or life sciences focus, hosts, or speakers."
+  ],
+  "fp": "ab436b0395bc",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007430196757": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general business networking meetup with no specified health, health tech, tech-for-health, or life sciences focus, hosts, or speakers."
+  ],
+  "fp": "18f9deaed8e1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-KiJfiXahVZerxim": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2f03cabc08cc",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-gZ0IziEbCOrIbNI": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "8bd328ff4590",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-9KotWAgALPusjBy": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.8,
+  "why_go": "This legal learning lab addresses intellectual property, employment agreements, and collaboration, specifically noting that some of Houston's most promising ideas sit inside its hospitals and research institutions. It suits early-stage founders, researchers, and clinicians navigating how to independently build and commercialize solutions while bound by institutional or employment obligations. Attendees will gain practical clarity on invention assignment clauses, co-founder agreements, and IP protection.",
+  "evidence": [
+   "Event description: 'Some of Houston's most promising ideas may be sitting inside its hospitals, research institutions... Many are also navigating employment agreements, institutional policies, intellectual property obligations'"
+  ],
+  "fp": "2dd9ea37f1a2",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2003918901378": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 0.9,
+  "why_go": "This session explores the design and execution of clinical trials for therapies that improve stroke recovery beyond standard procedures like thrombolysis and thrombectomy. Attendees will gain practical perspectives on advancing new treatments for acute ischemic stroke. It suits clinical researchers, trial designers, and neurologists focused on stroke care and therapeutic development.",
+  "evidence": [
+   "Event topic: Designing and Conducting Successful Stroke Clinical Trials",
+   "Focus on therapies that improve recovery and reduce the impact of acute ischemic stroke beyond thrombolysis and thrombectomy"
+  ],
+  "fp": "20becc6ee789",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005474645651": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Gain a clear, expert-led overview of community-centred public health approaches, current implementation strategies by public health teams, and methods for measuring impact. This session suits public health practitioners, researchers, and community leaders looking to understand or evaluate local health interventions. It is relevant for exploring how public health strategies are practically applied and assessed at the community level.",
+  "evidence": [
+   "Event title: CHPR Seminar: An expert overview of Community-Centred public health",
+   "Description: An expert overview of what community-centred approaches are, how they are being implemented by public health teams, and measuring impact."
+  ],
+  "fp": "1109672bf3c6",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-GnRvUDHdcPcBmmT": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "0b55d1dd0bf0",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003684148225": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Learn hands-on CPR skills directly through a community initiative led by Penn Medicine, an academic health system. This free session suits local residents, students, and community members wanting to gain life-saving emergency response skills.",
+  "evidence": [
+   "Event: The Mobile CPR Project: Learn to Save Lives",
+   "Penn Medicine community initiative"
+  ],
+  "fp": "ab1eb6781a24",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007293716541": {
+  "relevant": true,
+  "category": "health",
+  "confidence": 1.0,
+  "why_go": "Connect with fellow dental professionals and alumni from the Columbia College of Dental Medicine during an evening reception in Boston. This gathering suits practicing dentists, dental researchers, and clinical students looking to network with peers in clinical dentistry. It is relevant as a dental school alumni event tied to a major clinical dental congress.",
+  "evidence": [
+   "Event for Columbia College of Dental Medicine alums",
+   "Coincides with the Boston Yankee Dental Congress",
+   "Topic: dental medicine alumni networking"
+  ],
+  "fp": "12c9a01cb999",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007733247189": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "7c4cbf46b141",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007733252204": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general AI and tech startups",
+   "No healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned in the evidence"
+  ],
+  "fp": "85c6b67d4e2b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007739862977": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about general AI and tech founders, investors, and professionals with no mentioned healthcare, health tech, or life sciences focus or participants."
+  ],
+  "fp": "76529278f341",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007739868995": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "5056b238cc0b",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2005031246432": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bc5bc8992068",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006211453463": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "24b491cb4d47",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2003465127127": {
+  "relevant": true,
+  "category": "healthtech",
+  "confidence": 0.9,
+  "why_go": "This session covers the responsible development and use of artificial intelligence assistants specifically within behavioral health. It offers continuing education credits for professionals in the field. It suits clinicians, mental health practitioners, and technologists interested in the ethical application of AI in care delivery.",
+  "evidence": [
+   "Event topic: Building and Using AI Assistants Responsibly in Behavioral Health (Free CE)"
+  ],
+  "fp": "00c1e82b4c80",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006014857439": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a general Red Cross CPR/AED training class, not healthcare, health tech, tech-for-health, or life sciences."
+  ],
+  "fp": "ece4b5adbd3e",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-SyNfg6rbYZWcP3k": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "2be23ac6d0d9",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-0Da6M73cbKALFjf": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "This community movement class focuses on yoga, qigong, and world dance for general wellness. It is not a healthcare, health tech, or life sciences industry event. It suits local community members and families looking for physical movement.",
+  "evidence": [
+   "Event focused on yoga, qigong and world dance hosted at Common Street Spiritual Center"
+  ],
+  "fp": "5164d71c95ea",
+  "triage": "maybe",
+  "researched": [
+   "Ian Mevorach",
+   "Danyel Brisk"
+  ]
+ },
+ "luma:evt-vhJDuHQ2xFnD5hb": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.95,
+  "why_go": "This general introductory workshop on artificial intelligence covers basic prompting frameworks and safety rules for beginners with no tech background. It is hosted by the AI Institute for Life Improvement, a nonprofit that makes AI accessible. It suits local community members looking to get started with basic AI tools, but contains no specific focus on health, health tech, or life sciences.",
+  "evidence": [
+   "Event topic is a general introductory workshop on AI for beginners",
+   "Organizer is AI Institute for Life Improvement, a nonprofit that makes AI accessible",
+   "Host Jermane Easterlin is a Tacoma-based AI educator and workforce leader"
+  ],
+  "fp": "a897bb919224",
+  "triage": "maybe",
+  "researched": [
+   "Jermane Easterlin"
+  ]
+ },
+ "eventbrite:2007027272600": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.9,
+  "why_go": "Support critical lupus research by running with the Lupus Research Alliance's Team Life Without Lupus. It suits runners, health advocates, and supporters of medical research looking to combine physical endurance with fundraising for autoimmune disease studies. This event is relevant for connecting with the health-focused nonprofit community and advancing scientific research.",
+  "evidence": [
+   "The Lupus Research Alliance's Team Life Without Lupus participates in marathons to fundraise for lupus research"
+  ],
+  "fp": "156eb07bddfe",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006802134205": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is a social hour involving baby goats and cider with no healthcare, health tech, or life sciences connections in the evidence."
+  ],
+  "fp": "3e6673f270fd",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2005111447315": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "50f38daf5c69",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006856632210": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "Attend a social mahjong tournament in Los Angeles that connects women while raising funds for women's hormone research. It suits community members, donors, and researchers interested in supporting women's health initiatives through local engagement.",
+  "evidence": [
+   "Event benefits women's hormone research",
+   "Mahj event connecting Women for Women across Los Angeles"
+  ],
+  "fp": "21e0f1f82b32",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2007023322786": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.8,
+  "why_go": "This flash talk explores automated cfDNA and cfRNA extraction in a single workflow to unlock multianalyte insights. It suits researchers and lab professionals interested in molecular biology automation and liquid biopsy workflows. The event is relevant for its direct focus on advanced sample preparation technologies used in life sciences.",
+  "evidence": [
+   "Event title: Flash Talk: Omega Bio-tek x Hamilton",
+   "Description: Unlocking Multianalyte Insights Through Automated cfDNA and cfRNA Extraction in a Single Workflow!"
+  ],
+  "fp": "fc00ba133cfc",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2006376492098": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "a903bfe56690",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007778643972": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 0.85,
+  "why_go": "Dash Bio explains how it used Monte Carlo simulation to design a workcell for ELISA and MSD bioanalysis at scale. It suits lab automation engineers, assay developers, and life sciences researchers looking to scale bioanalysis workflows. The session is relevant for learning practical approaches to high-throughput biological assays.",
+  "evidence": [
+   "Dash Bio used Monte Carlo simulation to design a Hamilton STARV + Planar Motor workcell for ELISA and MSD bioanalysis at scale."
+  ],
+  "fp": "c3a49601c736",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007775009100": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "86bbfc424d3b",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2007775614912": {
+  "relevant": true,
+  "category": "life sciences",
+  "confidence": 1.0,
+  "why_go": "This flash talk explores a partnership focused on next-generation sequencing (NGS) oncology, taking samples all the way to the sequencer. It suits researchers, clinicians, and life sciences professionals working in genomics, oncology, and laboratory automation who want to learn about new workflow integrations. The event directly connects to genomics and oncology workflows in the life sciences sector.",
+  "evidence": [
+   "Event description: From Sample to Sequencer: A Covaris and Hamilton Partnership for NGS Oncology.",
+   "Topic covers NGS Oncology and sample-to-sequencer workflows."
+  ],
+  "fp": "e951c523e150",
+  "triage": "health",
+  "researched": []
+ },
+ "eventbrite:2004164799867": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "316ba3c74c05",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004164825945": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "993523345f1a",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2004165594243": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "933cb69aa8c5",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006117359024": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "bce600d92f14",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006117390117": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "3541d0f76e45",
+  "triage": "maybe",
+  "researched": []
+ },
+ "eventbrite:2006117507468": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "f2bd5d388862",
+  "triage": "maybe",
+  "researched": []
  }
 }
