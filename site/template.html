@@ -835,36 +835,24 @@ html,body{overflow-x:clip}
 /* v39: phones zoom in on any text box under 16px and don't zoom back; keep every field at 16px+ */
 input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select,textarea{font-size:16px!important}
 
-/* v42: "Health tech investors" directory, phone-first, hairline list */
-.nltop{padding:2px 0 6px;margin:0 0 2px}
-.nlq{width:100%;box-sizing:border-box;font:16px/1.3 var(--luma);padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.7);color:var(--ink);-webkit-appearance:none;appearance:none}
-.nlq::placeholder{color:#8b8d90}
-.nlq:focus{outline:2px solid var(--ink);outline-offset:0;background:#fff}
-.nltabs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
-.nltabs::-webkit-scrollbar{display:none}
-.nltabs[hidden],.nlempty[hidden]{display:none}
-.nltabs button{flex:0 0 auto;font:500 14px/1 var(--luma);color:#55575a;background:none;border:1px solid var(--line);border-radius:999px;padding:9px 13px;cursor:pointer;min-height:36px}
-.nltabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.nltabs button span{color:inherit;opacity:.55;margin-left:3px}
-.nlc2{padding:16px 2px;border-bottom:1px solid var(--line)}
-.nlc2:last-of-type{border-bottom:0}
-.nlc2 .nlt{display:block;font-weight:600;font-size:16px;line-height:1.3}
-.nlc2 .nlm{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:#737577}
-.nlr{margin-top:10px}
-.nlr a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:14px;font-weight:600;color:#163eff;text-decoration:none;padding:7px 0;line-height:1.35}
-.nlr a small{font-weight:400;font-size:12.5px;color:#8b8d90;white-space:nowrap}
-.nlp{margin-top:8px}
-.nlpp{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;text-decoration:none;color:var(--ink)}
-.nlpp div{min-width:0}
-.nlpp strong{display:block;font-weight:500;font-size:14px;line-height:1.3}
-.nlpp em{display:block;font-style:normal;font-size:12.5px;line-height:1.4;color:#8b8d90}
-.nlpp i{flex:0 0 auto;font:600 11px/1 var(--luma);font-style:normal;color:#55575a;border:1px solid var(--line);border-radius:6px;padding:5px 6px}
-.nlx{display:inline-block;margin:-2px 0 4px;font-size:12.5px;font-weight:600;color:#55575a;text-decoration:none}
-.nlseg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(19,21,23,.05);border-radius:12px;padding:4px;margin:0 0 12px}
-.nlseg button{font:600 14px/1 var(--luma);color:#55575a;background:none;border:0;border-radius:9px;padding:11px 8px;min-height:40px;cursor:pointer}
-.nlseg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(19,21,23,.12)}
-.nlg2 .nlby{display:block;margin-top:2px;font-size:12.5px;color:#8b8d90}
-.nlempty{color:#8b8d90;font-size:13.5px;padding:14px 2px;line-height:1.5}
+/* v43: Newsletters. Jobs-era Apple + Japanese restraint: one control per screen, drill-down, space over boxes, blue only for taps */
+.nlseg{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(19,21,23,.06);border-radius:10px;padding:2px;margin:4px 0 28px}
+.nlseg button{font:500 15px/1 var(--luma);color:var(--ink);background:none;border:0;border-radius:8px;padding:10px 8px;min-height:36px;cursor:pointer}
+.nlseg button[aria-pressed="true"]{background:#fff;box-shadow:0 1px 2px rgba(19,21,23,.1)}
+.nlh2{font:500 13px/1 var(--luma);color:#8b8d90;margin:0 0 4px;padding:0 2px}
+.nlsec{margin:0 0 32px}
+.nlrow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:15px 2px;cursor:pointer;color:var(--ink);text-decoration:none;font:inherit}
+.nlrow:last-child{border-bottom:0}
+.nlrow div{flex:1;min-width:0}
+.nlrow b{display:block;font-weight:500;font-size:17px;line-height:1.3}
+.nlrow small{display:block;font-size:14px;line-height:1.4;color:#8b8d90;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nlrow i{font-style:normal;color:#c4c5c7;font-size:20px;line-height:1}
+.nlback{background:none;border:0;padding:6px 0;margin:0 0 20px;font:500 16px/1 var(--luma);color:#163eff;cursor:pointer}
+.nld h3{font:600 26px/1.2 var(--luma);margin:0 0 8px;letter-spacing:-.01em}
+.nld p.nldm{font-size:15px;line-height:1.5;color:#737577;margin:0 0 36px}
+.nlrow.go b{color:#163eff}
+.nlpe b{font-size:16px}
+.nlempty{color:#8b8d90;font-size:13px;padding:4px 2px 24px;line-height:1.5}
 
 .addline{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .nlh{font:600 12px/1 var(--luma);letter-spacing:.08em;text-transform:uppercase;color:#737577;margin:18px 2px 10px}
@@ -1215,34 +1203,27 @@ pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]"
 let curList=[],listWhen="all";
 function openNews(){
   document.getElementById("pt").textContent="Newsletters";document.getElementById("pic").hidden=true;
-  document.getElementById("pc").textContent="From investors, plus the best general reads";
-  const tabs=[["all","All"],["read","Newsletters"],["report","Reports"],["blog","Blogs"],["follow","People only"]];
-  const cnt=g=>g==="all"?NEWS.length:NEWS.filter(f=>f.group===g).length;
-  const card=f=>`<div class="nlc2" data-g="${f.group}" data-q="${esc((f.firm+" "+f.invests+" "+f.reads.map(r=>r.title).join(" ")+" "+f.people.map(p=>p.name+" "+p.role).join(" ")).toLowerCase())}">
-    <span class="nlt">${esc(f.firm)}</span><span class="nlm">${esc(f.invests)}</span>
-    ${f.reads.length?`<div class="nlr">${f.reads.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(r.title)} ↗</span>${r.often?`<small>${esc(r.often)}</small>`:""}</a>`).join("")}</div>`:""}
-    ${f.people.length?`<div class="nlp">${f.people.map(p=>`<a class="nlpp" href="${esc(p.li)}" target="_blank" rel="noopener"><div><strong>${esc(p.name)}</strong><em>${esc(p.role)}</em></div><i aria-label="LinkedIn">in</i></a>${p.x?`<a class="nlx" href="${esc(p.x)}" target="_blank" rel="noopener">Also on X ↗</a>`:""}`).join("")}</div>`:""}
-  </div>`;
-  const gcard=n=>`<div class="nlc2 nlg2" data-g="gen" data-q="${esc((n.title+" "+n.by+" "+n.about).toLowerCase())}">
-    <span class="nlt">${esc(n.title)}</span><span class="nlby">${esc(n.by)}</span><span class="nlm">${esc(n.about)}</span>
-    <div class="nlr"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span>Read and subscribe ↗</span><small>${esc(n.often||"")}</small></a></div></div>`;
-  let view="inv",tab="all";
-  pl.innerHTML=`<div class="nltop"><div class="nlseg" role="group" aria-label="Newsletter type"><button type="button" data-v="inv" aria-pressed="true">Investor newsletters</button><button type="button" data-v="gen" aria-pressed="false">General</button></div>
-    <input class="nlq" id="nlq" type="search" placeholder="Search a name or topic" aria-label="Search newsletters">
-    <div class="nltabs" id="nlt" role="group" aria-label="Show">${tabs.map(([g,h])=>`<button type="button" data-g="${g}" aria-pressed="${g==="all"}">${h}<span>${cnt(g)}</span></button>`).join("")}</div></div>
-    <div id="nll">${NEWS.map(card).join("")}${GEN.map(gcard).join("")}</div>
-    <p class="nlempty" id="nle" hidden>No match. Try another name.</p><p class="nlempty" id="nlfoot">Tap a name to find them on LinkedIn.</p>`;
-  const q=document.getElementById("nlq");
-  const apply=()=>{const v=q.value.trim().toLowerCase();let n=0;
-    document.getElementById("nlt").hidden=view!=="inv";document.getElementById("nlfoot").hidden=view!=="inv";
-    pl.querySelectorAll(".nlc2").forEach(c=>{const g=c.dataset.g;const ok=(view==="gen"?g==="gen":g!=="gen"&&(tab==="all"||g===tab))&&(!v||c.dataset.q.includes(v));c.hidden=!ok;if(ok)n++});
-    document.getElementById("nle").hidden=n>0};
-  apply();
-  q.addEventListener("input",apply);
-  pl.querySelectorAll(".nlseg button").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.v;
-    pl.querySelectorAll(".nlseg button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply()}));
-  pl.querySelectorAll(".nltabs button").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.g;
-    pl.querySelectorAll(".nltabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply()}));
+  document.getElementById("pc").textContent="";
+  let view=openNews.view||"inv";
+  const secs=[["read","Newsletters"],["report","Yearly reports"],["blog","Blogs"],["follow","People to follow"]];
+  const sub=f=>f.reads.length?f.reads[0].title:f.people.map(p=>p.name).join(", ");
+  const list=()=>{
+    const seg=`<div class="nlseg" role="group" aria-label="Newsletter type"><button type="button" data-v="inv" aria-pressed="${view==="inv"}">Investors</button><button type="button" data-v="gen" aria-pressed="${view==="gen"}">General</button></div>`;
+    const body=view==="inv"
+      ?secs.map(([g,h])=>{const L=NEWS.map((f,i)=>[f,i]).filter(([f])=>f.group===g);return L.length?`<section class="nlsec"><h4 class="nlh2">${h}</h4>${L.map(([f,i])=>`<button type="button" class="nlrow" data-i="${i}"><div><b>${esc(f.firm)}</b><small>${esc(sub(f))}</small></div><i aria-hidden="true">›</i></button>`).join("")}</section>`:""}).join("")
+      :`<section class="nlsec">${GEN.map(n=>`<a class="nlrow" href="${esc(n.url)}" target="_blank" rel="noopener"><div><b>${esc(n.title)}</b><small>${esc(n.by)}${n.often?" · "+esc(n.often):""}</small></div><i aria-hidden="true">↗</i></a>`).join("")}</section>`;
+    pl.innerHTML=seg+body;
+    pl.querySelectorAll(".nlseg button").forEach(b=>b.addEventListener("click",()=>{view=openNews.view=b.dataset.v;list();pl.scrollTop=0}));
+    pl.querySelectorAll(".nlrow[data-i]").forEach(b=>b.addEventListener("click",()=>{openNews.st=pl.scrollTop;detail(NEWS[+b.dataset.i])}));
+  };
+  const detail=f=>{
+    pl.innerHTML=`<div class="nld"><button type="button" class="nlback">‹ Newsletters</button><h3>${esc(f.firm)}</h3><p class="nldm">${esc(f.invests)}</p>
+      ${f.reads.length?`<section class="nlsec"><h4 class="nlh2">Read</h4>${f.reads.map(r=>`<a class="nlrow go" href="${esc(r.url)}" target="_blank" rel="noopener"><div><b>${esc(r.title)}</b>${r.often?`<small>${esc(r.often)}</small>`:""}</div><i aria-hidden="true">↗</i></a>`).join("")}</section>`:""}
+      ${f.people.length?`<section class="nlsec"><h4 class="nlh2">Follow on LinkedIn</h4>${f.people.map(p=>`<a class="nlrow nlpe" href="${esc(p.li)}" target="_blank" rel="noopener"><div><b>${esc(p.name)}</b><small>${esc(p.role)}</small></div><i aria-hidden="true">↗</i></a>${p.x?`<a class="nlrow nlpe" href="${esc(p.x)}" target="_blank" rel="noopener"><div><b>${esc(p.name)} on X</b></div><i aria-hidden="true">↗</i></a>`:""}`).join("")}</section>`:""}</div>`;
+    pl.scrollTop=0;const bk=pl.querySelector(".nlback");bk.focus({preventScroll:true});
+    bk.addEventListener("click",()=>{list();pl.scrollTop=openNews.st||0});
+  };
+  list();
   sf.hidden=true;pl.hidden=false;pl.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.id==="nl"));
   if(location.hash!=="#newsletters")history.pushState(null,"","#newsletters");
