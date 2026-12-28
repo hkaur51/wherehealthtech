@@ -1216,7 +1216,7 @@ function openNews(){
     const seg=`<div class="nlseg" role="group" aria-label="Newsletter type"><button type="button" data-v="inv" aria-pressed="${view==="inv"}">Investors</button><button type="button" data-v="gen" aria-pressed="${view==="gen"}">General</button></div>`;
     const body=view==="inv"
       ?secs.map(([g,h])=>{const L=NEWS.map((f,i)=>[f,i]).filter(([f])=>f.group===g);return L.length?`<section class="nlsec"><h4 class="nlh2">${h}</h4>${L.map(([f,i])=>`<button type="button" class="nlrow" data-i="${i}"><div><b>${esc(f.firm)}</b><small>${esc(sub(f))}</small></div><i aria-hidden="true">›</i></button>`).join("")}</section>`:""}).join("")
-      :`<section class="nlsec">${GEN.map(n=>`<a class="nlrow" href="${esc(n.url)}" target="_blank" rel="noopener"><div><b>${esc(n.title)}</b><small>${esc(n.by)}${n.often?" · "+esc(n.often):""}</small></div><i aria-hidden="true">↗</i></a>`).join("")}</section>`;
+      :[...new Set(GEN.map(n=>n.sec||""))].map(sec=>`<section class="nlsec">${sec?`<h4 class="nlh2">${esc(sec)}</h4>`:""}${GEN.filter(n=>(n.sec||"")===sec).map(n=>`<a class="nlrow" href="${esc(n.url)}" target="_blank" rel="noopener"><div><b>${esc(n.title)}</b><small>${esc(n.by)}${n.often?" · "+esc(n.often):""}</small></div><i aria-hidden="true">↗</i></a>`).join("")}</section>`).join("");
     pl.innerHTML=seg+body;
     pl.querySelectorAll(".nlseg button").forEach(b=>b.addEventListener("click",()=>{view=openNews.view=b.dataset.v;list();pl.scrollTop=0}));
     pl.querySelectorAll(".nlrow[data-i]").forEach(b=>b.addEventListener("click",()=>{openNews.st=pl.scrollTop;detail(NEWS[+b.dataset.i])}));
