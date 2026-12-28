@@ -93,6 +93,30 @@ def resolve_all(links):
     return out
 
 
+def feed_links(cfg):
+    """Investor newsletters with a public RSS feed (Substack, Medium, WordPress): links in posts
+    from the last 30 days. No signup needed. Treated like emailed newsletters: redirects are
+    followed and only real event pages are kept."""
+    import email.utils
+    links = []
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30)
+    for f in cfg.get("newsletter_feeds", []):
+        xml = get(f["url"], pause=0.4) or ""
+        n = 0
+        for item in re.findall(r"<item>(.*?)</item>", xml, re.S)[:15]:
+            m = re.search(r"<pubDate>(.*?)</pubDate>", item)
+            try:
+                if m and email.utils.parsedate_to_datetime(m.group(1)) < cutoff:
+                    continue
+            except Exception:  # noqa: BLE001
+                pass
+            body = item.replace("&amp;", "&").replace("&quot;", '"').replace("&lt;", "<").replace("&gt;", ">")
+            for u in re.findall(r'href="(https://[^"]+)"', body):
+                links.append((u, f"newsletter:{f['name']}")); n += 1
+        print(f"  feed {f['name']:<44} {n} links")
+    return links
+
+
 def list_page_links(cfg):
     """Public event-list pages (e.g. Cerebral Valley's events page): collect the event links on them."""
     links = []
@@ -112,7 +136,7 @@ def list_page_links(cfg):
 
 def scrape(cfg):
     out, seen = [], set()
-    links = resolve_all(newsletter_links(cfg)) + list_page_links(cfg) + search_links(cfg)
+    links = resolve_all(newsletter_links(cfg) + feed_links(cfg)) + list_page_links(cfg) + search_links(cfg)
     print(f"  discover: {len(links)} candidate links")
     for url, how in links:
         if over_time("discover"):

@@ -372,5 +372,59 @@
    "url": "https://cerebralvalley.ai/events",
    "name": "Cerebral Valley"
   }
+ ],
+ "newsletter_feeds": [
+  {
+   "name": "Rock Health (Rock Weekly)",
+   "url": "https://rockhealth.com/feed/"
+  },
+  {
+   "name": "Second Opinion (Christina Farr)",
+   "url": "https://secondopinion.media/feed"
+  },
+  {
+   "name": "The Differential (Scrub Capital)",
+   "url": "https://scrubcapitalnewsletter.substack.com/feed"
+  },
+  {
+   "name": "Halle Tecco",
+   "url": "https://halletecco.substack.com/feed"
+  },
+  {
+   "name": "a16z Bio + Health",
+   "url": "https://a16zbiohealth.substack.com/feed"
+  },
+  {
+   "name": "HealthVC (Clarma Capital)",
+   "url": "https://healthvc.substack.com/feed"
+  },
+  {
+   "name": "Morgan Cheatham (Breyer Capital)",
+   "url": "https://morgancheatham.substack.com/feed"
+  },
+  {
+   "name": "Healthy Patterns (CHAP Health Ventures)",
+   "url": "https://qidong.substack.com/feed"
+  },
+  {
+   "name": "Healthtech Off The Record (Heal Capital)",
+   "url": "https://healthtechofftherecord.substack.com/feed"
+  },
+  {
+   "name": "Venturing into Healthcare (Niha Jain)",
+   "url": "https://venturingintohealthcare.substack.com/feed"
+  },
+  {
+   "name": "Margins of Medicine",
+   "url": "https://marginsofmedicine.substack.com/feed"
+  },
+  {
+   "name": "Define Ventures",
+   "url": "https://medium.com/feed/@definevc"
+  },
+  {
+   "name": "Headline",
+   "url": "https://blog.headline.com/feed"
+  }
  ]
 }
