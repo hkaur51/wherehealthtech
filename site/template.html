@@ -766,6 +766,10 @@ html,body{overflow-x:clip}
 .brand{position:fixed;top:max(14px,env(safe-area-inset-top));left:max(18px,env(safe-area-inset-left));z-index:1;font-family:var(--hand);font-size:clamp(30px,6vw,40px);line-height:1;color:var(--blue);text-decoration:none}.brand span{color:#e6a90f}
 @media (max-height:520px){.brand{font-size:26px}.hint{font-size:20px!important;bottom:6px!important}}
 .hint{transition:opacity .8s;position:fixed;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));text-align:center;font-family:var(--hand);font-size:28px;color:var(--blue);pointer-events:none}
+/* v44: solid sheets. Nothing from the home page shows through a panel */
+.panel{background:#fbf9f3!important;background-image:none!important}
+.panel::before{display:none!important}
+#pl .evc .dchip{display:none!important}  /* date already on the timeline */
 </style>
 <section id="picks" class="picks" hidden aria-labelledby="pkh">
 <div class="pwrap">
@@ -1241,7 +1245,7 @@ function open(c,keep){hideHint();
   document.getElementById("pt").textContent=NAMES[c]||c;document.getElementById("pic").innerHTML=miniIcon(c);document.getElementById("pic").hidden=false;
   document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${virt?" · times in your time zone":""}`;
   const st=keep?pl.scrollTop:0;
-  pl.innerHTML=`<div class="ltool"><div class="seg" role="group" aria-label="Show"><button type="button" data-when="all" aria-pressed="${listWhen==="all"}">All <span>${Ls.length}</span></button><button type="button" data-when="week" aria-pressed="${listWhen==="week"}">Next 7 days <span>${nWeek}</span></button></div><button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+(shown.length?`<div class="tl">`+listHTML(shown,virt,false)+`</div>`:`<p class="empty">Nothing in the next 7 days. <button type="button" class="linkish" data-when="all">See all ${Ls.length} upcoming</button></p>`)+(P.length&&listWhen==="all"?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
+  pl.innerHTML=`<div class="ltool">${nWeek?`<div class="seg" role="group" aria-label="Show"><button type="button" data-when="all" aria-pressed="${listWhen==="all"}">All <span>${Ls.length}</span></button>${nWeek?`<button type="button" data-when="week" aria-pressed="${listWhen==="week"}">Next 7 days <span>${nWeek}</span></button>`:""}</div>`:"<span></span>"}<button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+(shown.length?`<div class="tl">`+listHTML(shown,virt,false)+`</div>`:`<p class="empty">Nothing in the next 7 days. <button type="button" class="linkish" data-when="all">See all ${Ls.length} upcoming</button></p>`)+(P.length&&listWhen==="all"?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
   pl.scrollTop=st;
   if(keep)return;
   panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
