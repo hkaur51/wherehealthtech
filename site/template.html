@@ -842,6 +842,7 @@ input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select,textarea{
 .nlq:focus{outline:2px solid var(--ink);outline-offset:0;background:#fff}
 .nltabs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
 .nltabs::-webkit-scrollbar{display:none}
+.nltabs[hidden],.nlempty[hidden]{display:none}
 .nltabs button{flex:0 0 auto;font:500 14px/1 var(--luma);color:#55575a;background:none;border:1px solid var(--line);border-radius:999px;padding:9px 13px;cursor:pointer;min-height:36px}
 .nltabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .nltabs button span{color:inherit;opacity:.55;margin-left:3px}
@@ -859,6 +860,10 @@ input:not([type=radio]):not([type=checkbox]):not([type=hidden]),select,textarea{
 .nlpp em{display:block;font-style:normal;font-size:12.5px;line-height:1.4;color:#8b8d90}
 .nlpp i{flex:0 0 auto;font:600 11px/1 var(--luma);font-style:normal;color:#55575a;border:1px solid var(--line);border-radius:6px;padding:5px 6px}
 .nlx{display:inline-block;margin:-2px 0 4px;font-size:12.5px;font-weight:600;color:#55575a;text-decoration:none}
+.nlseg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(19,21,23,.05);border-radius:12px;padding:4px;margin:0 0 12px}
+.nlseg button{font:600 14px/1 var(--luma);color:#55575a;background:none;border:0;border-radius:9px;padding:11px 8px;min-height:40px;cursor:pointer}
+.nlseg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(19,21,23,.12)}
+.nlg2 .nlby{display:block;margin-top:2px;font-size:12.5px;color:#8b8d90}
 .nlempty{color:#8b8d90;font-size:13.5px;padding:14px 2px;line-height:1.5}
 
 .addline{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
@@ -1058,7 +1063,7 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><span class="calimg"><img src=
   </div>
   <ul class="sugg" id="sugg" role="listbox" hidden></ul>
  </div>
- <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Health tech investors <span aria-hidden="true">&rarr;</span></button></p>
+ <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
 <footer class="byline"><a class="bytext" href="https://harsimratkaur.com" target="_blank" rel="noopener">by Harsimrat Kaur</a><div class="bylinks">
@@ -1209,8 +1214,8 @@ pl.addEventListener("submit",async ev=>{const f=ev.target.closest("[data-gform]"
   catch(x){msg.textContent="Couldn't save that. Try again in a moment."}finally{delete f.dataset.sending}});
 let curList=[],listWhen="all";
 function openNews(){
-  document.getElementById("pt").textContent="Health tech investors";document.getElementById("pic").hidden=true;
-  document.getElementById("pc").textContent="What they write, and who to follow";
+  document.getElementById("pt").textContent="Newsletters";document.getElementById("pic").hidden=true;
+  document.getElementById("pc").textContent="From investors, plus the best general reads";
   const tabs=[["all","All"],["read","Newsletters"],["report","Reports"],["blog","Blogs"],["follow","People only"]];
   const cnt=g=>g==="all"?NEWS.length:NEWS.filter(f=>f.group===g).length;
   const card=f=>`<div class="nlc2" data-g="${f.group}" data-q="${esc((f.firm+" "+f.invests+" "+f.reads.map(r=>r.title).join(" ")+" "+f.people.map(p=>p.name+" "+p.role).join(" ")).toLowerCase())}">
@@ -1218,21 +1223,29 @@ function openNews(){
     ${f.reads.length?`<div class="nlr">${f.reads.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener"><span>${esc(r.title)} ↗</span>${r.often?`<small>${esc(r.often)}</small>`:""}</a>`).join("")}</div>`:""}
     ${f.people.length?`<div class="nlp">${f.people.map(p=>`<a class="nlpp" href="${esc(p.li)}" target="_blank" rel="noopener"><div><strong>${esc(p.name)}</strong><em>${esc(p.role)}</em></div><i aria-label="LinkedIn">in</i></a>${p.x?`<a class="nlx" href="${esc(p.x)}" target="_blank" rel="noopener">Also on X ↗</a>`:""}`).join("")}</div>`:""}
   </div>`;
-  let tab="all";
-  pl.innerHTML=`<div class="nltop"><input class="nlq" id="nlq" type="search" placeholder="Search a firm or person" aria-label="Search investors">
-    <div class="nltabs" role="group" aria-label="Show">${tabs.map(([g,h])=>`<button type="button" data-g="${g}" aria-pressed="${g==="all"}">${h}<span>${cnt(g)}</span></button>`).join("")}</div></div>
-    <div id="nll">${NEWS.map(card).join("")}</div>
-    <p class="nlempty" id="nle" hidden>No match. Try a firm like Bessemer.</p><p class="nlempty">Tap a name to find them on LinkedIn.</p>`;
+  const gcard=n=>`<div class="nlc2 nlg2" data-g="gen" data-q="${esc((n.title+" "+n.by+" "+n.about).toLowerCase())}">
+    <span class="nlt">${esc(n.title)}</span><span class="nlby">${esc(n.by)}</span><span class="nlm">${esc(n.about)}</span>
+    <div class="nlr"><a href="${esc(n.url)}" target="_blank" rel="noopener"><span>Read and subscribe ↗</span><small>${esc(n.often||"")}</small></a></div></div>`;
+  let view="inv",tab="all";
+  pl.innerHTML=`<div class="nltop"><div class="nlseg" role="group" aria-label="Newsletter type"><button type="button" data-v="inv" aria-pressed="true">Investor newsletters</button><button type="button" data-v="gen" aria-pressed="false">General</button></div>
+    <input class="nlq" id="nlq" type="search" placeholder="Search a name or topic" aria-label="Search newsletters">
+    <div class="nltabs" id="nlt" role="group" aria-label="Show">${tabs.map(([g,h])=>`<button type="button" data-g="${g}" aria-pressed="${g==="all"}">${h}<span>${cnt(g)}</span></button>`).join("")}</div></div>
+    <div id="nll">${NEWS.map(card).join("")}${GEN.map(gcard).join("")}</div>
+    <p class="nlempty" id="nle" hidden>No match. Try another name.</p><p class="nlempty" id="nlfoot">Tap a name to find them on LinkedIn.</p>`;
   const q=document.getElementById("nlq");
   const apply=()=>{const v=q.value.trim().toLowerCase();let n=0;
-    pl.querySelectorAll(".nlc2").forEach(c=>{const ok=(tab==="all"||c.dataset.g===tab)&&(!v||c.dataset.q.includes(v));c.hidden=!ok;if(ok)n++});
+    document.getElementById("nlt").hidden=view!=="inv";document.getElementById("nlfoot").hidden=view!=="inv";
+    pl.querySelectorAll(".nlc2").forEach(c=>{const g=c.dataset.g;const ok=(view==="gen"?g==="gen":g!=="gen"&&(tab==="all"||g===tab))&&(!v||c.dataset.q.includes(v));c.hidden=!ok;if(ok)n++});
     document.getElementById("nle").hidden=n>0};
+  apply();
   q.addEventListener("input",apply);
+  pl.querySelectorAll(".nlseg button").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.v;
+    pl.querySelectorAll(".nlseg button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply()}));
   pl.querySelectorAll(".nltabs button").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.g;
     pl.querySelectorAll(".nltabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));apply()}));
   sf.hidden=true;pl.hidden=false;pl.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
   allWho.forEach(w=>w.classList.toggle("on",w.id==="nl"));
-  if(location.hash!=="#investors")history.pushState(null,"","#investors");
+  if(location.hash!=="#newsletters")history.pushState(null,"","#newsletters");
   track("news","");document.getElementById("close").focus({preventScroll:true});
 }
 function open(c,keep){hideHint();
@@ -1304,7 +1317,7 @@ addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
 const allById={};for(const e of EV)allById[evId(e)]=e;
-const PICKS0=__PICKS__;const NEWS=__NEWS__;const SUBMIT_URL=__SUBMIT_URL__;
+const PICKS0=__PICKS__;const NEWS=__NEWS__;const GEN=__GEN__;const SUBMIT_URL=__SUBMIT_URL__;
 let picks={...PICKS0},isAdmin=false;
 const SHP=[
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,

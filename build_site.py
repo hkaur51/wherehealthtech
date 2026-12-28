@@ -183,7 +183,11 @@ def main():
         news = json.load(open("data/investors.json"))
     except Exception:
         news = []
-    out = out.replace("__NEWS__", json.dumps(news, ensure_ascii=False))
+    try:
+        gen = json.load(open("data/general_newsletters.json"))
+    except Exception:
+        gen = []
+    out = out.replace("__NEWS__", json.dumps(news, ensure_ascii=False)).replace("__GEN__", json.dumps(gen, ensure_ascii=False))
     try:
         submit_url = json.load(open("config.json")).get("submit_url", "")
     except Exception:
