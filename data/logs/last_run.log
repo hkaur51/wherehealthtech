@@ -1,4 +1,4 @@
-run 2026-12-28T05:53:21Z
+run 2026-12-28T06:10:11Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +43
@@ -262,3 +262,103 @@ run 2026-12-28T05:53:21Z
 == localist
   localist calendar.mit.edu             +23
   localist calendar.northeastern.edu    +0
+  localist events.stanford.edu          +11
+  localist events.cornell.edu           +2
+  localist events.weill.cornell.edu     +6
+  localist calendar.utexas.edu          +3
+  localist calendar.gwu.edu             +7
+   52 events from localist
+== meetup
+  meetup New York City    health tech    +6
+  meetup New York City    digital health +5
+  meetup New York City    biotech        +6
+  meetup San Francisco Bay Area health tech    +6
+  meetup San Francisco Bay Area digital health +2
+  meetup San Francisco Bay Area biotech        +6
+  meetup Boston           health tech    +6
+  meetup Boston           digital health +5
+  meetup Boston           biotech        +6
+  meetup Los Angeles      health tech    +6
+  meetup Los Angeles      digital health +4
+  meetup Los Angeles      biotech        +6
+  meetup San Diego        health tech    +6
+  meetup San Diego        digital health +3
+  meetup San Diego        biotech        +6
+  meetup Chicago          health tech    +6
+  meetup Chicago          digital health +5
+  meetup Chicago          biotech        +6
+  meetup Austin           health tech    +6
+  meetup Austin           digital health +4
+  meetup Austin           biotech        +6
+  meetup Atlanta          health tech    +6
+  meetup Atlanta          digital health +6
+  meetup Atlanta          biotech        +6
+  meetup Nashville        health tech    +6
+  meetup Nashville        digital health +3
+  meetup Nashville        biotech        +4
+  meetup Washington DC    health tech    +6
+  meetup Washington DC    digital health +6
+  meetup Washington DC    biotech        +6
+  meetup Philadelphia     health tech    +6
+  meetup Philadelphia     digital health +6
+  meetup: time budget used
+   173 events from meetup
+== discover
+  feed Rock Health (Rock Weekly)                    0 links
+  feed Second Opinion (Christina Farr)              26 links
+  ! gave up on https://scrubcapitalnewsletter.substack.com/feed: HTTP 403
+  feed The Differential (Scrub Capital)             0 links
+  ! gave up on https://halletecco.substack.com/feed: HTTP 403
+  feed Halle Tecco                                  0 links
+  ! gave up on https://a16zbiohealth.substack.com/feed: HTTP 403
+  feed a16z Bio + Health                            0 links
+  ! gave up on https://healthvc.substack.com/feed: HTTP 403
+  feed HealthVC (Clarma Capital)                    0 links
+  ! gave up on https://morgancheatham.substack.com/feed: HTTP 403
+  feed Morgan Cheatham (Breyer Capital)             0 links
+  ! gave up on https://qidong.substack.com/feed: HTTP 403
+  feed Healthy Patterns (CHAP Health Ventures)      0 links
+  ! gave up on https://healthtechofftherecord.substack.com/feed: HTTP 403
+  feed Healthtech Off The Record (Heal Capital)     0 links
+  ! gave up on https://venturingintohealthcare.substack.com/feed: HTTP 403
+  feed Venturing into Healthcare (Niha Jain)        0 links
+  ! gave up on https://marginsofmedicine.substack.com/feed: HTTP 403
+  feed Margins of Medicine                          0 links
+  feed Define Ventures                              0 links
+  feed Headline                                     11 links
+  Cerebral Valley: 19 event links
+  discover: 148 candidate links
+  ! gave up on https://medium.com/the-iot-magazine/hitlab-fall-innovators-summit-2026-is-underway-in-new-: HTTP 403
+  ! gave up on https://www.crunchbase.com/event/digital-health-new-york-summit-2026: HTTP 403
+  ! gave up on https://arclight.events/event/health2tech-boston-november-19-2026-9aelwv: 522 Server Error: <none> for url: https://arclight.events/event/health2tech-boston-november-19-2026-9aelwv
+  ! gave up on https://wyrl.io/discover/health2tech-chicago-december-10-2026: 404 Client Error: Not Found for url: https://wyrl.io/discover/health2tech-chicago-december-10-2026
+  ! gave up on https://moments.community/event/70c026fc-ad89-491b-b39e-68913dc58308: HTTP 403
+  ! gave up on https://momentsapp.no/event/70c026fc-ad89-491b-b39e-68913dc58308: HTTP 429
+  discover: time budget used
+  discover: 47 events read from links
+   47 events from discover
+saved 4338 raw events
+triage: {'health': 72, 'maybe': 148, 'no': 50, 'cached': 3147} -> LLM queue 220
+tavily key: yes
+  skip [maybe] Introducing Kobo: A Modern, AI-Conscious Programming Languag
+  skip [maybe] Vibes, Flows, Code - Agentic AI Social, AI Workflows
+  llm HTTP 503 gemini-3.5-flash-lite {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  llm error gemini-3.1-flash-lite HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+  llm HTTP 404 gemma-3-27b-it {
+  "error": {
+    "code": 404,
+    "message": "models/gemma-3-27b-it is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avai
+  free Gemini quota used up for today; remaining events wait for tomorrow's run
+llm calls 5 (free cap 220/day), searches 30 (this month 752/900, free plan 1,000)
+dropped: {'not healthtech': 3093, 'past': 18, 'too far out': 387, 'no US city match': 73, 'duplicate': 59}
+scored 4338; 708 pass the healthtech filter for the site
+  calendar picks: 14
+  approved submissions: 1
+site/index.html: 384 events (66 curated + scraped)

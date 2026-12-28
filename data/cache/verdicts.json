@@ -89177,5 +89177,528 @@
   "fp": "f2bd5d388862",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-mdUVoKJYfzKeCXD": {
+  "fp": "91770c9c7cbe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BhetkcWge40Uw9A": {
+  "fp": "ced80ad5566b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-SaTmZn7fDj2FFSQ": {
+  "fp": "233d98b3fc4b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-B10VaiargF1L96T": {
+  "fp": "c2235e7bab24",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-PEBOqoqoxHi2PD7": {
+  "fp": "1608958f322b",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-WkWM0vuF6w4c85B": {
+  "fp": "46894c859e40",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-GZM8hQ6G7pfwFD9": {
+  "fp": "18541d018d84",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lSL5TyxLaJTm9QM": {
+  "fp": "e5b22119d477",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Ever2hpGRJhSuQi": {
+  "fp": "b72526a5af7f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-RY4y589HF5BJeuS": {
+  "fp": "a1f84baf7be1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-IUvoyGyEGkyv9F1": {
+  "fp": "e01dbef5aad0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Fuq8ySqVvZ19THu": {
+  "fp": "e20edda6a8f7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-6Q7JHFTRQyblVr3": {
+  "fp": "b353cef49094",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-csCr7OISkkmsefi": {
+  "fp": "0d71b52d5788",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ar4zFaVZe7whdqd": {
+  "fp": "10c0c2ba5c90",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-73xdgOxr8KDe27g": {
+  "fp": "d8aaa2c8fd83",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-johEBGw4H4qNFO1": {
+  "fp": "49d6626f00dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-l6hLDHxYkFUWgJq": {
+  "fp": "a91f87953bee",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-kR9Dm4wvtloCVaT": {
+  "fp": "03d8da7f4b14",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-2ZDPctNMpFD9IZ4": {
+  "fp": "54866fe4cba5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-eRNDJFi64nPALQh": {
+  "fp": "008a91815950",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ELQoe8GHQHs2XZz": {
+  "fp": "c011e24c3af7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-06r5lODF7oQWYr5": {
+  "fp": "c62daf87f1ad",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-9hOTGnrC99r9be5": {
+  "fp": "75bd18455e31",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ydrgUPPGlTfsa5p": {
+  "fp": "2b22d1159287",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-n4o8CNOWOPovR3u": {
+  "fp": "c2b6cfca660e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-lAeM1MI4YdLv0XW": {
+  "fp": "b40a9f745e68",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-at7SsxHs3SjeU96": {
+  "fp": "667fef145dcf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002304842685": {
+  "fp": "be744c0da872",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2006081569978": {
+  "fp": "61b40fa53e7d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2002251194221": {
+  "fp": "83aec2b48f09",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "eventbrite:2001412977091": {
+  "fp": "2b7ccf7b3ff0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/whole-living/events/317821741/": {
+  "fp": "98e5b01af31d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/boston-healers-network/events/317106753/": {
+  "fp": "4dbff4076cac",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/santa-monica-new-tech/events/315457187/": {
+  "fp": "72c4e599b8ce",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/austinproduceralliance/events/317680425/": {
+  "fp": "773b2498a2a9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/patriots-33/events/317985286/": {
+  "fp": "25467878f3e6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/wine-on-wednesday-at-one-stop-wellness/events/317950110/": {
+  "fp": "84efe40b1f45",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/atlantavegetarians/events/317823887/": {
+  "fp": "2ef128d307fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-psychics/events/317957675/": {
+  "fp": "18635ae771d6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashvillewinegroup/events/317271733/": {
+  "fp": "f2e9fa789c04",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/mid-atlantic-computational-chemistry-macc/events/317633836/": {
+  "fp": "d952bb43d4ef",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/pranic-healing-bucks-county-meetup/events/317925952/": {
+  "fp": "31ffd2d91c57",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/philadelphia-pranic-healing/events/317925955/": {
+  "fp": "71b4935fe597",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/northeast-racquet-club-pickleball/events/317920340/": {
+  "fp": "723531a10448",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/amc20sand30s/events/317952218/": {
+  "fp": "44466b5bbdf5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/rancocas-state-park-hikers/events/317591922/": {
+  "fp": "935f706019cf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/southjerseypickleball/events/317749636/": {
+  "fp": "e1cd775f6266",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/willingboro-fitness-meetup/events/317809483/": {
+  "fp": "04563db4ca49",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/silicon-valley-generative-ai/events/317635811/": {
+  "fp": "de919748bec4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/technology-ai/events/317770475/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about a general-purpose programming language called Kobo, hosted by technology.ai, a technology company specializing in advanced products and AI-powered open source and cloud solutions.",
+   "No healthcare, health tech, life sciences, or related speakers, hosts, or medical topics mentioned in the evidence."
+  ],
+  "fp": "106db24d0bd1",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/easiest-ai-frisco-dfw/events/317915413/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "fcc320c3c4f6",
+  "triage": "maybe",
+  "researched": []
  }
 }
