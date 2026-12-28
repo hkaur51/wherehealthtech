@@ -179,6 +179,11 @@ def main():
 
     out = tpl.replace("__EV__", json.dumps(merged, ensure_ascii=False))
     out = out.replace("__PICKS__", json.dumps(picks))
+    try:   # health tech investors directory (from Simrat's "Health tech VC newsletters" sheet + leaders)
+        news = json.load(open("data/investors.json"))
+    except Exception:
+        news = []
+    out = out.replace("__NEWS__", json.dumps(news, ensure_ascii=False))
     try:
         submit_url = json.load(open("config.json")).get("submit_url", "")
     except Exception:

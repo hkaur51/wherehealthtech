@@ -1,0 +1,644 @@
+[
+ {
+  "firm": "Rock Health",
+  "invests": "Digital health venture fund that also publishes the field's best-known funding research",
+  "reads": [
+   {
+    "title": "Rock Weekly, plus quarterly funding reports",
+    "url": "https://rockhealth.com/rock-weekly",
+    "often": "Weekly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Megan Zweig",
+    "role": "President & CEO, Rock Health Advisory",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Megan%20Zweig%20Rock%20Health"
+   },
+   {
+    "name": "Katie Drasser",
+    "role": "CEO, RockHealth.org",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Katie%20Drasser%20Rock%20Health"
+   },
+   {
+    "name": "Halle Tecco",
+    "role": "Founder",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Halle%20Tecco%20Rock%20Health"
+   }
+  ],
+  "note": "Best weekly read on where digital health money goes",
+  "group": "read"
+ },
+ {
+  "firm": "Scrub Capital",
+  "invests": "Pre-seed to Series A health tech, with deals vetted by a network of clinicians",
+  "reads": [
+   {
+    "title": "The Differential",
+    "url": "https://scrubcapitalnewsletter.substack.com",
+    "often": "New, first issue Dec 2026"
+   },
+   {
+    "title": "Second Opinion, Christina Farr's newsletter",
+    "url": "https://secondopinion.media",
+    "often": "About weekly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Rebecca Mitchell",
+    "role": "Managing Partner",
+    "li": "https://www.linkedin.com/in/rebeccalynnmitchell"
+   },
+   {
+    "name": "Christina Farr",
+    "role": "General Partner and co-founder; former health tech journalist",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Christina%20Farr%20Scrub%20Capital"
+   },
+   {
+    "name": "Jonathan Slotkin",
+    "role": "Venture Partner; neurosurgeon",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Jonathan%20Slotkin%20Scrub%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Andreessen Horowitz (a16z) Bio + Health",
+  "invests": "The Silicon Valley venture firm's team for biotech and health tech",
+  "reads": [
+   {
+    "title": "Bio + Health newsletter",
+    "url": "https://info.a16z.com/newsletters-bio.html",
+    "often": "Monthly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Julie Yoo",
+    "role": "General Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Julie%20Yoo%20a16z"
+   },
+   {
+    "name": "Vineeta Agarwala",
+    "role": "General Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Vineeta%20Agarwala%20a16z"
+   },
+   {
+    "name": "Jorge Conde",
+    "role": "General Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Jorge%20Conde%20a16z"
+   },
+   {
+    "name": "Daisy Wolf",
+    "role": "General Partner, named Dec 2026",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Daisy%20Wolf%20a16z"
+   }
+  ],
+  "note": "Also on Substack at a16zbiohealth.substack.com",
+  "group": "read"
+ },
+ {
+  "firm": "Halle Tecco",
+  "invests": "Rock Health founder, now a board partner at Giant Ventures; a Johns Hopkins Bloomberg MPH alum",
+  "reads": [
+   {
+    "title": "Her Substack, the Heart of Healthcare podcast and the book Massively Better Healthcare",
+    "url": "https://halletecco.substack.com",
+    "often": "About monthly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Halle Tecco",
+    "role": "Board Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Halle%20Tecco%20Giant%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Clarma Capital",
+  "invests": "European life sciences venture fund",
+  "reads": [
+   {
+    "title": "HealthVC",
+    "url": "https://healthvc.substack.com",
+    "often": "Weekly, Sundays"
+   }
+  ],
+  "people": [
+   {
+    "name": "Martyn Eeles",
+    "role": "Managing Partner; writes HealthVC for 18,000+ readers",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Martyn%20Eeles%20Clarma%20Capital"
+   }
+  ],
+  "note": "Explains how venture works in plain language",
+  "group": "read"
+ },
+ {
+  "firm": "Breyer Capital",
+  "invests": "Venture firm investing in healthcare and life sciences, among other areas",
+  "reads": [
+   {
+    "title": "Morgan's newsletter; he also writes for Decoding Bio",
+    "url": "https://morgancheatham.substack.com",
+    "often": ""
+   }
+  ],
+  "people": [
+   {
+    "name": "Morgan Cheatham",
+    "role": "Investor; Harvard medical geneticist on the NEJM AI editorial team",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Morgan%20Cheatham%20Breyer%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Next Ventures",
+  "invests": "Early-stage fund for whole-person health, from wellness to care delivery",
+  "reads": [
+   {
+    "title": "NEXT VENTŪRES newsletter",
+    "url": "https://substack.com/@nextventures",
+    "often": ""
+   }
+  ],
+  "people": [
+   {
+    "name": "Lance Armstrong",
+    "role": "Co-founder",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Lance%20Armstrong%20Next%20Ventures"
+   },
+   {
+    "name": "Mel Strong",
+    "role": "Founding Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Mel%20Strong%20Next%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "CHAP Health Ventures",
+  "invests": "Pre-seed and seed fund for healthcare software and data",
+  "reads": [
+   {
+    "title": "Healthy Patterns, by the firm's healthcare team",
+    "url": "https://qidong.substack.com",
+    "often": ""
+   }
+  ],
+  "people": [
+   {
+    "name": "Qidong Jia",
+    "role": "General Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Qidong%20Jia%20CHAP%20Health%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Heal Capital",
+  "invests": "Berlin health tech fund backed by German private health insurers",
+  "reads": [
+   {
+    "title": "Healthtech Off The Record",
+    "url": "https://healthtechofftherecord.substack.com",
+    "often": "Weekly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Eckhardt Weber",
+    "role": "Founding Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Eckhardt%20Weber%20Heal%20Capital"
+   },
+   {
+    "name": "Christian Lautner",
+    "role": "Founding Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Christian%20Lautner%20Heal%20Capital"
+   },
+   {
+    "name": "Lucas Mittelmeier",
+    "role": "Investor and physician; writes the newsletter",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Lucas%20Mittelmeier%20Heal%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Niha Jain",
+  "invests": "Healthcare investor who moved from strategy consulting to hospitals and startups",
+  "reads": [
+   {
+    "title": "Venturing into Healthcare",
+    "url": "https://venturingintohealthcare.substack.com",
+    "often": ""
+   }
+  ],
+  "people": [
+   {
+    "name": "Niha Jain",
+    "role": "Investor and writer",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Niha%20Jain%20healthcare"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Margins of Medicine",
+  "invests": "Newsletter by a New York medical student who also invests",
+  "reads": [
+   {
+    "title": "Margins of Medicine",
+    "url": "https://marginsofmedicine.substack.com",
+    "often": ""
+   }
+  ],
+  "people": [],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Headline",
+  "invests": "Global generalist venture firm (not health-specific)",
+  "reads": [
+   {
+    "title": "Headline blog newsletter and Headline Edit, a tech news digest",
+    "url": "https://blog.headline.com",
+    "often": ""
+   }
+  ],
+  "people": [],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Menlo Ventures",
+  "invests": "Generalist venture firm with a healthcare AI focus",
+  "reads": [
+   {
+    "title": "State of AI in Healthcare",
+    "url": "https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/",
+    "often": "Yearly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Greg Yap",
+    "role": "Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Greg%20Yap%20Menlo%20Ventures"
+   },
+   {
+    "name": "JP Sanday",
+    "role": "Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=JP%20Sanday%20Menlo%20Ventures"
+   }
+  ],
+  "note": "Built on a survey of healthcare and life sciences executives",
+  "group": "report"
+ },
+ {
+  "firm": "Bessemer Venture Partners",
+  "invests": "Generalist venture firm with a long-running healthcare team",
+  "reads": [
+   {
+    "title": "State of Health AI and the Healthcare AI ROI Scorecard",
+    "url": "https://www.bvp.com/atlas/the-2026-healthcare-ai-roi-scorecard",
+    "often": "Yearly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Steve Kraus",
+    "role": "Partner; leads healthcare investing and co-hosts the A Healthy Dose podcast",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Steve%20Kraus%20Bessemer%20Venture%20Partners"
+   },
+   {
+    "name": "Sofia Guerra",
+    "role": "Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Sofia%20Guerra%20Bessemer%20Venture%20Partners"
+   }
+  ],
+  "note": "",
+  "group": "report"
+ },
+ {
+  "firm": "Define Ventures",
+  "invests": "Early-stage digital health fund",
+  "reads": [
+   {
+    "title": "Health Tech Report and AI strategy reports",
+    "url": "https://medium.com/@definevc",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Lynne Chou O'Keefe",
+    "role": "Founder & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Lynne%20Chou%20O%27Keefe%20Define%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "report"
+ },
+ {
+  "firm": "Venrock",
+  "invests": "Venture firm started by the Rockefeller family, with a big healthcare team",
+  "reads": [
+   {
+    "title": "Yearly healthcare predictions in Fortune",
+    "url": "https://fortune.com/author/bob-kocher/",
+    "often": "Yearly, December"
+   }
+  ],
+  "people": [
+   {
+    "name": "Bob Kocher",
+    "role": "Partner; physician and former Obama White House health adviser",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Bob%20Kocher%20Venrock"
+   },
+   {
+    "name": "Bryan Roberts",
+    "role": "Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Bryan%20Roberts%20Venrock"
+   }
+  ],
+  "note": "",
+  "group": "report"
+ },
+ {
+  "firm": "F-Prime Capital",
+  "invests": "Fidelity-born venture firm investing in healthcare and tech",
+  "reads": [
+   {
+    "title": "Blog",
+    "url": "https://fprimecapital.com/blogs",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Stephen Knight",
+    "role": "President & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Stephen%20Knight%20F-Prime%20Capital"
+   },
+   {
+    "name": "Carl Byers",
+    "role": "Partner, healthtech",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Carl%20Byers%20F-Prime%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "Flare Capital Partners",
+  "invests": "Boston fund focused only on health tech",
+  "reads": [
+   {
+    "title": "Perspectives blog and Expert Roundtable insights",
+    "url": "https://www.flarecapital.com/insights",
+    "often": "Quarterly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Michael Greeley",
+    "role": "Co-founder & General Partner; writes the On the Flying Bridge blog",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Michael%20Greeley%20Flare%20Capital"
+   },
+   {
+    "name": "Dan Gebremedhin",
+    "role": "Partner; physician",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Dan%20Gebremedhin%20Flare%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "General Catalyst",
+  "invests": "Large generalist firm with a Health Assurance practice",
+  "reads": [
+   {
+    "title": "Perspectives blog",
+    "url": "https://www.generalcatalyst.com/perspectives",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Holly Maloney",
+    "role": "Head of Health Assurance & Managing Director",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Holly%20Maloney%20General%20Catalyst"
+   },
+   {
+    "name": "Daryl Tol",
+    "role": "President, HATCo",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Daryl%20Tol%20General%20Catalyst"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "Oak HC/FT",
+  "invests": "Venture and growth firm for healthcare and fintech",
+  "reads": [
+   {
+    "title": "Ideas page",
+    "url": "https://www.oakhcft.com",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Annie Lamont",
+    "role": "Co-founder & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Annie%20Lamont%20Oak%20HC/FT"
+   },
+   {
+    "name": "Andrew Adams",
+    "role": "Co-founder & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Andrew%20Adams%20Oak%20HC/FT"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "Khosla Ventures",
+  "invests": "Generalist firm with a health and biotech practice",
+  "reads": [
+   {
+    "title": "Posts on its website",
+    "url": "https://www.khoslaventures.com",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Alex Morgan",
+    "role": "Partner; MD-PhD in biomedical informatics",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Alex%20Morgan%20Khosla%20Ventures",
+    "x": "https://x.com/genomicsdoc"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "GV",
+  "invests": "Alphabet's venture arm, with a life sciences and health team",
+  "reads": [
+   {
+    "title": "News and posts",
+    "url": "https://gv.com/archive",
+    "often": "Every so often"
+   }
+  ],
+  "people": [
+   {
+    "name": "Krishna Yeshwant",
+    "role": "Managing Partner; internal medicine physician",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Krishna%20Yeshwant%20GV"
+   }
+  ],
+  "note": "",
+  "group": "blog"
+ },
+ {
+  "firm": "Frist Cressey Ventures",
+  "invests": "Nashville health care venture firm",
+  "reads": [],
+  "people": [
+   {
+    "name": "Bill Frist",
+    "role": "Co-founder & Managing Partner; former US Senate Majority Leader and surgeon",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Bill%20Frist%20Frist%20Cressey%20Ventures"
+   },
+   {
+    "name": "Navid Farzad",
+    "role": "Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Navid%20Farzad%20Frist%20Cressey%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "Town Hall Ventures",
+  "invests": "Invests in care for Medicare and Medicaid populations",
+  "reads": [],
+  "people": [
+   {
+    "name": "Andy Slavitt",
+    "role": "Co-founder; former CMS administrator",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Andy%20Slavitt%20Town%20Hall%20Ventures"
+   },
+   {
+    "name": "Trevor Price",
+    "role": "Co-founder",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Trevor%20Price%20Town%20Hall%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "Optum Ventures",
+  "invests": "Venture arm tied to Optum, UnitedHealth Group's health services business",
+  "reads": [],
+  "people": [
+   {
+    "name": "Laura Veroneau",
+    "role": "Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Laura%20Veroneau%20Optum%20Ventures"
+   },
+   {
+    "name": "Larry Renfro",
+    "role": "Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Larry%20Renfro%20Optum%20Ventures"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "7wireVentures",
+  "invests": "Chicago fund for consumer-focused digital health",
+  "reads": [],
+  "people": [
+   {
+    "name": "Glen Tullman",
+    "role": "Co-founder & Managing Partner; founded Livongo",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Glen%20Tullman%207wireVentures"
+   },
+   {
+    "name": "Lee Shapiro",
+    "role": "Co-founder & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Lee%20Shapiro%207wireVentures"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "Kairos HQ",
+  "invests": "New York company builder for housing and health (led Alloy Health's Dec 2026 round)",
+  "reads": [],
+  "people": [
+   {
+    "name": "Ankur Jain",
+    "role": "Co-founder & Co-CEO",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Ankur%20Jain%20Kairos"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "Questa Capital",
+  "invests": "Growth-stage fund for healthcare services, tech and devices",
+  "reads": [],
+  "people": [
+   {
+    "name": "Ryan Drant",
+    "role": "Founder & Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Ryan%20Drant%20Questa%20Capital"
+   },
+   {
+    "name": "Bradley Sloan",
+    "role": "Managing Partner",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Bradley%20Sloan%20Questa%20Capital"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ },
+ {
+  "firm": "Healthworx",
+  "invests": "Innovation and investment arm of the health insurer CareFirst",
+  "reads": [],
+  "people": [
+   {
+    "name": "Ricardo Johnson",
+    "role": "EVP, Enterprise Strategy; leads Healthworx",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Ricardo%20Johnson%20CareFirst%20Healthworx"
+   }
+  ],
+  "note": "",
+  "group": "follow"
+ }
+]
