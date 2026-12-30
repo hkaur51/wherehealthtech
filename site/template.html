@@ -776,6 +776,9 @@ html,body{overflow-x:clip}
 .lfr button{flex:0 0 auto;font:600 15px/1 var(--luma);color:#fff;background:var(--ink);border:0;border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer}
 .lf small{display:block;margin-top:7px;font-size:12.5px;color:#8b8d90}
 .lfm{margin:6px 0 0;font-size:13.5px;color:#55575a;min-height:1px}
+.nlwhy{margin:6px 0 0;font-size:14px;line-height:1.45;color:#55575a}
+.nlwhyd{margin:4px 2px 0;font-size:16px;line-height:1.55;color:var(--ink)}
+.nld p.nldm{margin-bottom:28px!important}
 /* v45: JPM27 link, a slow light sweep across the word */
 #jpmb .shine{font-weight:600;background:linear-gradient(100deg,#c2410c 0%,#e8590c 38%,#ffd8a8 50%,#e8590c 62%,#c2410c 100%);background-size:250% 100%;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:700!important;animation:shine 3.2s ease-in-out infinite}
 @keyframes shine{0%{background-position:100% 0}60%,100%{background-position:0 0}}
@@ -1231,13 +1234,13 @@ function openNews(){
     const seg=`<div class="nlseg" role="group" aria-label="Newsletter type"><button type="button" data-v="inv" aria-pressed="${view==="inv"}">Investors</button><button type="button" data-v="gen" aria-pressed="${view==="gen"}">General</button></div>`;
     const body=view==="inv"
       ?secs.map(([g,h])=>{const L=NEWS.map((f,i)=>[f,i]).filter(([f])=>f.group===g);return L.length?`<section class="nlsec"><h4 class="nlh2">${h}</h4>${L.map(([f,i])=>`<button type="button" class="nlrow" data-i="${i}"><div><b>${esc(f.firm)}</b><small>${esc(sub(f))}</small></div><i aria-hidden="true">›</i></button>`).join("")}</section>`:""}).join("")
-      :[...new Set(GEN.map(n=>n.sec||""))].map(sec=>`<section class="nlsec">${sec?`<h4 class="nlh2">${esc(sec)}</h4>`:""}${GEN.filter(n=>(n.sec||"")===sec).map(n=>`<a class="nlrow" href="${esc(n.url)}" target="_blank" rel="noopener"><div><b>${esc(n.title)}</b><small>${esc(n.by)}${n.often?" · "+esc(n.often):""}</small></div><i aria-hidden="true">↗</i></a>`).join("")}</section>`).join("");
+      :[...new Set(GEN.map(n=>n.sec||""))].map(sec=>`<section class="nlsec">${sec?`<h4 class="nlh2">${esc(sec)}</h4>`:""}${GEN.filter(n=>(n.sec||"")===sec).map(n=>`<a class="nlrow" href="${esc(n.url)}" target="_blank" rel="noopener"><div><b>${esc(n.title)}</b><small>${esc(n.by)}${n.often?" · "+esc(n.often):""}</small>${n.why?`<p class="nlwhy">${esc(n.why)}</p>`:""}</div><i aria-hidden="true">↗</i></a>`).join("")}</section>`).join("");
     pl.innerHTML=seg+body;
     pl.querySelectorAll(".nlseg button").forEach(b=>b.addEventListener("click",()=>{view=openNews.view=b.dataset.v;list();pl.scrollTop=0}));
     pl.querySelectorAll(".nlrow[data-i]").forEach(b=>b.addEventListener("click",()=>{openNews.st=pl.scrollTop;detail(NEWS[+b.dataset.i])}));
   };
   const detail=f=>{
-    pl.innerHTML=`<div class="nld"><button type="button" class="nlback">‹ Newsletters</button><h3>${esc(f.firm)}</h3><p class="nldm">${esc(f.invests)}</p>
+    pl.innerHTML=`<div class="nld"><button type="button" class="nlback">‹ Newsletters</button><h3>${esc(f.firm)}</h3><p class="nldm">${esc(f.invests)}</p>${f.why?`<section class="nlsec"><h4 class="nlh2">Why read</h4><p class="nlwhyd">${esc(f.why)}</p></section>`:""}
       ${f.reads.length?`<section class="nlsec"><h4 class="nlh2">Read</h4>${f.reads.map(r=>`<a class="nlrow go" href="${esc(r.url)}" target="_blank" rel="noopener"><div><b>${esc(r.title)}</b>${r.often?`<small>${esc(r.often)}</small>`:""}</div><i aria-hidden="true">↗</i></a>`).join("")}</section>`:""}
       ${f.people.length?`<section class="nlsec"><h4 class="nlh2">Follow on LinkedIn</h4>${f.people.map(p=>`<a class="nlrow nlpe" href="${esc(p.li)}" target="_blank" rel="noopener"><div><b>${esc(p.name)}</b><small>${esc(p.role)}</small></div><i aria-hidden="true">↗</i></a>${p.x?`<a class="nlrow nlpe" href="${esc(p.x)}" target="_blank" rel="noopener"><div><b>${esc(p.name)} on X</b></div><i aria-hidden="true">↗</i></a>`:""}`).join("")}</section>`:""}</div>`;
     pl.scrollTop=0;const bk=pl.querySelector(".nlback");bk.focus({preventScroll:true});

@@ -1,21 +1,209 @@
 [
- {"sec":"Health tech news","title":"STAT Health Tech","by":"STAT News","about":"Reported news on AI, devices, telehealth and how Medicare pays for health tech","often":"Tue & Thu","url":"https://www.statnews.com/category/health-tech/"},
- {"sec":"Health tech news","title":"STAT Morning Rounds","by":"STAT News","about":"Daily briefing on health, medicine and science","often":"Daily","url":"https://www.statnews.com"},
- {"sec":"Health tech news","title":"Health Tech Nerds","by":"Kevin O'Leary","about":"Weekly roundup of health tech news and funding","often":"Sundays","url":"https://www.healthtechnerds.com"},
- {"sec":"Health tech news","title":"Out-Of-Pocket","by":"Nikhil Krishnan","about":"Funny, sharp deep dives on how US healthcare actually works","often":"Weekly","url":"https://www.outofpocket.health"},
- {"sec":"Health tech news","title":"Hospitalogy","by":"Blake Madden","about":"Healthcare business: M&A, strategy, health systems","often":"Twice a week","url":"https://hospitalogy.com"},
- {"sec":"Health tech news","title":"Healthcare Huddle","by":"Jared Dashevsky, MD","about":"How healthcare works, in plain language","often":"Weekly","url":"https://www.healthcarehuddle.com"},
- {"sec":"Health tech news","title":"Digital Health Wire","by":"Digital Health Wire","about":"Short roundup of digital health news","often":"Twice a week","url":"https://digitalhealthwire.com"},
- {"sec":"Health tech news","title":"Healthcare Dive","by":"Industry Dive","about":"Free daily healthcare industry headlines","often":"Daily","url":"https://www.healthcaredive.com"},
- {"sec":"AI in healthcare","title":"NEJM AI","by":"New England Journal of Medicine","about":"Research and commentary on AI in clinical medicine","often":"Monthly","url":"https://ai.nejm.org"},
- {"sec":"AI in healthcare","title":"Healthcare AI Guy","by":"Healthcare AI Guy","about":"What's happening with AI across healthcare, in one read","often":"Weekly","url":"https://healthcareaiguy.beehiiv.com"},
- {"sec":"AI in healthcare","title":"AI Health Uncut","by":"Sergei Polevikov, PhD","about":"Blunt takes on health AI startups and hype","often":"Weekly","url":"https://sergeiai.substack.com"},
- {"sec":"Clinicians who build","title":"Clinical Product Thinking","by":"Dr. Louise Rix","about":"How clinicians think about building health products","often":"","url":"https://clinicalproduct.substack.com"},
- {"sec":"Clinicians who build","title":"Startup Physicians","by":"Dr. Alison Curfman","about":"For doctors moving into startups, advising and founding","often":"Weekly","url":"https://www.startupphysicians.com"},
- {"sec":"Clinicians who build","title":"Mental Dental","by":"Dr. Ryan Gross","about":"Dentistry, practice and the business of dental care","often":"","url":"https://www.mentaldental.com"},
- {"sec":"Clinicians who build","title":"NXGN","by":"NXGN","about":"For the next generation of health tech and biotech leaders","often":"","url":"https://nxgn.substack.com"},
- {"sec":"Science and global health","title":"Global Health NOW","by":"Johns Hopkins Bloomberg School of Public Health","about":"Global health news and commentary","often":"Weekdays","url":"https://www.globalhealthnow.org"},
- {"sec":"Science and global health","title":"Biotech Dodo","by":"SomX","about":"Biotech explained, startups and science","often":"","url":"https://biotechdodo.substack.com"},
- {"sec":"Events and community","title":"Health2Tech","by":"Alex Koshykov","about":"Digital health events in NYC and beyond, plus news","often":"Monthly","url":"https://health2tech.beehiiv.com"},
- {"sec":"Startups","title":"a16z speedrun","by":"Andreessen Horowitz","about":"Essays and interviews from founders and investors","often":"Weekly","url":"https://speedrun.substack.com"}
+ {
+  "sec": "Health tech news",
+  "title": "STAT Health Tech",
+  "by": "STAT News",
+  "about": "Reported news on AI, devices, telehealth and how Medicare pays for health tech",
+  "often": "Tue & Thu",
+  "url": "https://www.statnews.com/category/health-tech/",
+  "why": "Reported news, not opinion: the place to learn what actually happened in health tech this week."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "STAT Morning Rounds",
+  "by": "STAT News",
+  "about": "Daily briefing on health, medicine and science",
+  "often": "Daily",
+  "url": "https://www.statnews.com",
+  "why": "A fast daily read on medicine, science and health policy before your day starts."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Health Tech Nerds",
+  "by": "Kevin O'Leary",
+  "about": "Weekly roundup of health tech news and funding",
+  "often": "Sundays",
+  "url": "https://www.healthtechnerds.com",
+  "why": "One Sunday email that rounds up the week's health tech news and funding so you don't have to."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Out-Of-Pocket",
+  "by": "Nikhil Krishnan",
+  "about": "Funny, sharp deep dives on how US healthcare actually works",
+  "often": "Weekly",
+  "url": "https://www.outofpocket.health",
+  "why": "The funniest, clearest explanations of how US healthcare money really moves. Great if you're new to the industry."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Hospitalogy",
+  "by": "Blake Madden",
+  "about": "Healthcare business: M&A, strategy, health systems",
+  "often": "Twice a week",
+  "url": "https://hospitalogy.com",
+  "why": "Health system strategy and deals, explained by a former healthcare consultant."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Healthcare Huddle",
+  "by": "Jared Dashevsky, MD",
+  "about": "How healthcare works, in plain language",
+  "often": "Weekly",
+  "url": "https://www.healthcarehuddle.com",
+  "why": "Healthcare business news simplified by a physician, made for clinicians short on time."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Digital Health Wire",
+  "by": "Digital Health Wire",
+  "about": "Short roundup of digital health news",
+  "often": "Twice a week",
+  "url": "https://digitalhealthwire.com",
+  "why": "A short scan of digital health news, readable in a few minutes."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Healthcare Dive",
+  "by": "Industry Dive",
+  "about": "Free daily healthcare industry headlines",
+  "often": "Daily",
+  "url": "https://www.healthcaredive.com",
+  "why": "Free daily headlines on hospitals, payers and policy."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Thoughts on Healthcare Markets and Technology",
+  "by": "onhealthcare.tech",
+  "about": "Business of healthcare, investing and policy",
+  "often": "",
+  "url": "https://www.onhealthcare.tech",
+  "why": "Long, data-heavy analysis of health tech markets, with a searchable archive by topic."
+ },
+ {
+  "sec": "Health tech news",
+  "title": "Elion",
+  "by": "Elion",
+  "about": "Vendor research and market maps for health systems",
+  "often": "",
+  "url": "https://www.elion.health/resources",
+  "why": "Market maps and buyer's guides showing which health tech vendors health systems are choosing, and why."
+ },
+ {
+  "sec": "AI in healthcare",
+  "title": "NEJM AI",
+  "by": "New England Journal of Medicine",
+  "about": "Research and commentary on AI in clinical medicine",
+  "often": "Monthly",
+  "url": "https://ai.nejm.org",
+  "why": "Peer-reviewed research on AI in medicine: what works, what doesn't, and the evidence behind it."
+ },
+ {
+  "sec": "AI in healthcare",
+  "title": "Healthcare AI Guy",
+  "by": "Healthcare AI Guy",
+  "about": "What's happening with AI across healthcare, in one read",
+  "often": "Weekly",
+  "url": "https://healthcareaiguy.beehiiv.com",
+  "why": "A weekly roundup of AI news across healthcare, read by operators, clinicians and investors."
+ },
+ {
+  "sec": "AI in healthcare",
+  "title": "AI Health Uncut",
+  "by": "Sergei Polevikov, PhD",
+  "about": "Blunt takes on health AI startups and hype",
+  "often": "Weekly",
+  "url": "https://sergeiai.substack.com",
+  "why": "Blunt takes on health AI startups and hype from a data scientist and founder."
+ },
+ {
+  "sec": "AI in healthcare",
+  "title": "Ground Truths",
+  "by": "Eric Topol, Scripps Research",
+  "about": "Medical research and AI",
+  "often": "Weekly",
+  "url": "https://erictopol.substack.com",
+  "why": "A leading cardiologist and researcher on the newest science and AI in medicine. Free, with no ads."
+ },
+ {
+  "sec": "Clinicians who build",
+  "title": "Clinical Product Thinking",
+  "by": "Dr. Louise Rix",
+  "about": "How clinicians think about building health products",
+  "often": "",
+  "url": "https://clinicalproduct.substack.com",
+  "why": "How to turn clinical insight into products people use, from a doctor who builds them."
+ },
+ {
+  "sec": "Clinicians who build",
+  "title": "Startup Physicians",
+  "by": "Dr. Alison Curfman",
+  "about": "For doctors moving into startups, advising and founding",
+  "often": "Weekly",
+  "url": "https://www.startupphysicians.com",
+  "why": "For doctors moving into startups: advising, joining or founding, without quitting medicine."
+ },
+ {
+  "sec": "Clinicians who build",
+  "title": "Mental Dental",
+  "by": "Dr. Ryan Gross",
+  "about": "Dentistry, practice and the business of dental care",
+  "often": "",
+  "url": "https://www.mentaldental.com",
+  "why": "Dentistry and the business of dental care, rare in health tech coverage."
+ },
+ {
+  "sec": "Clinicians who build",
+  "title": "NXGN",
+  "by": "NXGN",
+  "about": "For the next generation of health tech and biotech leaders",
+  "often": "",
+  "url": "https://nxgn.substack.com",
+  "why": "Written for early-career people building toward leadership in health tech and biotech."
+ },
+ {
+  "sec": "Clinicians who build",
+  "title": "Health API Guy",
+  "by": "Brendan Keeler",
+  "about": "Healthcare data, interoperability and APIs",
+  "often": "Weekly",
+  "url": "https://healthapiguy.substack.com",
+  "why": "The go-to guide to how health data moves between systems like Epic. Essential if you build software for providers."
+ },
+ {
+  "sec": "Science and global health",
+  "title": "Global Health NOW",
+  "by": "Johns Hopkins Bloomberg School of Public Health",
+  "about": "Global health news and commentary",
+  "often": "Weekdays",
+  "url": "https://www.globalhealthnow.org",
+  "why": "Global health news and commentary from Johns Hopkins, beyond the US market."
+ },
+ {
+  "sec": "Science and global health",
+  "title": "Biotech Dodo",
+  "by": "SomX",
+  "about": "Biotech explained, startups and science",
+  "often": "",
+  "url": "https://biotechdodo.substack.com",
+  "why": "Biotech explained in plain language, from science to startups."
+ },
+ {
+  "sec": "Events and community",
+  "title": "Health2Tech",
+  "by": "Alex Koshykov",
+  "about": "Digital health events in NYC and beyond, plus news",
+  "often": "Monthly",
+  "url": "https://health2tech.beehiiv.com",
+  "why": "Digital health events in NYC and beyond, plus the talks that came out of them."
+ },
+ {
+  "sec": "Startups",
+  "title": "a16z speedrun",
+  "by": "Andreessen Horowitz",
+  "about": "Essays and interviews from founders and investors",
+  "often": "Weekly",
+  "url": "https://speedrun.substack.com",
+  "why": "Founder essays and interviews on building fast, from a16z's accelerator."
+ }
 ]
