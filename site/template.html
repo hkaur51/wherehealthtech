@@ -766,6 +766,10 @@ html,body{overflow-x:clip}
 .brand{position:fixed;top:max(14px,env(safe-area-inset-top));left:max(18px,env(safe-area-inset-left));z-index:1;font-family:var(--hand);font-size:clamp(30px,6vw,40px);line-height:1;color:var(--blue);text-decoration:none}.brand span{color:#e6a90f}
 @media (max-height:520px){.brand{font-size:26px}.hint{font-size:20px!important;bottom:6px!important}}
 .hint{transition:opacity .8s;position:fixed;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));text-align:center;font-family:var(--hand);font-size:28px;color:var(--blue);pointer-events:none}
+/* v45: JPM27 link, a slow light sweep across the word */
+#jpmb .shine{font-weight:600;background:linear-gradient(100deg,#c2410c 0%,#e8590c 38%,#ffd8a8 50%,#e8590c 62%,#c2410c 100%);background-size:250% 100%;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:700!important;animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){#jpmb .shine{animation:none;background-position:50% 0}}
 /* v44: solid sheets. Nothing from the home page shows through a panel */
 .panel{background:#fbf9f3!important;background-image:none!important}
 .panel::before{display:none!important}
@@ -1056,7 +1060,7 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><span class="calimg"><img src=
   </div>
   <ul class="sugg" id="sugg" role="listbox" hidden></ul>
  </div>
- <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__jpm" id="jpmb">JPM Week <span aria-hidden="true">&rarr;</span></button></p>
+ <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__jpm" id="jpmb"><span class="shine">JPM27</span> <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
 <footer class="byline"><a class="bytext" href="https://harsimratkaur.com" target="_blank" rel="noopener">by Harsimrat Kaur</a><div class="bylinks">
@@ -1245,7 +1249,7 @@ function jpmEvents(){
 const JPM_MAIN=/jpmorgan\.com|informaconnect\.com\/biotech-showcase|resiconference\.com/i;
 function openJPM(){
   const L=jpmEvents();curList=L;curCity="__jpm";
-  document.getElementById("pt").textContent="JPM Week";document.getElementById("pic").hidden=true;
+  document.getElementById("pt").textContent="JPM27";document.getElementById("pic").hidden=true;
   document.getElementById("pc").textContent=`Jan 11 to 14, San Francisco · ${L.length} events`;
   const row=e=>`<button type="button" class="nlrow" data-jid="${esc(evId(e))}"><div><b>${esc(e.t)}</b><small>${esc(e.w||"")}${e.v?" · "+esc(e.v):""}</small></div><i aria-hidden="true">›</i></button>`;
   const main=L.filter(e=>JPM_MAIN.test(e.u||"")),side=L.filter(e=>!JPM_MAIN.test(e.u||""));
