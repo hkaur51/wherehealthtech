@@ -47,7 +47,7 @@
   "people": [
    {
     "name": "Rebecca Mitchell",
-    "role": "Managing Partner",
+    "role": "Founding Managing Partner",
     "li": "https://www.linkedin.com/in/rebeccalynnmitchell"
    },
    {
@@ -59,6 +59,11 @@
     "name": "Jonathan Slotkin",
     "role": "Venture Partner; neurosurgeon",
     "li": "https://www.linkedin.com/search/results/people/?keywords=Jonathan%20Slotkin%20Scrub%20Capital"
+   },
+   {
+    "name": "Carly Newhouse",
+    "role": "Head of Community; clinician and builder",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Carly%20Newhouse%20Scrub%20Capital"
    }
   ],
   "note": "",
@@ -279,6 +284,61 @@
    }
   ],
   "people": [],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Graham & Walker",
+  "invests": "Early-stage venture fund backing pre-consensus founders, many of them women, including in health",
+  "reads": [
+   {
+    "title": "Graham & Walker Headlines",
+    "url": "https://grahamandwalker.substack.com",
+    "often": "Monthly"
+   },
+   {
+    "title": "Venture with Leslie, Leslie Feinzaig's Substack",
+    "url": "https://lesliefeinzaig.substack.com",
+    "often": "Weekly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Leslie Feinzaig",
+    "role": "Founder & General Partner; founded the Female Founders Alliance",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Leslie%20Feinzaig%20Graham%20%26%20Walker"
+   }
+  ],
+  "note": "",
+  "group": "read"
+ },
+ {
+  "firm": "Pear VC",
+  "invests": "Pre-seed and seed venture firm with a healthcare practice",
+  "reads": [
+   {
+    "title": "Pear Healthcare Playbook, newsletter and podcast",
+    "url": "https://pearhealthcareplaybook.substack.com",
+    "often": "Weekly"
+   }
+  ],
+  "people": [
+   {
+    "name": "Vivien Ho",
+    "role": "Hosts the Pear Healthcare Playbook",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Vivien%20Ho%20Pear%20VC"
+   },
+   {
+    "name": "Andrew Parambath",
+    "role": "Physician; co-hosts the Pear Healthcare Playbook",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Andrew%20Parambath%20Pear%20VC"
+   },
+   {
+    "name": "Lipsa Panda",
+    "role": "Co-hosts the Pear Healthcare Playbook",
+    "li": "https://www.linkedin.com/search/results/people/?keywords=Lipsa%20Panda%20Pear%20VC"
+   }
+  ],
   "note": "",
   "group": "read"
  },
