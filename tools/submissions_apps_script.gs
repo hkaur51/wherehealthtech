@@ -16,10 +16,33 @@ function doPost(e) {
   const clip = (s, n) => String(s || "").slice(0, n);
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   if (d.kind === "visit") {                               // visit counter: no names, no IP
+    const VH = ["When", "Page", "City or event", "Came from", "Phone", "Visitor (anonymous)", "Returning", "Source tag", "Time zone"];
     let v = ss.getSheetByName("Visits");
-    if (!v) { v = ss.insertSheet("Visits"); v.appendRow(["When", "Page", "City or event", "Came from", "Phone"]); }
-    if (["home", "city", "event", "picks", "news", "jpm"].indexOf(d.view) < 0) return out({ ok: false });
-    v.appendRow([new Date(), d.view, clip(d.what, 120), clip(d.ref, 80), d.phone ? "yes" : "no"]);
+    if (!v) { v = ss.insertSheet("Visits"); v.appendRow(VH); }
+    else if (v.getLastColumn() < VH.length) v.getRange(1, 1, 1, VH.length).setValues([VH]);
+    if (["home", "city", "event", "picks", "news", "jpm", "out", "link", "search"].indexOf(d.view) < 0) return out({ ok: false });
+    v.appendRow([new Date(), d.view, clip(d.what, 120), clip(d.ref, 80), d.phone ? "yes" : "no",
+      clip(d.vid, 12), d.ret ? "yes" : "no", clip(d.src, 20), clip(d.tz, 40)]);
+    return out({ ok: true });
+  }
+  if (d.kind === "subscribe") {                           // weekly email list: email + city only
+    const email = clip(d.email, 120).trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return out({ ok: false });
+    let sub = ss.getSheetByName("Subscribers");
+    if (!sub) { sub = ss.insertSheet("Subscribers"); sub.appendRow(["Signed up", "Email", "City", "Source tag", "Unsubscribed"]); }
+    if (sub.getLastRow() > 1) {
+      const rows = sub.getRange(2, 2, sub.getLastRow() - 1, 2).getValues();
+      if (rows.some(r => String(r[0]).toLowerCase() === email && r[1] === clip(d.city, 60))) return out({ ok: true, duplicate: true });
+    }
+    sub.appendRow([new Date(), email, clip(d.city, 60), clip(d.src, 20), ""]);
+    return out({ ok: true });
+  }
+  if (d.kind === "feedback") {                            // "What's missing?" box
+    const text = clip(d.text, 300).trim();
+    if (!text) return out({ ok: false });
+    let fb = ss.getSheetByName("Feedback");
+    if (!fb) { fb = ss.insertSheet("Feedback"); fb.appendRow(["Received", "City", "What's missing"]); }
+    fb.appendRow([new Date(), clip(d.city, 60), text]);
     return out({ ok: true });
   }
   if (d.kind === "going") {

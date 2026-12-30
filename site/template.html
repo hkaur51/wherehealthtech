@@ -766,6 +766,16 @@ html,body{overflow-x:clip}
 .brand{position:fixed;top:max(14px,env(safe-area-inset-top));left:max(18px,env(safe-area-inset-left));z-index:1;font-family:var(--hand);font-size:clamp(30px,6vw,40px);line-height:1;color:var(--blue);text-decoration:none}.brand span{color:#e6a90f}
 @media (max-height:520px){.brand{font-size:26px}.hint{font-size:20px!important;bottom:6px!important}}
 .hint{transition:opacity .8s;position:fixed;left:0;right:0;bottom:max(12px,env(safe-area-inset-bottom));text-align:center;font-family:var(--hand);font-size:28px;color:var(--blue);pointer-events:none}
+/* v46: list footer, weekly email and what's missing */
+.lfoot{margin:40px 0 8px;border-top:1px solid var(--line);padding-top:8px}
+.lf{padding:18px 2px 6px}
+.lf label{display:block;font:500 15px/1.35 var(--luma);color:var(--ink);margin-bottom:8px}
+.lfr{display:flex;gap:8px}
+.lfr input{flex:1;min-width:0;font:16px/1.3 var(--luma);padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.75);color:var(--ink);-webkit-appearance:none;appearance:none}
+.lfr input:focus{outline:2px solid var(--ink);outline-offset:0;background:#fff}
+.lfr button{flex:0 0 auto;font:600 15px/1 var(--luma);color:#fff;background:var(--ink);border:0;border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer}
+.lf small{display:block;margin-top:7px;font-size:12.5px;color:#8b8d90}
+.lfm{margin:6px 0 0;font-size:13.5px;color:#55575a;min-height:1px}
 /* v45: JPM27 link, a slow light sweep across the word */
 #jpmb .shine{font-weight:600;background:linear-gradient(100deg,#c2410c 0%,#e8590c 38%,#ffd8a8 50%,#e8590c 62%,#c2410c 100%);background-size:250% 100%;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:700!important;animation:shine 3.2s ease-in-out infinite}
 @keyframes shine{0%{background-position:100% 0}60%,100%{background-position:0 0}}
@@ -774,7 +784,8 @@ html,body{overflow-x:clip}
 .panel{background:#fbf9f3!important;background-image:none!important}
 .panel::before{display:none!important}
 #pl .evc .dchip{display:none!important}  /* date already on the timeline */
-#pl .evc .cwhy{display:none!important}  /* title, time and place decide the tap; the full note is one tap in */
+#pl .evc .cwhy{display:none!important}
+.ltool{background:#fbf9f3!important;margin:0 -4px;padding-left:8px!important;padding-right:8px!important;box-shadow:0 1px 0 var(--line),0 -30px 0 #fbf9f3}  /* title, time and place decide the tap; the full note is one tap in */
 </style>
 <section id="picks" class="picks" hidden aria-labelledby="pkh">
 <div class="pwrap">
@@ -1093,7 +1104,7 @@ function showSugg(){const v=q.value.trim().toLowerCase();
  sugg.hidden=false;sbox.setAttribute("aria-expanded","true")}
 function hideSugg(){sugg.hidden=true;sbox.setAttribute("aria-expanded","false")}
 q.addEventListener("focus",()=>{qph.textContent="";showSugg()});
-q.addEventListener("input",showSugg);
+let qT=0;q.addEventListener("input",()=>{showSugg();clearTimeout(qT);qT=setTimeout(()=>{const v=q.value.trim();if(v.length>=3&&!rows.length)track("search",v)},1500)});
 q.addEventListener("blur",()=>setTimeout(hideSugg,150));
 q.addEventListener("keydown",e=>{if(sugg.hidden)return;
  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sel=(sel+(e.key==="ArrowDown"?1:-1)+rows.length)%rows.length;[...sugg.children].forEach((li,i)=>li.setAttribute("aria-selected",i===sel));q.setAttribute("aria-activedescendant","o"+sel)}
@@ -1263,6 +1274,23 @@ function openJPM(){
   if(location.hash!=="#jpm")history.pushState(null,"","#jpm");
   track("jpm","");document.getElementById("close").focus({preventScroll:true});
 }
+const FORMS_ON=false; // turn on once the Apps Script with subscribe/feedback is deployed
+function footHTML(c){if(!FORMS_ON)return "";const name=c==="Virtual"?"online":(NAMES[c]||c);
+  return `<div class="lfoot">
+  <form class="lf" data-form="subscribe" data-city="${esc(c)}" novalidate><label for="lfe">Get ${esc(name)} events every Monday</label>
+   <div class="lfr"><input id="lfe" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required maxlength="120"><button type="submit">Sign up</button></div>
+   <small>We only use your email to send the list. Unsubscribe anytime.</small><p class="lfm" aria-live="polite"></p></form>
+  <form class="lf" data-form="feedback" data-city="${esc(c)}" novalidate><label for="lff">What's missing?</label>
+   <div class="lfr"><input id="lff" type="text" placeholder="An event, a city, an idea" required maxlength="300"><button type="submit">Send</button></div><p class="lfm" aria-live="polite"></p></form>
+  </div>`}
+pl.addEventListener("submit",async ev=>{const f=ev.target.closest("form[data-form]");if(!f)return;ev.preventDefault();
+  const kind=f.dataset.form,inp=f.querySelector("input"),msg=f.querySelector(".lfm"),v=inp.value.trim();
+  if(kind==="subscribe"&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){msg.textContent="That email doesn't look right.";inp.focus();return}
+  if(!v){inp.focus();return}
+  if(f.dataset.sending||!SUBMIT_URL)return;f.dataset.sending="1";msg.textContent="Sending…";
+  try{await fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({kind,city:f.dataset.city,email:kind==="subscribe"?v:"",text:kind==="feedback"?v:"",vid:VCTX.vid,src:VCTX.src})});
+    inp.value="";msg.textContent=kind==="subscribe"?"You're on the list. See you Monday.":"Thank you. I read every one."}
+  catch(x){msg.textContent="Couldn't send that. Try again in a moment."}finally{delete f.dataset.sending}});
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
   if(c==="__news")return openNews();
@@ -1276,7 +1304,7 @@ function open(c,keep){hideHint();
   document.getElementById("pt").textContent=NAMES[c]||c;document.getElementById("pic").innerHTML=miniIcon(c);document.getElementById("pic").hidden=false;
   document.getElementById("pc").textContent=`${Ls.length} upcoming event${Ls.length===1?"":"s"}${virt?" · times in your time zone":""}`;
   const st=keep?pl.scrollTop:0;
-  pl.innerHTML=`<div class="ltool">${nWeek?`<div class="seg" role="group" aria-label="Show"><button type="button" data-when="all" aria-pressed="${listWhen==="all"}">All <span>${Ls.length}</span></button>${nWeek?`<button type="button" data-when="week" aria-pressed="${listWhen==="week"}">Next 7 days <span>${nWeek}</span></button>`:""}</div>`:"<span></span>"}<button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+(shown.length?`<div class="tl">`+listHTML(shown,virt,false)+`</div>`:`<p class="empty">Nothing in the next 7 days. <button type="button" class="linkish" data-when="all">See all ${Ls.length} upcoming</button></p>`)+(P.length&&listWhen==="all"?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"");
+  pl.innerHTML=`<div class="ltool">${nWeek?`<div class="seg" role="group" aria-label="Show"><button type="button" data-when="all" aria-pressed="${listWhen==="all"}">All <span>${Ls.length}</span></button>${nWeek?`<button type="button" data-when="week" aria-pressed="${listWhen==="week"}">Next 7 days <span>${nWeek}</span></button>`:""}</div>`:"<span></span>"}<button type="button" class="addsm" data-add>+ Submit event</button></div><div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+(shown.length?`<div class="tl">`+listHTML(shown,virt,false)+`</div>`:`<p class="empty">Nothing in the next 7 days. <button type="button" class="linkish" data-when="all">See all ${Ls.length} upcoming</button></p>`)+(P.length&&listWhen==="all"?`<h4 class="sec">Recently happened</h4><div class="tl">`+listHTML(P,virt,true)+`</div>`:"")+footHTML(c);
   pl.scrollTop=st;
   if(keep)return;
   panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
@@ -1286,12 +1314,18 @@ function open(c,keep){hideHint();
 }
 /* visit counter: logs page / city / event views to Simrat's sheet (no names, no IP). Once per thing per visit. */
 const SEEN=new Set();
+const VCTX=(()=>{let vid="",ret=false,src="";try{vid=localStorage.getItem("whg_vid")||"";ret=!!vid;if(!vid){vid=Math.random().toString(36).slice(2,10);localStorage.setItem("whg_vid",vid)}}catch(x){}
+  try{const m=location.search.match(/[?&]s=([a-z0-9_-]{1,20})/i);src=m?m[1].toLowerCase():(sessionStorage.getItem("whg_src")||"");if(src)sessionStorage.setItem("whg_src",src)}catch(x){}
+  let tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(x){}
+  return {vid,ret,src,tz}})();
 function track(kind,what){try{if(!SUBMIT_URL||!document.body.classList.contains("nodb"))return;const k=kind+":"+(what||"");if(SEEN.has(k))return;SEEN.add(k);
   fetch(SUBMIT_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},
-    body:JSON.stringify({kind:"visit",view:kind,what:String(what||"").slice(0,120),ref:(document.referrer.match(/^https?:\/\/([^\/]+)/)||[])[1]||"",phone:innerWidth<700})}).catch(()=>{})}catch(x){}}
+    body:JSON.stringify({kind:"visit",view:kind,what:String(what||"").slice(0,120),ref:(document.referrer.match(/^https?:\/\/([^\/]+)/)||[])[1]||"",phone:innerWidth<700,vid:VCTX.vid,ret:VCTX.ret,src:VCTX.src,tz:VCTX.tz})}).catch(()=>{})}catch(x){}}
 function showDetail(id){const e=curList.find(x=>evId(x)===id);if(!e)return;curDetail=id;track("event",e.t);const virt=curCity==="Virtual";
   pl.dataset.st=pl.scrollTop;pl.innerHTML=`<div id="who" hidden></div><div id="socmsg" aria-live="polite"></div>`+detailHTML(e,virt);pl.scrollTop=0;pl.querySelector(".back2").focus({preventScroll:true});if(!(history.state&&history.state.d))history.pushState({d:id},"",location.href);else history.replaceState({d:id},"",location.href)}
 pl.addEventListener("click",ev=>{
+  const go=ev.target.closest("a.gobig");if(go){const e=curList.find(x=>evId(x)===curDetail);track("out",e?e.t:go.href)}
+  const nl=ev.target.closest("a.nlrow");if(nl){const b=nl.querySelector("b");track("link",b?b.textContent:nl.href)}
   if(ev.target.closest("[data-back]")){leaveDetail();return}
   if(ev.target.closest("[data-add]")){openSubmit();return}
   const wb=ev.target.closest("[data-when]");if(wb){listWhen=wb.dataset.when;open(curCity,true);pl.scrollTop=0;return}
