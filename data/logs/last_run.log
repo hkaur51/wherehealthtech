@@ -1,28 +1,28 @@
-run 2026-12-30T18:29:21Z
+run 2026-12-30T18:56:16Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +40
-  luma nyc          healthtech      +23
+  luma nyc          healthtech      +22
   luma nyc          medtech         +8
   luma nyc          biotech         +4
   luma nyc          life sciences   +36
   luma nyc          clinical        +36
   luma nyc          medicine        +13
   luma nyc          pharma          +0
-  luma nyc          city feed       +43
+  luma nyc          city feed       +45
   luma sf           health          +50
   luma sf           healthcare      +29
-  luma sf           healthtech      +8
+  luma sf           healthtech      +7
   luma sf           medtech         +18
   luma sf           biotech         +20
   luma sf           life sciences   +18
   luma sf           clinical        +20
   luma sf           medicine        +24
-  luma sf           pharma          +9
+  luma sf           pharma          +8
   luma sf           city feed       +36
   luma boston       health          +50
-  luma boston       healthcare      +11
-  luma boston       healthtech      +13
+  luma boston       healthcare      +18
+  luma boston       healthtech      +10
   luma boston       medtech         +0
   luma boston       biotech         +3
   luma boston       life sciences   +38
@@ -39,7 +39,7 @@ run 2026-12-30T18:29:21Z
   luma la           clinical        +10
   luma la           medicine        +25
   luma la           pharma          +0
-  luma la           city feed       +23
+  luma la           city feed       +26
   luma sd           health          +48
   luma sd           healthcare      +0
   luma sd           healthtech      +1
@@ -49,7 +49,7 @@ run 2026-12-30T18:29:21Z
   luma sd           clinical        +4
   luma sd           medicine        +1
   luma sd           pharma          +0
-  luma sd           city feed       +8
+  luma sd           city feed       +9
   luma chicago      health          +50
   luma chicago      healthcare      +10
   luma chicago      healthtech      +36
@@ -59,14 +59,14 @@ run 2026-12-30T18:29:21Z
   luma chicago      clinical        +5
   luma chicago      medicine        +0
   luma chicago      pharma          +0
-  luma chicago      city feed       +14
-  luma austin       health          +43
-  luma austin       healthcare      +3
-  luma austin       healthtech      +6
+  luma chicago      city feed       +16
+  luma austin       health          +35
+  luma austin       healthcare      +9
+  luma austin       healthtech      +5
   luma austin       medtech         +0
   luma austin       biotech         +0
   luma austin       life sciences   +36
-  luma austin       clinical        +2
+  luma austin       clinical        +3
   luma austin       medicine        +1
   luma austin       pharma          +0
   luma austin       city feed       +9
@@ -75,11 +75,11 @@ run 2026-12-30T18:29:21Z
   luma atlanta      healthtech      +1
   luma atlanta      medtech         +0
   luma atlanta      biotech         +1
-  luma atlanta      life sciences   +30
+  luma atlanta      life sciences   +31
   luma atlanta      clinical        +0
   luma atlanta      medicine        +0
   luma atlanta      pharma          +0
-  luma atlanta      city feed       +12
+  luma atlanta      city feed       +13
   luma las-vegas    health          +50
   luma las-vegas    healthcare      +18
   luma las-vegas    healthtech      +12
@@ -105,7 +105,7 @@ run 2026-12-30T18:29:21Z
   luma philadelphia healthtech      +0
   luma philadelphia medtech         +0
   luma philadelphia biotech         +1
-  luma philadelphia life sciences   +30
+  luma philadelphia life sciences   +31
   luma philadelphia clinical        +0
   luma philadelphia medicine        +0
   luma philadelphia pharma          +0
@@ -129,7 +129,7 @@ run 2026-12-30T18:29:21Z
   luma miami        clinical        +4
   luma miami        medicine        +0
   luma miami        pharma          +0
-  luma miami        city feed       +5
+  luma miami        city feed       +6
   luma denver       health          +27
   luma denver       healthcare      +1
   luma denver       healthtech      +0
@@ -163,8 +163,8 @@ run 2026-12-30T18:29:21Z
   luma calendar cal-MpA9GMz5jRaKeJn    +2
   luma calendar cal-ftCm1tx0EOoXGtb    +4
   luma calendar cerebral_valley        +0
-  luma: 1721 descriptions reused, 136 fetched
-   2015 events from luma
+  luma: 1783 descriptions reused, 22 fetched
+   2026 events from luma
 == eventbrite
   ! gave up on https://www.eventbrite.com/d/ny--new-york/healthcare/: 405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ny--new-york/healthcare/
   eventbrite ny--new-york       healthcare      +0
@@ -279,7 +279,7 @@ run 2026-12-30T18:29:21Z
   meetup Boston           digital health +3
   meetup Boston           biotech        +6
   meetup Los Angeles      health tech    +6
-  meetup Los Angeles      digital health +5
+  meetup Los Angeles      digital health +6
   meetup Los Angeles      biotech        +6
   meetup San Diego        health tech    +6
   meetup San Diego        digital health +3
@@ -288,20 +288,22 @@ run 2026-12-30T18:29:21Z
   meetup Chicago          digital health +4
   meetup Chicago          biotech        +6
   meetup Austin           health tech    +6
-  meetup Austin           digital health +5
+  meetup Austin           digital health +4
   meetup Austin           biotech        +6
   meetup Atlanta          health tech    +6
   meetup Atlanta          digital health +6
   meetup Atlanta          biotech        +6
   meetup Nashville        health tech    +6
-  meetup Nashville        digital health +4
+  meetup Nashville        digital health +5
   meetup Nashville        biotech        +6
   meetup Washington DC    health tech    +6
   meetup Washington DC    digital health +5
   meetup Washington DC    biotech        +6
   meetup Philadelphia     health tech    +6
+  meetup Philadelphia     digital health +5
+  meetup Philadelphia     biotech        +6
   meetup: time budget used
-   169 events from meetup
+   181 events from meetup
 == discover
   feed Rock Health (Rock Weekly)                    0 links
   feed Second Opinion (Christina Farr)              17 links
@@ -330,54 +332,7 @@ run 2026-12-30T18:29:21Z
   ! gave up on https://api.lu.ma/url: 404 Client Error: Not Found for url: https://api.lu.ma/url?url=ohlx2t3j
   discover: 16 events read from links
    16 events from discover
-saved 4370 raw events
-triage: {'health': 20, 'maybe': 29, 'no': 50, 'cached': 3335} -> LLM queue 49
+saved 4393 raw events
+triage: {'health': 22, 'maybe': 28, 'no': 22, 'cached': 3387} -> LLM queue 50
 tavily key: yes
-  skip [maybe] The Global AI Race
-  skip [maybe] East Side Coworking
-  skip [maybe] Wall Street Meets AI
-  llm HTTP 503 gemini-3.5-flash-lite {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  skip [maybe] Where Does Your Next Client Come From? [ONLINE]
-  llm HTTP 503 gemini-3.5-flash-lite {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  skip [maybe] Nobody Cares About Your Slides: What Really Sells on a Webin
-  llm HTTP 503 gemini-3.5-flash-lite {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  llm HTTP 503 gemini-3.1-flash-lite {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  llm HTTP 404 gemma-3-27b-it {
-  "error": {
-    "code": 404,
-    "message": "models/gemma-3-27b-it is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of avai
-  free Gemini quota used up for today; remaining events wait for tomorrow's run
-llm calls 10 (free cap 220/day), searches 26 (this month 854/900, free plan 1,000)
-dropped: {'not healthtech': 3110, 'past': 0, 'too far out': 383, 'no US city match': 71, 'duplicate': 55}
-scored 4370; 751 pass the healthtech filter for the site
-  calendar picks: 14
-  approved submissions: 1
-site/index.html: 405 events (66 curated + scraped)
+  skip [maybe] [VASH] Vancouver AI Safety Weekly Meetup & Coworking
