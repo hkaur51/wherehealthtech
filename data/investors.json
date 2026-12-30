@@ -156,7 +156,7 @@
    {
     "title": "Morgan's newsletter; he also writes for Decoding Bio",
     "url": "https://morgancheatham.substack.com",
-    "often": ""
+    "often": "Yearly, January"
    }
   ],
   "people": [
@@ -168,7 +168,7 @@
   ],
   "note": "",
   "group": "read",
-  "why": "A physician-investor's take on AI in medicine, from someone close to both the research and the money."
+  "why": "Every January, a physician-investor's predictions for healthcare and life sciences in the year ahead."
  },
  {
   "firm": "Next Ventures",
@@ -177,7 +177,7 @@
    {
     "title": "NEXT VENTŪRES newsletter",
     "url": "https://substack.com/@nextventures",
-    "often": ""
+    "often": "Every few months"
    }
   ],
   "people": [
@@ -199,13 +199,7 @@
  {
   "firm": "CHAP Health Ventures",
   "invests": "Pre-seed and seed fund for healthcare software and data",
-  "reads": [
-   {
-    "title": "Healthy Patterns, by the firm's healthcare team",
-    "url": "https://qidong.substack.com",
-    "often": ""
-   }
-  ],
+  "reads": [],
   "people": [
    {
     "name": "Qidong Jia",
@@ -214,8 +208,8 @@
    }
   ],
   "note": "",
-  "group": "read",
-  "why": "Early-stage healthcare software and data, from investors who write about the patterns they see in pitches."
+  "group": "follow",
+  "why": "Its newsletter has gone quiet, but its partner is worth following for pre-seed healthcare software and data."
  },
  {
   "firm": "Heal Capital",
@@ -247,57 +241,6 @@
   "note": "",
   "group": "read",
   "why": "A European view of health tech, written by a physician-investor, useful if you want to know what's working outside the US."
- },
- {
-  "firm": "Niha Jain",
-  "invests": "Healthcare investor who moved from strategy consulting to hospitals and startups",
-  "reads": [
-   {
-    "title": "Venturing into Healthcare",
-    "url": "https://venturingintohealthcare.substack.com",
-    "often": ""
-   }
-  ],
-  "people": [
-   {
-    "name": "Niha Jain",
-    "role": "Investor and writer",
-    "li": "https://www.linkedin.com/search/results/people/?keywords=Niha%20Jain%20healthcare"
-   }
-  ],
-  "note": "",
-  "group": "read",
-  "why": "US healthcare explained through an investor's eyes, with posts on why good tech fails in real clinics."
- },
- {
-  "firm": "Margins of Medicine",
-  "invests": "Newsletter by a New York medical student who also invests",
-  "reads": [
-   {
-    "title": "Margins of Medicine",
-    "url": "https://marginsofmedicine.substack.com",
-    "often": ""
-   }
-  ],
-  "people": [],
-  "note": "",
-  "group": "read",
-  "why": "A medical student who invests, writing about the overlap of training, practice and startups."
- },
- {
-  "firm": "Headline",
-  "invests": "Global generalist venture firm (not health-specific)",
-  "reads": [
-   {
-    "title": "Headline blog newsletter and Headline Edit, a tech news digest",
-    "url": "https://blog.headline.com",
-    "often": ""
-   }
-  ],
-  "people": [],
-  "note": "",
-  "group": "read",
-  "why": "A generalist firm's take on tech, useful for seeing where health sits in the wider venture market."
  },
  {
   "firm": "Graham & Walker",
@@ -411,13 +354,7 @@
  {
   "firm": "Define Ventures",
   "invests": "Early-stage digital health fund",
-  "reads": [
-   {
-    "title": "Health Tech Report and AI strategy reports",
-    "url": "https://medium.com/@definevc",
-    "often": "Every so often"
-   }
-  ],
+  "reads": [],
   "people": [
    {
     "name": "Lynne Chou O'Keefe",
@@ -426,8 +363,8 @@
    }
   ],
   "note": "",
-  "group": "report",
-  "why": "Reports on what health system and pharma executives want from AI and digital health vendors."
+  "group": "follow",
+  "why": "One of the largest early-stage digital health funds. Follow its founder for what health systems want from AI."
  },
  {
   "firm": "Venrock",

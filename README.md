@@ -37,6 +37,7 @@ Everything lives in `config.json`:
 ## Rule book
 
 - Never rewrite a "why go" that's already written. When the writing instructions change, only events read for the first time get the new style; every event already judged keeps its text.
+- Newsletters page: list only newsletters that are still active (a new issue in the last 6 months, or a yearly report whose latest edition is from this year). If one goes quiet, drop the newsletter link; keep the firm only if its people are worth following.
 - Spend stays at $0: free tiers only, with caps set below every free limit.
 - Never scrape LinkedIn directly.
 - Keys and private links (like the newsletter script address) live in GitHub secrets, never in the repo.
