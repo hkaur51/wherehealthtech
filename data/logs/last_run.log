@@ -7,14 +7,14 @@ run 2026-12-30T18:56:16Z
   luma nyc          biotech         +4
   luma nyc          life sciences   +36
   luma nyc          clinical        +36
-  luma nyc          medicine        +13
+  luma nyc          medicine        +19
   luma nyc          pharma          +0
   luma nyc          city feed       +45
   luma sf           health          +50
   luma sf           healthcare      +29
   luma sf           healthtech      +7
   luma sf           medtech         +18
-  luma sf           biotech         +20
+  luma sf           biotech         +19
   luma sf           life sciences   +18
   luma sf           clinical        +20
   luma sf           medicine        +24
@@ -81,8 +81,8 @@ run 2026-12-30T18:56:16Z
   luma atlanta      pharma          +0
   luma atlanta      city feed       +13
   luma las-vegas    health          +50
-  luma las-vegas    healthcare      +18
-  luma las-vegas    healthtech      +12
+  luma las-vegas    healthcare      +17
+  luma las-vegas    healthtech      +13
   luma las-vegas    medtech         +0
   luma las-vegas    biotech         +0
   luma las-vegas    life sciences   +23
@@ -140,7 +140,7 @@ run 2026-12-30T18:56:16Z
   luma denver       medicine        +1
   luma denver       pharma          +0
   luma denver       city feed       +9
-  luma houston      health          +49
+  luma houston      health          +50
   luma houston      healthcare      +1
   luma houston      healthtech      +3
   luma houston      medtech         +0
@@ -276,13 +276,13 @@ run 2026-12-30T18:56:16Z
   meetup San Francisco Bay Area digital health +3
   meetup San Francisco Bay Area biotech        +6
   meetup Boston           health tech    +6
-  meetup Boston           digital health +3
+  meetup Boston           digital health +4
   meetup Boston           biotech        +6
   meetup Los Angeles      health tech    +6
   meetup Los Angeles      digital health +6
   meetup Los Angeles      biotech        +6
   meetup San Diego        health tech    +6
-  meetup San Diego        digital health +3
+  meetup San Diego        digital health +4
   meetup San Diego        biotech        +6
   meetup Chicago          health tech    +6
   meetup Chicago          digital health +4

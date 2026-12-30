@@ -94580,5 +94580,401 @@
   "fp": "d40076181ac5",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-0l4iEhBQPw7u1wy": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-1JLrHnKTXAEOKRR": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-G3cnstMmYS1YXu2": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-dOjXAMhFyngN6jU": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-kXsPTOi4znyKCGE": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-tG1EMK3Dci86itP": {
+  "fp": "25cfc749f182",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZTRS0Ook3e6CNPk": {
+  "fp": "84ca890e7ff6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-tRuyb9o9ff14vRN": {
+  "fp": "985abab974b4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-FD53rnVbxffaB6o": {
+  "fp": "f9aacf1b3f36",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-NiwdPh13EIxNBYK": {
+  "fp": "ccbab74dc07e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-PaDJR6ncR0hFSLN": {
+  "fp": "e1fdd718c687",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-oi20A9XCxX9BU1Y": {
+  "fp": "bd483dd0fd86",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-8HLRITtfRvKLEQ3": {
+  "fp": "9593937b5435",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-ZHMRgxPnEuzFjOn": {
+  "fp": "95ba177e8841",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-eAOPPXCOdZ4e0jc": {
+  "fp": "53de26502a0c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-nyndSoGo6JzvYkz": {
+  "fp": "ecc0101379b3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-WzIeL5ylFEJNkSv": {
+  "fp": "c4405539a6e9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-1aMEnVUvDeVBfAJ": {
+  "fp": "740487b4d811",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/ashwinayurveda/events/318001444/": {
+  "fp": "df38c992f2dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/ashwinayurveda/events/318001408/": {
+  "fp": "df38c992f2dc",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/rw-drumevents/events/317287679/": {
+  "fp": "5d657a1910c0",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/cannabiswellnessparty/events/317857229/": {
+  "fp": "79ed572a061e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/data-nerds/events/317570776/": {
+  "fp": "a5c99229e9dd",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/haddonfield-pickleball-meetup-group/events/317817669/": {
+  "fp": "fbc42290cc50",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/profs-and-pints-philadelphia/events/317875104/": {
+  "fp": "0dac8dc58ac9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/intercambio-en-el-parque/events/316969667/": {
+  "fp": "8a54f2f53238",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/code-coffee-philly/events/317765010/": {
+  "fp": "7e0143bc0a01",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/profs-and-pints-philadelphia/events/317814475/": {
+  "fp": "8e1f0854f10a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/newtechseattle/events/317140787/": {
+  "fp": "024f8ef8eb24",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/newtecheastside/events/317941290/": {
+  "fp": "b4dde9c85081",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nw-tech-women/events/317768290/": {
+  "fp": "e41202bce449",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/microdosing-for-mental-health-wellness/events/317976424/": {
+  "fp": "4aa630592aca",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/digital-marketing-quarterly/events/317792976/": {
+  "fp": "c155c73bd2ce",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/greater-seattle-calendar-spirit-intuition-holistic-health/events/317963540/": {
+  "fp": "359cb56b197e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/wallingford-community-senior-center-health-and-exercise/events/317837442/": {
+  "fp": "bf76c9a8bc7a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/maptimesea/events/317864871/": {
+  "fp": "b8d235ffff02",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/singlesofseattle/events/317963822/": {
+  "fp": "9d8cadaeeec1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-5mHHaLt6Thc3ZNp": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.9,
+  "why_go": "This general professional networking mixer is aimed at business owners, investors, and executives across various industries. The provided text does not mention any specific health, health tech, or life sciences companies, projects, or speakers. It suits local executives and investors looking for broad cross-industry networking rather than a health-focused crowd.",
+  "evidence": [
+   "Event description: general networking event for family offices, private equity, healthcare executives, oil & gas, tech, and other sectors",
+   "Organizer: Elite Social Networking Group, hosting professional networking events since 2017"
+  ],
+  "fp": "984c9dcc2c85",
+  "triage": "health",
+  "researched": []
+ },
+ "luma:evt-gQy8LGfSj9tO0Qj": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.1,
+  "why_go": "",
+  "evidence": [],
+  "fp": "e4ac5e3d8068",
+  "triage": "maybe",
+  "researched": [
+   "Vancouver AI Safety Hub (VASH)",
+   "Krystal"
+  ]
  }
 }
