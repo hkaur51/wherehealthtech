@@ -6,7 +6,7 @@ name: publish website
 on:
   push:
     branches: [main]
-    paths: ["site/template.html", "data/picks.json", "data/curated.json", "build_site.py"]
+    paths: ["site/template.html", "data/picks.json", "data/curated.json", "data/investors.json", "data/general_newsletters.json", "build_site.py"]
   workflow_dispatch: {}
   schedule:
     - cron: "23 * * * *"   # hourly: picks up submissions approved in the sheet
@@ -34,4 +34,18 @@ jobs:
           CALENDAR_URLS: ${{ secrets.CALENDAR_URLS }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
-      - uses: actions/deploy-pages@v4
+      # GitHub sometimes can't find the upload for a moment ("No artifacts named github-pages").
+      # Try again twice, a little later, before calling it a failure.
+      - id: deploy1
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 120
+      - if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4

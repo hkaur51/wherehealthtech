@@ -69,5 +69,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         if: vars.DEPLOY_PAGES == 'true'
         with: { path: site }
-      - uses: actions/deploy-pages@v4
+      # Retry if GitHub briefly can't find the upload.
+      - id: deploy1
+        uses: actions/deploy-pages@v4
         if: vars.DEPLOY_PAGES == 'true'
+        continue-on-error: true
+      - if: vars.DEPLOY_PAGES == 'true' && steps.deploy1.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: vars.DEPLOY_PAGES == 'true' && steps.deploy1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: vars.DEPLOY_PAGES == 'true' && steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        run: sleep 120
+      - if: vars.DEPLOY_PAGES == 'true' && steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
