@@ -94023,5 +94023,562 @@
   "fp": "2be23ac6d0d9",
   "triage": "maybe",
   "researched": []
+ },
+ "luma:evt-RpKJbBBnCmIK2af": {
+  "fp": "f4ebb9514bf1",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-gP3UhEo9GkOcr3X": {
+  "fp": "c2c7e29d0e39",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-dBHV5isnjS5gRpy": {
+  "fp": "bf223da080a4",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-oAfjTjCM71p9yWo": {
+  "fp": "72540ae487d8",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-JIWCaTi3DWAkNe9": {
+  "fp": "705e71d35475",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-msQHlvqk9D2VMgq": {
+  "fp": "558fd68b3ad2",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-edQxpZAHixoQs7M": {
+  "fp": "456a47a8b5fe",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-TQHq7EsPf0FFRBp": {
+  "fp": "ef6d33629216",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-x5hlMdyntBdUBC0": {
+  "fp": "ed9006142575",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-0eCWayhIBZZAqvY": {
+  "fp": "7e0687b15d4c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CDFniF1ESDIMHgy": {
+  "fp": "0ba29316cc93",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-bbmOkQ7u3UsZfnR": {
+  "fp": "67aa81176257",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-4qz3H7bqiP4FjVE": {
+  "fp": "d7b689227f93",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-jcXqLFJoqbanlcx": {
+  "fp": "d21f4bea7857",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-cOHRJgYAs03pa1U": {
+  "fp": "a461de20dcd7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-Kkn21A3LDkyri14": {
+  "fp": "2aca767dd81a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BsvDA6Z59xyR681": {
+  "fp": "2c6ccb06d504",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BtGYqnuXbP6WjVO": {
+  "fp": "2c6ccb06d504",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-OSInBBcssdubkDk": {
+  "fp": "2c6ccb06d504",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-QCX8ncpU6REuZwB": {
+  "fp": "a0c7b7d390c9",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-WdOCkspxCbMF5do": {
+  "fp": "5b7821298497",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-DzEpcqAYznOCdu2": {
+  "fp": "2cc103ee1c0e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-UHCFsLNQwZxdGaq": {
+  "fp": "4bc8525ad37e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-CQFSkWex3t0OXuV": {
+  "fp": "c6ee771d0e81",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-iLFiCl6Ba3Dd5eD": {
+  "fp": "2fbef4676507",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-xAq0cCYuJigiZep": {
+  "fp": "a0ed3826ef88",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-D47UaXGQFyyBcBa": {
+  "fp": "aea49c4f4aca",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-4RkQ3IPSVtDoBCT": {
+  "fp": "3abbf258f16d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "luma:evt-BE4haDoEShNa67Y": {
+  "fp": "a4424cf7f93f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/digital-wealth-masters-new-york/events/318010651/": {
+  "fp": "d89ec04fc2be",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/goheartglendale/events/317704449/": {
+  "fp": "d292795b87a3",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/_sddd_/events/318019114/": {
+  "fp": "540a430a0e70",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/communities-for-recovery/events/317852055/": {
+  "fp": "2001277c8acf",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/austin-fitness-wellness-events-with-sweatpals/events/317782914/": {
+  "fp": "6810be050fba",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/austin-fitness-wellness-events-with-sweatpals/events/317860226/": {
+  "fp": "c6ec775b7913",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/roswell-energy-healing/events/318010001/": {
+  "fp": "94c7e3a54b18",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/twin-hearts-meditation/events/317854861/": {
+  "fp": "9bf84b8fa4ef",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/casualcoding/events/301545485/": {
+  "fp": "02ba148ff824",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-social-30s-40s/events/317911125/": {
+  "fp": "754e13107825",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-social-30s-40s/events/317911059/": {
+  "fp": "131a300ff6c6",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/improve-your-life-with-mental-techniques-group/events/318012261/": {
+  "fp": "3d57545ea72d",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/nashville-music-producers/events/318019895/": {
+  "fp": "449789a7aec7",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "meetup:https://www.meetup.com/https-holisticwellcareadvisers-com/events/317998206/": {
+  "fp": "564d71fbe32c",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/seattle-ai-for-business-owners/events/317849769/": {
+  "fp": "ff6fc47d2f2f",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/toronto-ai-founders-entrepreneurs-lab/events/317849757/": {
+  "fp": "296e43b1964e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/the-ai-business-lab/events/317849751/": {
+  "fp": "3a306c2d9813",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/san-francisco-ai-founders-startup-lab/events/317849781/": {
+  "fp": "860922e9e9c5",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/palo-alto-ai-business-vibes/events/317849780/": {
+  "fp": "65e968343e9e",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/amsterdam-ai-founders-entrepreneurs-club/events/317849785/": {
+  "fp": "dd73c39e1477",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/new-york-ai-founders-entrepreneurs-club/events/317849761/": {
+  "fp": "6935af4a908a",
+  "relevant": false,
+  "category": "none",
+  "why_go": "",
+  "evidence": [
+   "no health or adjacent signal"
+  ],
+  "triage": "no"
+ },
+ "web:https://www.meetup.com/new-york-artificial-intelligence-for-good-meetup-group/events/317830972/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "53986d5c261e",
+  "triage": "maybe",
+  "researched": []
+ },
+ "luma:evt-CBKTR8F0q4XZF8g": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 0.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "6197c25bc07f",
+  "triage": "maybe",
+  "researched": [
+   "Brendan Long"
+  ]
+ },
+ "web:https://www.meetup.com/ai-for-finance/events/317314145/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [],
+  "fp": "9ab76ef3b1cb",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/the-ai-business-society/events/317849773/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "",
+  "evidence": [
+   "Event is about client acquisition for founders and service providers in general business, with no healthcare, health tech, tech-for-health, or life sciences topics, hosts, speakers, or judges mentioned in the evidence."
+  ],
+  "fp": "388d43b0215f",
+  "triage": "maybe",
+  "researched": []
+ },
+ "web:https://www.meetup.com/berlin-ai-startup-founders-club/events/317849760/": {
+  "relevant": false,
+  "category": "none",
+  "confidence": 1.0,
+  "why_go": "This event focuses on general sales and presentation skills for startup founders and service providers. It does not contain specific content or speakers related to healthcare, health tech, or life sciences.",
+  "evidence": [
+   "The Berlin AI & Startup Founders Club focuses on general AI application and startup tasks.",
+   "The event description covers general sales techniques for webinars and does not mention healthcare or life science applications."
+  ],
+  "fp": "d40076181ac5",
+  "triage": "maybe",
+  "researched": []
  }
 }
