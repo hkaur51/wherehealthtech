@@ -1056,7 +1056,7 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><span class="calimg"><img src=
   </div>
   <ul class="sugg" id="sugg" role="listbox" hidden></ul>
  </div>
- <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button></p>
+ <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__jpm" id="jpmb">JPM Week <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
 <footer class="byline"><a class="bytext" href="https://harsimratkaur.com" target="_blank" rel="noopener">by Harsimrat Kaur</a><div class="bylinks">
@@ -1101,7 +1101,7 @@ const whos=[];let paused=false,hover=-1;
 
 /* panel */
 const panel=document.getElementById("panel"),pl=document.getElementById("pl");
-const allWho=[...whos,document.getElementById("won"),document.getElementById("sub"),document.getElementById("nl")].filter(Boolean);
+const allWho=[...whos,document.getElementById("won"),document.getElementById("sub"),document.getElementById("nl"),document.getElementById("jpmb")].filter(Boolean);
 const fd=e=>{const d=ymd(e.s);let t=d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});if(e.e&&e.e.slice(0,10)!==e.s.slice(0,10))t+=" to "+ymd(e.e).toLocaleDateString("en-US",{month:"short",day:"numeric"});return t};
 const vt=e=>/T/.test(e.s)?new Date(e.s).toLocaleTimeString([], {hour:"numeric",minute:"2-digit",timeZoneName:"short"}):"";
 const wtext=e=>e.w&&!/^[A-Z][a-z]{2} \d/.test(e.w)?e.w:"";
@@ -1234,9 +1234,35 @@ function openNews(){
   if(location.hash!=="#newsletters")history.pushState(null,"","#newsletters");
   track("news","");document.getElementById("close").focus({preventScroll:true});
 }
+function jpmEvents(){
+  const a=new Date("2027-01-08T00:00:00-08:00"),b=new Date("2027-01-17T00:00:00-08:00"),seen=new Set(),out=[];
+  const re=/\bJPM\b|J\.?\s?P\.?\s?Morgan|JPMorgan|HealthTech Week/i;
+  Object.keys(by).forEach(c=>(by[c]||[]).forEach(e=>{const d=start(e);if(!(d>=a&&d<b))return;
+    const sf=/San Francisco/i.test(e.m||c);if(!(re.test(e.t+" "+(e.y||""))||sf))return;
+    const id=evId(e);if(seen.has(id))return;seen.add(id);out.push(e)}));
+  return out.sort((x,y)=>start(x)-start(y));
+}
+const JPM_MAIN=/jpmorgan\.com|informaconnect\.com\/biotech-showcase|resiconference\.com/i;
+function openJPM(){
+  const L=jpmEvents();curList=L;curCity="__jpm";
+  document.getElementById("pt").textContent="JPM Week";document.getElementById("pic").hidden=true;
+  document.getElementById("pc").textContent=`Jan 11 to 14, San Francisco · ${L.length} events`;
+  const row=e=>`<button type="button" class="nlrow" data-jid="${esc(evId(e))}"><div><b>${esc(e.t)}</b><small>${esc(e.w||"")}${e.v?" · "+esc(e.v):""}</small></div><i aria-hidden="true">›</i></button>`;
+  const main=L.filter(e=>JPM_MAIN.test(e.u||"")),side=L.filter(e=>!JPM_MAIN.test(e.u||""));
+  const days={};side.forEach(e=>{const k=start(e).toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric",timeZone:"America/Los_Angeles"});(days[k]=days[k]||[]).push(e)});
+  pl.innerHTML=(main.length?`<section class="nlsec"><h4 class="nlh2">Main conferences</h4>${main.map(row).join("")}</section>`:"")+
+    Object.keys(days).map(k=>`<section class="nlsec"><h4 class="nlh2">${esc(k)}</h4>${days[k].map(row).join("")}</section>`).join("")+
+    `<p class="nlempty">These also stay in their city lists. The main J.P. Morgan conference is invite-only; most side events are open.</p>`;
+  pl.querySelectorAll("[data-jid]").forEach(b=>b.addEventListener("click",()=>showDetail(b.dataset.jid)));
+  sf.hidden=true;pl.hidden=false;pl.scrollTop=0;panel.classList.add("open");panel.setAttribute("aria-hidden","false");paused=true;lockHome(true);
+  allWho.forEach(w=>w.classList.toggle("on",w.id==="jpmb"));
+  if(location.hash!=="#jpm")history.pushState(null,"","#jpm");
+  track("jpm","");document.getElementById("close").focus({preventScroll:true});
+}
 function open(c,keep){hideHint();
   if(c==="__submit")return openSubmit();
   if(c==="__news")return openNews();
+  if(c==="__jpm")return openJPM();
   pl.hidden=false;sf.hidden=true;
   const Ls=by[c];if(!Ls)return;curCity=c;track("city",c);
   const virt=c==="Virtual",P=pastBy[c]||[];curList=[...Ls,...P];
@@ -1293,7 +1319,7 @@ function shut(){lockHome(false);panel.classList.remove("open");panel.setAttribut
 homeEl.addEventListener("click",ev=>{const w=ev.target.closest("button.who");if(w)open(w.dataset.city)});
 document.getElementById("close").onclick=shut;
 addEventListener("keydown",ev=>{if(ev.key!=="Escape")return;if(panel.classList.contains("open")&&pl.querySelector(".detail")){const st=+pl.dataset.st||0;open(curCity,true);pl.scrollTop=st;return}shut()});
-const fromHash=()=>{const h=location.hash.slice(1);if(h==="picks"){if(panel.classList.contains("open")){lockHome(false);panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false}return showPicks()}hidePicks();if(h==="submit")return openSubmit();if(h==="newsletters"||h==="investors")return openNews();const c=Object.keys(by).find(c=>slug(c)===h);if(c)return open(c);if(panel.classList.contains("open"))shut()};
+const fromHash=()=>{const h=location.hash.slice(1);if(h==="picks"){if(panel.classList.contains("open")){lockHome(false);panel.classList.remove("open");panel.setAttribute("aria-hidden","true");paused=false}return showPicks()}hidePicks();if(h==="submit")return openSubmit();if(h==="newsletters"||h==="investors")return openNews();if(h==="jpm")return openJPM();const c=Object.keys(by).find(c=>slug(c)===h);if(c)return open(c);if(panel.classList.contains("open"))shut()};
 addEventListener("hashchange",fromHash);
 
 

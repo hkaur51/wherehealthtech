@@ -18,7 +18,7 @@ function doPost(e) {
   if (d.kind === "visit") {                               // visit counter: no names, no IP
     let v = ss.getSheetByName("Visits");
     if (!v) { v = ss.insertSheet("Visits"); v.appendRow(["When", "Page", "City or event", "Came from", "Phone"]); }
-    if (["home", "city", "event", "picks", "news"].indexOf(d.view) < 0) return out({ ok: false });
+    if (["home", "city", "event", "picks", "news", "jpm"].indexOf(d.view) < 0) return out({ ok: false });
     v.appendRow([new Date(), d.view, clip(d.what, 120), clip(d.ref, 80), d.phone ? "yes" : "no"]);
     return out({ ok: true });
   }
