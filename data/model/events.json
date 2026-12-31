@@ -7667,23 +7667,6 @@
   "ai": true
  },
  {
-  "t": "AEG NY 27Q1: Critical Infrastructure, Power & Affordability",
-  "s": "2027-02-04T11:30-05:00",
-  "e": "2027-02-04T16:30-05:00",
-  "w": "11:30 AM to 4:30 PM",
-  "m": "New York City",
-  "v": "WSP USA, 250 W 34th St., New York, NY 10119, USA",
-  "p": "$105+",
-  "y": "This gathering tackles critical infrastructure and clean power in New York, touching directly on regional health and equity goals alongside energy and affordability. Participants collaborate in breakout challenges to draft 90-day action plans and 12-month solutions around pressing infrastructure hurdles. It suits utility, government, industry, and community leaders focused on systemic change at the city and regional level.",
-  "u": "https://luma.com/aeg-ny27q1",
-  "r": 0,
-  "src": "luma",
-  "score": 4,
-  "why": "Advanced Energy Group (AEG), a competitive stakeholder mobilization platform for leaders and organizations committed to systemic change on climate, health and equity at the city and regional level; Regarding Critical Infrastructure, to achieve New York's energy, health and prosperity goals",
-  "cat": "health",
-  "ai": true
- },
- {
   "t": "Viant x PHM Game Show + Lunch and Learn",
   "s": "2027-02-04T12:00-05:00",
   "e": "2027-02-04T13:00-05:00",
@@ -10349,23 +10332,6 @@
   "src": "luma",
   "score": 10,
   "why": "Event topic: Future and Health AI Investment Summit at JPM; Panels include Life Sciences Panel: Autonomous Research and Healthcare Panel: Autonomous AI for Specialty and Value Based Care; Collaborators include GenServe.AI and Verizon",
-  "cat": "healthtech",
-  "ai": true
- },
- {
-  "t": "JPM Innovation Networking Lounge",
-  "s": "2027-01-12T13:00-08:00",
-  "e": "2027-01-12T16:00-08:00",
-  "w": "1:00 PM to 4:00 PM",
-  "m": "San Francisco Bay Area",
-  "v": "Hawthorn SF Nightclub and Lounge, 46 Geary St, San Francisco, CA 94108, USA",
-  "p": "Free",
-  "y": "This networking lounge during JPM Week brings together investors, startup founders, and corporate strategics to connect and discuss healthcare innovation. Partners include Food and Health Angels, an investment group focused on food and health, and PRIA Healthcare, which supports medical technology and reimbursement. It suits founders, investors, and innovators looking to build relationships and explore emerging technologies during a busy conference week.",
-  "u": "https://luma.com/5ruyhy2l",
-  "r": 0,
-  "src": "luma",
-  "score": 4,
-  "why": "Event description highlights healthcare innovation and JPM Week context; Food and Health Angels listed as Capital Partner; PRIA Healthcare listed as Photo Booth Sponsor; Organized by ScaleSpark.ai and Catalyze",
   "cat": "healthtech",
   "ai": true
  },
