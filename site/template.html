@@ -705,6 +705,33 @@ html,body{overflow-x:clip}
 .plist2 .pt2 b{font:600 14px/1.3 var(--luma)}
 .plist2 .pt2 span{font:400 12.5px var(--luma);color:#737577}
 @media (max-width:700px){.plist2{display:block}}
+
+/* v47: Monday email envelope + sign-up sheet (maroon, dusty blue, cream) */
+.mailfig{aspect-ratio:200/182;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mailfig svg{display:block;width:100%;height:100%;overflow:visible}
+.mailfig:hover,.mailfig:focus-visible{transform:translateY(-6px) rotate(-2deg)}
+.mailfig:focus-visible{outline:2px solid #3a0d0a;outline-offset:4px;border-radius:6px}
+.mailpf figcaption{color:#3a0d0a!important;font-weight:600}
+#mailsheet{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(20,4,2,.55);padding:16px}
+#mailsheet.on{display:flex}
+#mailsheet .ms{width:100%;max-width:440px;max-height:calc(100dvh - 32px);overflow:auto;background:#3a0d0a;color:#f5ecdd;border-radius:16px;padding:26px 20px 22px;position:relative;font-family:-apple-system,"Segoe UI",Calibri,Helvetica,Arial,sans-serif}
+#mailsheet h2{font:400 30px/1.05 Georgia,"Times New Roman",serif;letter-spacing:.5px;text-align:center;margin:18px 0 8px;padding:0 8px;color:#f5ecdd}
+#mailsheet h2 i{font-style:italic;font-size:.9em}
+#mailsheet .sub{text-align:center;margin:0 0 18px;color:#e6d3c4;font-size:15px;line-height:1.45}
+#mailsheet .envl{background:#7d9fc4;border-radius:6px;padding:14px}
+#mailsheet .card{background:#fffaf2;border:1.5px dashed #3a0d0a;border-radius:10px;padding:16px;color:#3a0d0a}
+#mailsheet label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+#mailsheet input,#mailsheet select{width:100%;box-sizing:border-box;font:16px/1.3 inherit;font-family:inherit;padding:12px;border:1px solid #c9b8a6;border-radius:8px;background:#fff;color:#2a0a07;margin:0 0 12px;-webkit-appearance:none;appearance:none}
+#mailsheet select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233a0d0a' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center}
+#mailsheet button.send{width:100%;font:600 16px/1 inherit;font-family:inherit;padding:14px;border:0;border-radius:999px;background:#3a0d0a;color:#f5ecdd;cursor:pointer}
+#mailsheet button.send[disabled]{opacity:.6}
+#mailsheet .msg{min-height:1.3em;margin:8px 0 0;padding:0;border:0;background:none!important;box-shadow:none;font-size:14px;text-align:center;color:#3a0d0a}
+#mailsheet .x{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(245,236,221,.12);color:#f5ecdd;font-size:22px;line-height:1;cursor:pointer}
+#mailsheet .fine{text-align:center;font-size:12px;color:#d8c2b3;margin:14px 0 0}
+#mailsheet .fine a{color:inherit}
+#mailsheet .done{display:none;text-align:center;padding:8px 0}
+#mailsheet .done b{display:block;font:400 22px/1.15 Georgia,serif;margin-bottom:6px}
+#mailsheet.sent form{display:none}#mailsheet.sent .done{display:block}
 </style>
 </head>
 <body>
@@ -1074,14 +1101,14 @@ homeEl.innerHTML=`<a class="calbtn" href="#picks"><span class="calimg"><img src=
   </div>
   <ul class="sugg" id="sugg" role="listbox" hidden></ul>
  </div>
- <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__jpm" id="jpmb"><span class="shine">JPM27</span> <span aria-hidden="true">&rarr;</span></button><a class="addlink who nlink" id="mondayb" href="/newsletter/">Monday email <span aria-hidden="true">&rarr;</span></a></p>
+ <p class="addline"><button type="button" class="addlink who" data-city="__submit" id="sub">Submit an event <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__news" id="nl">Newsletters <span aria-hidden="true">&rarr;</span></button><button type="button" class="addlink who nlink" data-city="__jpm" id="jpmb"><span class="shine">JPM27</span> <span aria-hidden="true">&rarr;</span></button></p>
  
 </section>
 <footer class="byline"><a class="bytext" href="https://harsimratkaur.com" target="_blank" rel="noopener">by Harsimrat Kaur</a><div class="bylinks">
  <a href="https://www.linkedin.com/in/drharsimratkaur/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5V16M8 7.8v.1M11.5 16v-5.5M11.5 13c0-1.5 1-2.6 2.4-2.6S16 11.4 16 13v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
  <a href="https://www.instagram.com/h.rsimrat/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
  <a href="https://harsimratkaur.com" target="_blank" rel="noopener" aria-label="Personal website"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
-</div></footer><div class="prow"><figure class="pf"><figcaption>researchers</figcaption><img class="fig x2" src="${IMG.b_table}" alt="" style="--h:125px"></figure><figure class="pf"><figcaption>patients & advocates</figcaption><img class="fig crowd" src="${IMG.c_left}" alt="" style="--h:182.0px"></figure><figure class="pf"><figcaption>health tech operators</figcaption><img class="fig x1" src="${IMG.b_box}" alt="" style="--h:142px"></figure><figure class="pf"><figcaption>healthcare investors</figcaption><img class="fig x1" src="${IMG.k_binoc}" alt="" style="--h:143.0px"></figure><figure class="pf"><figcaption>clinicians</figcaption><img class="fig doc" src="${IMG.d_left}" alt="" style="--h:177.1px"></figure><figure class="pf"><figcaption>engineers</figcaption><img class="fig doc" src="${IMG.k_table}" alt="" style="--h:184.1px"></figure><figure class="pf"><figcaption>public health folks</figcaption><img class="fig doc" src="${IMG.d_right}" alt="" style="--h:182.9px"></figure><figure class="pf"><figcaption>founders</figcaption><img class="fig x1" src="${IMG.b_five}" alt="" style="--h:129px"></figure><figure class="pf"><figcaption>students</figcaption><img class="fig crowd" src="${IMG.c_right}" alt="" style="--h:179.0px"></figure><figure class="pf"><figcaption>product & design</figcaption><img class="fig x2" src="${IMG.b_walk}" alt="" style="--h:128px"></figure></div>`;
+</div></footer><div class="prow"><figure class="pf"><figcaption>researchers</figcaption><img class="fig x2" src="${IMG.b_table}" alt="" style="--h:125px"></figure><figure class="pf"><figcaption>patients & advocates</figcaption><img class="fig crowd" src="${IMG.c_left}" alt="" style="--h:182.0px"></figure><figure class="pf"><figcaption>health tech operators</figcaption><img class="fig x1" src="${IMG.b_box}" alt="" style="--h:142px"></figure><figure class="pf"><figcaption>healthcare investors</figcaption><img class="fig x1" src="${IMG.k_binoc}" alt="" style="--h:143.0px"></figure><figure class="pf"><figcaption>clinicians</figcaption><img class="fig doc" src="${IMG.d_left}" alt="" style="--h:177.1px"></figure><figure class="pf"><figcaption>engineers</figcaption><img class="fig doc" src="${IMG.k_table}" alt="" style="--h:184.1px"></figure><figure class="pf"><figcaption>public health folks</figcaption><img class="fig doc" src="${IMG.d_right}" alt="" style="--h:182.9px"></figure><figure class="pf"><figcaption>founders</figcaption><img class="fig x1" src="${IMG.b_five}" alt="" style="--h:129px"></figure><figure class="pf mailpf"><figcaption>get the Monday email</figcaption><button type="button" class="fig crowd mailfig" id="mailfig" aria-label="Sign up for the Monday email" style="--h:179.0px"><svg viewBox="0 0 200 182" aria-hidden="true"><rect x="38" y="6" width="124" height="104" rx="4" fill="#f5ecdd" transform="rotate(-4 100 60)"/><g transform="rotate(-4 100 60)" fill="#3a0d0a" font-family="Georgia,'Times New Roman',serif" text-anchor="middle"><text x="100" y="44" font-size="19" letter-spacing=".5">MONDAY</text><text x="100" y="66" font-size="19" letter-spacing=".5">EMAIL</text><text x="100" y="86" font-size="11" font-style="italic" fill="#6b3a33">health tech, weekly</text></g><path d="M8 76 L100 132 L192 76 V174 a6 6 0 0 1 -6 6 H14 a6 6 0 0 1 -6 -6Z" fill="#7d9fc4"/><path d="M8 174 L84 122 M192 174 L116 122" stroke="#6a8db4" stroke-width="2" fill="none"/><path d="M8 76 L100 140 L192 76" stroke="#6a8db4" stroke-width="2" fill="none"/><circle cx="100" cy="140" r="15" fill="#3a0d0a"/><text x="100" y="146" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#f5ecdd">w</text></svg></button></figure><figure class="pf"><figcaption>product & design</figcaption><img class="fig x2" src="${IMG.b_walk}" alt="" style="--h:128px"></figure></div>`;
 
 /* cycling placeholder: types a city, pauses, erases, next */
 const q=document.getElementById("q"),qph=document.getElementById("qph"),sugg=document.getElementById("sugg"),sbox=q.parentElement;
@@ -1373,7 +1400,7 @@ addEventListener("resize",syncPF);setTimeout(syncPF,0);setTimeout(syncPF,300);
 /* ---------- Simrat's picks ---------- */
 const evId=e=>(e.t.toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,40)+"-"+e.s.slice(0,10)).replace(/-+/g,"-");
 const allById={};for(const e of EV)allById[evId(e)]=e;
-const PICKS0=__PICKS__;const NEWS=__NEWS__;const GEN=__GEN__;const SUBMIT_URL=__SUBMIT_URL__;
+const PICKS0=__PICKS__;const NEWS=__NEWS__;const GEN=__GEN__;const SUBMIT_URL=__SUBMIT_URL__;window.WHG={get by(){return by},SUBMIT_URL,get vid(){try{return VCTX.vid}catch(x){return ""}},track:(k,w)=>{try{track(k,w)}catch(x){}}};
 let picks={...PICKS0},isAdmin=false;
 const SHP=[
  c=>`<svg viewBox="0 0 64 58" width="64" height="58" ><path d="M32 54 C4 36 2 14 16 8 C25 4 30 10 32 15 C34 10 39 4 48 8 C62 14 60 36 32 54Z" fill="${c}"/></svg>`,
@@ -1471,5 +1498,44 @@ async function loadQueue(){
 
 setTimeout(()=>track("home",""),1500);
 </script>
+<script>
+(function(){
+  const NM={"San Francisco Bay Area":"SF Bay Area","Virtual":"Online events only"};
+  function sheet(){
+    let el=document.getElementById("mailsheet"); if(el) return el;
+    el=document.createElement("div"); el.id="mailsheet"; el.setAttribute("role","dialog"); el.setAttribute("aria-modal","true"); el.setAttribute("aria-labelledby","mstitle");
+    const W=window.WHG||{};const cities=Object.keys(W.by||{}).filter(c=>c&&c!=="Other"&&c!=="Virtual").sort((a,b)=>a.localeCompare(b));
+    el.innerHTML='<div class="ms"><button type="button" class="x" aria-label="Close">&times;</button>'+
+      '<h2 id="mstitle">YOU\'VE GOT MAIL</h2><p class="sub">Every Monday at 7 AM: health tech events in your city, the week in health tech news, and one newsletter worth reading.</p>'+
+      '<div class="envl"><div class="card"><form novalidate><label for="msemail">Your email</label><input id="msemail" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com">'+
+      '<label for="mscity">Your city</label><select id="mscity"><option value="">Pick your city</option></select>'+
+      '<button type="submit" class="send">Get the Monday email</button><p class="msg" role="status" aria-live="polite"></p></form>'+
+      '<div class="done" role="status"><b>You\'re on the list</b>A welcome email is on its way.</div></div></div>'+
+      '<p class="fine">Free, and one tap to leave. <a href="/newsletter/">Share the sign-up page</a></p></div>';
+    const sel=el.querySelector("#mscity");
+    cities.forEach(c=>sel.add(new Option(NM[c]||c,c))); sel.add(new Option(NM.Virtual,"Virtual"));
+    el.addEventListener("click",ev=>{if(ev.target===el||ev.target.closest(".x"))close()});
+    el.querySelector("form").addEventListener("submit",async ev=>{
+      ev.preventDefault();
+      const msg=el.querySelector(".msg"),btn=el.querySelector(".send"),email=el.querySelector("#msemail").value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.textContent="Please check your email address.";return}
+      if(!sel.value){msg.textContent="Please pick your city.";return}
+      const SU=(window.WHG||{}).SUBMIT_URL;if(!SU){msg.textContent="Sign-up is down right now. Try again soon.";return}
+      btn.disabled=true;msg.textContent="Signing you up…";
+      try{await fetch(SU,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body:JSON.stringify({kind:"subscribe",email,city:sel.value,src:"home",vid:(window.WHG||{}).vid})});el.classList.add("sent")}
+      catch(x){msg.textContent="That didn't go through. Please try again.";btn.disabled=false}
+    });
+    document.body.appendChild(el); return el;
+  }
+  let last=null;
+  function open(){const el=sheet();last=document.activeElement;el.classList.add("on");setTimeout(()=>el.querySelector("#msemail")?.focus({preventScroll:true}),50);(window.WHG||{}).track&&window.WHG.track("link","monday-email")}
+  function close(){const el=document.getElementById("mailsheet");if(!el)return;el.classList.remove("on");last&&last.focus&&last.focus()}
+  document.addEventListener("click",ev=>{if(ev.target.closest("#mailfig")){ev.preventDefault();ev.stopPropagation();open()}},true);
+  document.addEventListener("keydown",ev=>{if(ev.key==="Escape")close()});
+  if(location.hash==="#monday")setTimeout(open,400);
+})();
+</script>
+
 </body>
 </html>
