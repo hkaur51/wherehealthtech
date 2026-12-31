@@ -1,4 +1,4 @@
-run 2026-12-31T02:27:37Z
+run 2026-12-31T02:49:24Z
 == luma
   luma nyc          health          +50
   luma nyc          healthcare      +40
@@ -19,7 +19,7 @@ run 2026-12-31T02:27:37Z
   luma sf           clinical        +21
   luma sf           medicine        +24
   luma sf           pharma          +9
-  luma sf           city feed       +36
+  luma sf           city feed       +35
   luma boston       health          +50
   luma boston       healthcare      +11
   luma boston       healthtech      +13
@@ -75,13 +75,13 @@ run 2026-12-31T02:27:37Z
   luma atlanta      healthtech      +1
   luma atlanta      medtech         +0
   luma atlanta      biotech         +1
-  luma atlanta      life sciences   +31
+  luma atlanta      life sciences   +30
   luma atlanta      clinical        +0
   luma atlanta      medicine        +0
   luma atlanta      pharma          +0
   luma atlanta      city feed       +13
   luma las-vegas    health          +50
-  luma las-vegas    healthcare      +18
+  luma las-vegas    healthcare      +17
   luma las-vegas    healthtech      +12
   luma las-vegas    medtech         +0
   luma las-vegas    biotech         +0
@@ -163,82 +163,167 @@ run 2026-12-31T02:27:37Z
   luma calendar cal-MpA9GMz5jRaKeJn    +2
   luma calendar cal-ftCm1tx0EOoXGtb    +4
   luma calendar cerebral_valley        +0
-  luma: 1792 descriptions reused, 64 fetched
-   2052 events from luma
+  luma: 1792 descriptions reused, 63 fetched
+   2049 events from luma
 == eventbrite
   eventbrite ny--new-york       healthcare      +40
-  eventbrite ny--new-york       health-tech     +28
-  eventbrite ny--new-york       digital-health  +26
-  eventbrite ny--new-york       biotech         +8
-  eventbrite ny--new-york       life-sciences   +28
+  eventbrite ny--new-york       health-tech     +33
+  eventbrite ny--new-york       digital-health  +25
+  eventbrite ny--new-york       biotech         +10
+  eventbrite ny--new-york       life-sciences   +29
   eventbrite ca--san-francisco  healthcare      +40
-  eventbrite ca--san-francisco  health-tech     +30
-  eventbrite ca--san-francisco  digital-health  +21
+  eventbrite ca--san-francisco  health-tech     +33
+  eventbrite ca--san-francisco  digital-health  +24
   eventbrite ca--san-francisco  biotech         +18
-  eventbrite ca--san-francisco  life-sciences   +17
+  eventbrite ca--san-francisco  life-sciences   +19
   eventbrite ma--boston         healthcare      +40
-  eventbrite ma--boston         health-tech     +31
-  eventbrite ma--boston         digital-health  +18
-  eventbrite ma--boston         biotech         +35
-  eventbrite ma--boston         life-sciences   +22
+  eventbrite ma--boston         health-tech     +34
+  eventbrite ma--boston         digital-health  +19
+  eventbrite ma--boston         biotech         +31
+  eventbrite ma--boston         life-sciences   +24
   eventbrite ca--los-angeles    healthcare      +40
-  eventbrite ca--los-angeles    health-tech     +28
-  eventbrite ca--los-angeles    digital-health  +20
-  eventbrite ca--los-angeles    biotech         +5
+  eventbrite ca--los-angeles    health-tech     +37
+  eventbrite ca--los-angeles    digital-health  +18
+  eventbrite ca--los-angeles    biotech         +7
   eventbrite ca--los-angeles    life-sciences   +29
   eventbrite ca--san-diego      healthcare      +39
-  eventbrite ca--san-diego      health-tech     +25
-  eventbrite ca--san-diego      digital-health  +21
-  eventbrite ca--san-diego      biotech         +29
-  eventbrite ca--san-diego      life-sciences   +15
-  eventbrite il--chicago        healthcare      +40
-  eventbrite il--chicago        health-tech     +28
-  eventbrite il--chicago        digital-health  +24
+  eventbrite ca--san-diego      health-tech     +36
+  eventbrite ca--san-diego      digital-health  +15
+  eventbrite ca--san-diego      biotech         +25
+  eventbrite ca--san-diego      life-sciences   +23
+  eventbrite il--chicago        healthcare      +39
+  eventbrite il--chicago        health-tech     +34
+  eventbrite il--chicago        digital-health  +26
   eventbrite il--chicago        biotech         +6
-  eventbrite il--chicago        life-sciences   +28
+  eventbrite il--chicago        life-sciences   +24
   eventbrite tx--austin         healthcare      +40
-  eventbrite tx--austin         health-tech     +25
-  eventbrite tx--austin         digital-health  +21
-  eventbrite tx--austin         biotech         +3
-  eventbrite tx--austin         life-sciences   +20
+  eventbrite tx--austin         health-tech     +35
+  eventbrite tx--austin         digital-health  +13
+  eventbrite tx--austin         biotech         +4
+  eventbrite tx--austin         life-sciences   +23
   eventbrite ga--atlanta        healthcare      +38
-  eventbrite ga--atlanta        health-tech     +31
-  eventbrite ga--atlanta        digital-health  +26
-  eventbrite ga--atlanta        biotech         +1
-  eventbrite ga--atlanta        life-sciences   +29
+  eventbrite ga--atlanta        health-tech     +35
+  eventbrite ga--atlanta        digital-health  +27
+  eventbrite ga--atlanta        biotech         +2
+  eventbrite ga--atlanta        life-sciences   +32
   eventbrite tn--nashville      healthcare      +25
-  eventbrite tn--nashville      health-tech     +30
-  eventbrite tn--nashville      digital-health  +16
+  eventbrite tn--nashville      health-tech     +36
+  eventbrite tn--nashville      digital-health  +9
   eventbrite tn--nashville      biotech         +0
-  eventbrite tn--nashville      life-sciences   +28
+  eventbrite tn--nashville      life-sciences   +33
   eventbrite nv--las-vegas      healthcare      +27
-  eventbrite nv--las-vegas      health-tech     +32
-  eventbrite nv--las-vegas      digital-health  +30
+  eventbrite nv--las-vegas      health-tech     +37
+  eventbrite nv--las-vegas      digital-health  +19
   eventbrite nv--las-vegas      biotech         +0
-  eventbrite nv--las-vegas      life-sciences   +24
+  eventbrite nv--las-vegas      life-sciences   +27
   eventbrite dc--washington     healthcare      +39
-  eventbrite dc--washington     health-tech     +33
-  eventbrite dc--washington     digital-health  +27
+  eventbrite dc--washington     health-tech     +39
+  eventbrite dc--washington     digital-health  +19
   eventbrite dc--washington     biotech         +7
-  eventbrite dc--washington     life-sciences   +33
+  eventbrite dc--washington     life-sciences   +34
   eventbrite pa--philadelphia   healthcare      +40
-  eventbrite pa--philadelphia   health-tech     +28
+  eventbrite pa--philadelphia   health-tech     +29
   eventbrite pa--philadelphia   digital-health  +15
-  eventbrite pa--philadelphia   biotech         +5
-  eventbrite pa--philadelphia   life-sciences   +30
+  eventbrite pa--philadelphia   biotech         +4
+  eventbrite pa--philadelphia   life-sciences   +29
   eventbrite wa--seattle        healthcare      +40
-  eventbrite wa--seattle        health-tech     +37
-  eventbrite wa--seattle        digital-health  +31
+  eventbrite wa--seattle        health-tech     +38
+  eventbrite wa--seattle        digital-health  +19
   eventbrite wa--seattle        biotech         +0
-  eventbrite wa--seattle        life-sciences   +23
+  eventbrite wa--seattle        life-sciences   +30
   eventbrite fl--miami          healthcare      +40
-  eventbrite fl--miami          health-tech     +29
-  eventbrite fl--miami          digital-health  +23
+  eventbrite fl--miami          health-tech     +31
+  eventbrite fl--miami          digital-health  +16
   eventbrite fl--miami          biotech         +7
-  eventbrite fl--miami          life-sciences   +29
+  eventbrite fl--miami          life-sciences   +26
   eventbrite co--denver         healthcare      +39
-  eventbrite co--denver         health-tech     +29
-  eventbrite co--denver         digital-health  +22
-  eventbrite co--denver         biotech         +1
-  eventbrite co--denver         life-sciences   +27
+  eventbrite co--denver         health-tech     +36
+  eventbrite co--denver         digital-health  +15
+  eventbrite co--denver         biotech         +2
+  eventbrite co--denver         life-sciences   +24
   eventbrite tx--houston        healthcare      +40
+  eventbrite tx--houston        health-tech     +35
+  eventbrite tx--houston        digital-health  +19
+  eventbrite tx--houston        biotech         +3
+  eventbrite tx--houston        life-sciences   +23
+  eventbrite online             healthcare      +40
+  eventbrite online             health-tech     +37
+  eventbrite online             digital-health  +32
+  eventbrite online             biotech         +36
+  eventbrite online             life-sciences   +36
+   2198 events from eventbrite
+== localist
+  localist calendar.mit.edu             +20
+  localist calendar.northeastern.edu    +0
+  localist events.stanford.edu          +13
+  localist events.cornell.edu           +2
+  localist events.weill.cornell.edu     +7
+  localist calendar.utexas.edu          +3
+  localist calendar.gwu.edu             +7
+   52 events from localist
+== meetup
+  meetup New York City    health tech    +6
+  meetup New York City    digital health +5
+  meetup New York City    biotech        +6
+  meetup San Francisco Bay Area health tech    +6
+  meetup San Francisco Bay Area digital health +4
+  meetup San Francisco Bay Area biotech        +6
+  meetup Boston           health tech    +6
+  meetup Boston           digital health +3
+  meetup Boston           biotech        +6
+  meetup Los Angeles      health tech    +6
+  meetup Los Angeles      digital health +6
+  meetup Los Angeles      biotech        +6
+  meetup San Diego        health tech    +6
+  meetup San Diego        digital health +4
+  meetup San Diego        biotech        +6
+  meetup Chicago          health tech    +6
+  meetup Chicago          digital health +4
+  meetup Chicago          biotech        +6
+  meetup Austin           health tech    +6
+  meetup Austin           digital health +3
+  meetup Austin           biotech        +6
+  meetup Atlanta          health tech    +6
+  meetup Atlanta          digital health +6
+  meetup Atlanta          biotech        +6
+  meetup Nashville        health tech    +6
+  meetup Nashville        digital health +5
+  meetup Nashville        biotech        +6
+  meetup Washington DC    health tech    +6
+  meetup Washington DC    digital health +5
+  meetup Washington DC    biotech        +6
+  meetup: time budget used
+   165 events from meetup
+== discover
+  feed Rock Health (Rock Weekly)                    0 links
+  feed Second Opinion (Christina Farr)              17 links
+  feed The Differential (Scrub Capital)             31 links
+  feed Halle Tecco                                  23 links
+  feed a16z Bio + Health                            0 links
+  feed HealthVC (Clarma Capital)                    75 links
+  feed Morgan Cheatham (Breyer Capital)             52 links
+  feed Healthy Patterns (CHAP Health Ventures)      0 links
+  feed Healthtech Off The Record (Heal Capital)     60 links
+  feed Venturing into Healthcare (Niha Jain)        0 links
+  feed Margins of Medicine                          0 links
+  feed Define Ventures                              0 links
+  feed Headline                                     11 links
+  Cerebral Valley: 17 event links
+  discover: 21 candidate links
+  ! gave up on https://api.lu.ma/url: 400 Client Error: Bad Request for url: https://api.lu.ma/url?url=bhyju1i8
+  discover: 16 events read from links
+   16 events from discover
+saved 4480 raw events
+Traceback (most recent call last):
+  File "/home/runner/work/wherehealthtech/wherehealthtech/enrich.py", line 302, in <module>
+    main()
+  File "/home/runner/work/wherehealthtech/wherehealthtech/enrich.py", line 251, in main
+    todo.sort()                                   # soonest events first, so quotas go where they matter
+    ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'dict' and 'dict'
+dropped: {'not healthtech': 3195, 'past': 3, 'too far out': 380, 'no US city match': 76, 'duplicate': 57}
+scored 4480; 769 pass the healthtech filter for the site
+  calendar picks: couldn't read a calendar HTTP Error 403: Forbidden
+  calendar picks: 0
+  approved submissions: 1
+site/index.html: 386 events (54 curated + scraped)
