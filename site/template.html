@@ -1277,7 +1277,7 @@ function openJPM(){
   if(location.hash!=="#jpm")history.pushState(null,"","#jpm");
   track("jpm","");document.getElementById("close").focus({preventScroll:true});
 }
-const FORMS_ON=false; // turn on once the Apps Script with subscribe/feedback is deployed
+const FORMS_ON=true; // Apps Script v6 (subscribe + feedback) deployed Dec 30, 2026
 function footHTML(c){if(!FORMS_ON)return "";const name=c==="Virtual"?"online":(NAMES[c]||c);
   return `<div class="lfoot">
   <form class="lf" data-form="subscribe" data-city="${esc(c)}" novalidate><label for="lfe">Get ${esc(name)} events every Monday</label>
