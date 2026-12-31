@@ -165,18 +165,18 @@ function unsubscribe_(email, t) {
     h_(msg) + '<p><a href="' + SITE + '" style="color:#163eff">Go to wherehealthtech.com</a></p></div>').setTitle("wherehealthtech");
 }
 
-const SKY = "#b9dcf6", PAPER = "#fffdf7", INK = "#1d1d1b", MUTED = "#5b5f66";
-const NOTE = ["#e4ee8c", "#f8c9dc"];                 // lime and pink notes, like the hero card and envelope
+const SKY = "#3a0d0a", PAPER = "#fdf8ef", INK = "#3a0d0a", MUTED = "#6b5a55";
+const NOTE = ["#dbe6f2", "#f3e6d4"];                 // dusty blue and cream notes, like the envelope and card
 const SERIF = "Georgia,'Times New Roman',serif", SANS = "-apple-system,Segoe UI,Calibri,Helvetica,Arial,sans-serif";
 
 /** Email frame: sky background, collage picture on top, cream paper underneath. hero = "week" or "welcome". */
 function shell_(inner, email, hero) {
   return '<div style="background:' + SKY + ';padding:24px 0;margin:0">' +
     '<div style="max-width:560px;margin:0 auto;font:16px/1.5 ' + SANS + ';color:' + INK + '">' +
-    '<a href="' + SITE + '/?s=email"><img src="' + SITE + '/email/hero-' + (hero || "week") + '.jpg" width="560" alt="wherehealthtech" style="display:block;width:100%;height:auto;border:0;border-radius:10px 10px 0 0"></a>' +
+    '<a href="' + SITE + '/?s=email"><img src="' + SITE + '/email/mail-' + (hero || "week") + '.jpg" width="560" alt="wherehealthtech" style="display:block;width:100%;height:auto;border:0;border-radius:10px 10px 0 0"></a>' +
     '<div style="background:' + PAPER + ';padding:28px 24px 24px;border-radius:0 0 10px 10px">' + inner + '</div>' +
-    '<p style="margin:18px 24px 0;font-size:12px;color:#3f5d78;text-align:center">You signed up for this on wherehealthtech.com. ' +
-    '<a href="' + unsubUrl_(email) + '" style="color:#3f5d78">Unsubscribe</a></p></div></div>';
+    '<p style="margin:18px 24px 0;font-size:12px;color:#d8c2b3;text-align:center">You signed up for this on wherehealthtech.com. ' +
+    '<a href="' + unsubUrl_(email) + '" style="color:#d8c2b3">Unsubscribe</a></p></div></div>';
 }
 
 function h1_(text) {
@@ -184,7 +184,7 @@ function h1_(text) {
 }
 
 function button_(href, label) {
-  return '<p style="margin:24px 0 0;text-align:center"><a href="' + href + '" style="display:inline-block;background:' + INK + ';color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px">' + label + '</a></p>';
+  return '<p style="margin:24px 0 0;text-align:center"><a href="' + href + '" style="display:inline-block;background:' + INK + ';color:#fdf8ef;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px">' + label + '</a></p>';
 }
 
 function welcome_(email, city) {
@@ -233,7 +233,7 @@ function noteHtml_(note) {
 function newsHtml_(news) {
   if (!news || !news.length) return "";
   return '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 4px;color:' + INK + '">The week in health tech</h2>' +
-    news.map(n => '<div style="padding:12px 0;border-bottom:1px solid #ebe6d6">' +
+    news.map(n => '<div style="padding:12px 0;border-bottom:1px solid #eadfcd">' +
       '<a href="' + h_(n.u) + '" style="font:700 16px/1.35 ' + SERIF + ';color:' + INK + ';text-decoration:none">' + h_(n.t) + '</a>' +
       (n.src ? '<div style="font-size:13px;color:' + MUTED + ';margin-top:2px">' + h_(n.src) + '</div>' : "") + '</div>').join("");
 }
