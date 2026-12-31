@@ -207,9 +207,41 @@ def main():
                 break
     out = out.replace("/*__FONTS__*/", face)
     open("site/index.html", "w", encoding="utf-8").write(out)
+    write_week(merged)
     print(f"site/index.html: {len(merged)} events ({len(curated)} curated + scraped)")
     if hidden:
         print("  not shown (no icon on the sun yet):", hidden)
+
+
+def write_week(merged):
+    """site/week.json: the next 8 days of events per city, for the Monday email (Apps Script reads it)."""
+    import re as _re
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+    now = _dt.now(_tz.utc)
+    until = now + _td(days=8)
+    def evid(e):
+        x = _re.sub(r"[^a-z0-9]+", "-", e["t"].lower())[:40] + "-" + e["s"][:10]
+        return _re.sub(r"-+", "-", x)
+    def first_sentence(t, n=170):
+        t = (t or "").strip()
+        m = _re.match(r"(.+?[.!?])(\s|$)", t)
+        t = m.group(1) if m else t
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+    week = {}
+    for e in merged:
+        try:
+            st = _dt.fromisoformat(e["s"])
+        except Exception:
+            continue
+        if st.tzinfo is None:
+            st = st.replace(tzinfo=_tz.utc)
+        if not (now <= st < until):
+            continue
+        week.setdefault(e.get("m") or "Other", []).append({
+            "id": evid(e), "t": e["t"], "day": st.strftime("%a, %b ") + str(st.day), "w": e.get("w", ""),
+            "v": e.get("v", ""), "p": e.get("p", ""), "y": first_sentence(e.get("y", "")), "u": e.get("u", ""),
+            "pick": bool(e.get("r"))})
+    json.dump({"built": now.isoformat(timespec="minutes"), "cities": week}, open("site/week.json", "w"), ensure_ascii=False)
 
 
 if __name__ == "__main__":
