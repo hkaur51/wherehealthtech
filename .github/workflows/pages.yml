@@ -6,7 +6,7 @@ name: publish website
 on:
   push:
     branches: [main]
-    paths: ["site/template.html", "data/picks.json", "data/curated.json", "data/investors.json", "data/general_newsletters.json", "build_site.py"]
+    paths: ["site/template.html", "data/picks.json", "data/curated.json", "data/investors.json", "data/general_newsletters.json", "build_site.py", "site/email/**"]
   workflow_dispatch: {}
   schedule:
     - cron: "23 * * * *"   # hourly: picks up submissions approved in the sheet

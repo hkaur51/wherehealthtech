@@ -165,30 +165,57 @@ function unsubscribe_(email, t) {
     h_(msg) + '<p><a href="' + SITE + '" style="color:#163eff">Go to wherehealthtech.com</a></p></div>').setTitle("wherehealthtech");
 }
 
-function shell_(inner, email) {
-  return '<div style="background:#fbf9f3;padding:24px 0"><div style="max-width:560px;margin:0 auto;padding:0 20px;font:16px/1.5 -apple-system,Segoe UI,Calibri,Helvetica,Arial,sans-serif;color:#131517">' +
-    '<p style="margin:0 0 24px;font-weight:600;letter-spacing:.02em">wherehealthtech</p>' + inner +
-    '<p style="margin:36px 0 0;padding-top:16px;border-top:1px solid #e6e3da;font-size:13px;color:#8b8d90">You signed up for this on wherehealthtech.com. ' +
-    '<a href="' + unsubUrl_(email) + '" style="color:#8b8d90">Unsubscribe</a></p></div></div>';
+const SKY = "#b9dcf6", PAPER = "#fffdf7", INK = "#1d1d1b", MUTED = "#5b5f66";
+const NOTE = ["#e4ee8c", "#f8c9dc"];                 // lime and pink notes, like the hero card and envelope
+const SERIF = "Georgia,'Times New Roman',serif", SANS = "-apple-system,Segoe UI,Calibri,Helvetica,Arial,sans-serif";
+
+/** Email frame: sky background, collage picture on top, cream paper underneath. hero = "week" or "welcome". */
+function shell_(inner, email, hero) {
+  return '<div style="background:' + SKY + ';padding:24px 0;margin:0">' +
+    '<div style="max-width:560px;margin:0 auto;font:16px/1.5 ' + SANS + ';color:' + INK + '">' +
+    '<a href="' + SITE + '/?s=email"><img src="' + SITE + '/email/hero-' + (hero || "week") + '.jpg" width="560" alt="wherehealthtech" style="display:block;width:100%;height:auto;border:0;border-radius:10px 10px 0 0"></a>' +
+    '<div style="background:' + PAPER + ';padding:28px 24px 24px;border-radius:0 0 10px 10px">' + inner + '</div>' +
+    '<p style="margin:18px 24px 0;font-size:12px;color:#3f5d78;text-align:center">You signed up for this on wherehealthtech.com. ' +
+    '<a href="' + unsubUrl_(email) + '" style="color:#3f5d78">Unsubscribe</a></p></div></div>';
+}
+
+function h1_(text) {
+  return '<h1 style="font:400 28px/1.1 ' + SERIF + ';letter-spacing:-.3px;text-transform:uppercase;margin:0 0 6px;color:' + INK + '">' + text + '</h1>';
+}
+
+function button_(href, label) {
+  return '<p style="margin:24px 0 0;text-align:center"><a href="' + href + '" style="display:inline-block;background:' + INK + ';color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px">' + label + '</a></p>';
 }
 
 function welcome_(email, city) {
   if (MailApp.getRemainingDailyQuota() < 5) return;
   const link = SITE + "/?s=email#" + citySlug_(city);
-  const inner = '<h1 style="font-size:24px;line-height:1.25;margin:0 0 12px">You\'re on the list.</h1>' +
-    '<p style="margin:0 0 16px">Every Monday morning you\'ll get the health tech events happening in ' + h_(cityName_(city)) +
-    ' that week, picked for clinicians, builders, operators and investors.</p>' +
-    '<p style="margin:0"><a href="' + link + '" style="color:#163eff;font-weight:600">See what\'s on now</a></p>';
-  MailApp.sendEmail({ to: email, subject: "You're on the list for " + cityName_(city) + " health tech events", htmlBody: shell_(inner, email), name: "wherehealthtech" });
+  const inner = h1_("You\'re on the list") +
+    '<p style="margin:12px 0 0">Every Monday at 7 AM you\'ll get the health tech events happening in ' + h_(cityName_(city)) +
+    ' that week, picked for clinicians, builders, operators and investors.</p>' + button_(link, "See what\'s on now");
+  MailApp.sendEmail({ to: email, subject: "You're on the list for " + cityName_(city) + " health tech events", htmlBody: shell_(inner, email, "welcome"), name: "wherehealthtech" });
 }
 
-function eventHtml_(e) {
+function eventHtml_(e, i) {
   const link = SITE + "/?s=email#e/" + encodeURIComponent(e.id);
-  return '<div style="padding:16px 0;border-bottom:1px solid #e6e3da">' +
-    '<div style="font-size:13px;color:#737577">' + h_(e.day) + (e.w ? " · " + h_(e.w) : "") + (e.pick ? ' · <span style="color:#c2410c;font-weight:600">Simrat\'s pick</span>' : "") + '</div>' +
-    '<a href="' + link + '" style="display:block;margin:3px 0 4px;font-size:17px;font-weight:600;color:#131517;text-decoration:none">' + h_(e.t) + '</a>' +
-    (e.v ? '<div style="font-size:14px;color:#737577">' + h_(e.v) + '</div>' : "") +
-    (e.y ? '<div style="font-size:15px;margin-top:6px;color:#33363a">' + h_(e.y) + '</div>' : "") + '</div>';
+  return '<div style="background:' + NOTE[(i || 0) % 2] + ';padding:16px 18px;margin:12px 0 0;border-radius:4px">' +
+    '<div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:' + MUTED + '">' + h_(e.day) + (e.w ? " · " + h_(e.w) : "") + '</div>' +
+    (e.pick ? '<div style="display:inline-block;margin-top:6px;font-size:12px;font-weight:600;background:#fff;padding:2px 8px;border-radius:999px">Simrat\'s pick</div>' : "") +
+    '<a href="' + link + '" style="display:block;margin:6px 0 4px;font:700 19px/1.25 ' + SERIF + ';color:' + INK + ';text-decoration:none">' + h_(e.t) + '</a>' +
+    (e.v ? '<div style="font-size:14px;color:' + MUTED + '">' + h_(e.v) + '</div>' : "") +
+    (e.y ? '<div style="font-size:15px;margin-top:8px;color:#2f3136">' + h_(e.y) + '</div>' : "") + '</div>';
+}
+
+function online_(list) {
+  return list.length ? '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">Also online</h2>' + list.map(eventHtml_).join("") : "";
+}
+
+function weekInner_(city, here, online, preview) {
+  const name = cityName_(city);
+  return h1_((preview ? "Preview: " : "") + (here.length ? here.length + " event" + (here.length > 1 ? "s" : "") + " in " + h_(name) : "A quiet week in " + h_(name))) +
+    '<p style="margin:0 0 4px;color:' + MUTED + '">Tap any event for the full note on why it\'s worth going.</p>' +
+    here.map(eventHtml_).join("") + online_(online) +
+    button_(SITE + "/?s=email#" + citySlug_(city), "See every " + h_(name) + " event");
 }
 
 function sendWeekly() {
@@ -211,12 +238,9 @@ function sendWeekly() {
     const online = city === "Virtual" ? [] : (cities["Virtual"] || []).slice(0, 3);
     if (!here.length && !online.length) continue;                                                             // quiet week: send nothing
     const name = cityName_(city);
-    let inner = '<h1 style="font-size:24px;line-height:1.25;margin:0 0 4px">' + (here.length ? here.length + " health tech event" + (here.length > 1 ? "s" : "") + " in " + h_(name) + " this week" : "A quiet week in " + h_(name)) + '</h1>' +
-      '<p style="margin:0 0 8px;color:#737577">Tap any event for the full note on why it\'s worth going.</p>' + here.map(eventHtml_).join("");
-    if (online.length) inner += '<h2 style="font-size:15px;font-weight:600;color:#737577;margin:28px 0 0">Also online</h2>' + online.map(eventHtml_).join("");
-    inner += '<p style="margin:24px 0 0"><a href="' + SITE + '/?s=email#' + citySlug_(city) + '" style="color:#163eff;font-weight:600">See every ' + h_(name) + ' event</a></p>';
+    const inner = weekInner_(city, here, online, false);
     const subject = here.length ? here.length + " health tech event" + (here.length > 1 ? "s" : "") + " in " + name + " this week" : "Online health tech events this week";
-    MailApp.sendEmail({ to: email, subject: subject, htmlBody: shell_(inner, email), name: "wherehealthtech" });
+    MailApp.sendEmail({ to: email, subject: subject, htmlBody: shell_(inner, email, "week"), name: "wherehealthtech" });
     sub.getRange(i + 2, 6).setValue(new Date());
     sent++;
   }
@@ -237,7 +261,5 @@ function previewWeekly() {
   const cities = (JSON.parse(res.getContentText()).cities) || {};
   const city = cities["New York City"] ? "New York City" : Object.keys(cities)[0];
   const here = cities[city] || [], online = (cities["Virtual"] || []).slice(0, 3);
-  let inner = '<h1 style="font-size:24px;line-height:1.25;margin:0 0 4px">PREVIEW: ' + here.length + ' health tech events in ' + h_(cityName_(city)) + ' this week</h1>' + here.map(eventHtml_).join("") +
-    (online.length ? '<h2 style="font-size:15px;font-weight:600;color:#737577;margin:28px 0 0">Also online</h2>' + online.map(eventHtml_).join("") : "");
-  MailApp.sendEmail({ to: me, subject: "PREVIEW: Monday email for " + cityName_(city), htmlBody: shell_(inner, me), name: "wherehealthtech" });
+  MailApp.sendEmail({ to: me, subject: "PREVIEW: Monday email for " + cityName_(city), htmlBody: shell_(weekInner_(city, here, online, true), me, "week"), name: "wherehealthtech" });
 }

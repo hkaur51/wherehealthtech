@@ -222,9 +222,10 @@ def write_week(merged):
     def evid(e):
         x = _re.sub(r"[^a-z0-9]+", "-", e["t"].lower())[:40] + "-" + e["s"][:10]
         return _re.sub(r"-+", "-", x)
-    def first_sentence(t, n=170):
+    def first_sentence(t, n=220):
         t = (t or "").strip()
-        m = _re.match(r"(.+?[.!?])(\s|$)", t)
+        # end at the first real sentence end: skip "Dr.", "St.", "e.g." etc. and need a capital letter next
+        m = _re.match(r"(.+?(?<!\bDr)(?<!\bMr)(?<!\bMs)(?<!\bSt)(?<!\bvs)(?<!\be\.g)(?<!\bi\.e)(?<!\bInc)(?<!\bProf)[.!?])(\s+[A-Z\"“]|\s*$)", t)
         t = m.group(1) if m else t
         return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
     week = {}
