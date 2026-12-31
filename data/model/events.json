@@ -11594,6 +11594,23 @@
   "ai": true
  },
  {
+  "t": "Health Tech Dinner Rho × Raya Health",
+  "s": "2027-01-13T18:30-08:00",
+  "e": "2027-01-13T21:30-08:00",
+  "w": "6:30 PM to 9:30 PM",
+  "m": "San Francisco Bay Area",
+  "v": "Venue on event page",
+  "p": "Free",
+  "y": "Rho and Raya Health are hosting an intimate private chef dinner for founders, operators and investors building in healthcare, with an off-the-record conversa...",
+  "u": "https://luma.com/rhoevents-rv1n",
+  "r": 0,
+  "src": "luma",
+  "score": 9,
+  "why": "title: health tech; text: healthcare, medicaid",
+  "cat": "",
+  "ai": false
+ },
+ {
   "t": "Nucleate JPM'27 Reception",
   "s": "2027-01-13T18:30-08:00",
   "e": "2027-01-13T23:00-08:00",
