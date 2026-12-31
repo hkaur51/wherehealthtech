@@ -232,7 +232,7 @@ function setupWeekly() {
 
 /** Run from the editor to email yourself a preview of one city's Monday email. */
 function previewWeekly() {
-  const me = Session.getEffectiveUser().getEmail();
+  const me = "simratkaur2020@gmail.com";   // preview goes only to the site owner
   const res = UrlFetchApp.fetch(SITE + "/week.json?t=" + Date.now(), { muteHttpExceptions: true });
   const cities = (JSON.parse(res.getContentText()).cities) || {};
   const city = cities["New York City"] ? "New York City" : Object.keys(cities)[0];
