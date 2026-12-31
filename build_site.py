@@ -208,6 +208,7 @@ def main():
     out = out.replace("/*__FONTS__*/", face)
     open("site/index.html", "w", encoding="utf-8").write(out)
     write_week(merged)
+    write_newsletter_page(merged, submit_url)
     print(f"site/index.html: {len(merged)} events ({len(curated)} curated + scraped)")
     if hidden:
         print("  not shown (no icon on the sun yet):", hidden)
@@ -242,7 +243,79 @@ def write_week(merged):
             "id": evid(e), "t": e["t"], "day": st.strftime("%a, %b ") + str(st.day), "w": e.get("w", ""),
             "v": e.get("v", ""), "p": e.get("p", ""), "y": first_sentence(e.get("y", "")), "u": e.get("u", ""),
             "pick": bool(e.get("r"))})
-    json.dump({"built": now.isoformat(timespec="minutes"), "cities": week}, open("site/week.json", "w"), ensure_ascii=False)
+    json.dump({"built": now.isoformat(timespec="minutes"), "cities": week, "news": week_news(now), "read": newsletter_pick(now)},
+              open("site/week.json", "w"), ensure_ascii=False)
+
+
+def week_news(now, n=4):
+    """Top health tech stories of the last 7 days, from Simrat's news desk (repo hkaur51/healthnewsboard)."""
+    import re as _re, urllib.request
+    from datetime import datetime as _dt, timedelta as _td
+    try:
+        raw = urllib.request.urlopen("https://raw.githubusercontent.com/hkaur51/healthnewsboard/main/data/items.json", timeout=30).read()
+        items = json.loads(raw)["items"]
+    except Exception as x:  # never let the news stop the site from publishing
+        print("  week news: skipped", str(x)[:100]); return []
+    def words(t):
+        return {w for w in _re.findall(r"[a-z0-9$]+", t.lower()) if len(w) > 3}
+    recent = []
+    for i in items:
+        try:
+            if _dt.fromisoformat(i["published"]) >= now - _td(days=7) and i.get("title") and i.get("url", "").startswith("https://"):
+                recent.append(i)
+        except Exception:
+            continue
+    recent.sort(key=lambda i: (-i.get("heat", 0), -i.get("coverage", 0)))
+    picked = []
+    for i in recent:
+        w = words(i["title"])
+        if any(len(w & p["_w"]) / max(1, len(w | p["_w"])) > 0.3 for p in picked):
+            continue   # same story from another outlet
+        picked.append({"t": i["title"], "u": i["url"], "src": i.get("source", ""), "_w": w})
+        if len(picked) == n:
+            break
+    return [{k: v for k, v in p.items() if k != "_w"} for p in picked]
+
+
+def newsletter_pick(now):
+    """One newsletter worth reading, a different one each week, from the site's Newsletters lists."""
+    pool = []
+    try:
+        for g in json.load(open("data/general_newsletters.json")):
+            if g.get("url") and g.get("why"):
+                pool.append({"t": g["title"], "by": g.get("by", ""), "why": g["why"], "u": g["url"]})
+    except Exception:
+        pass
+    try:
+        for f in json.load(open("data/investors.json")):
+            if f.get("group") in ("read", "report") and f.get("why"):
+                for r in f.get("reads", [])[:1]:
+                    if r.get("url"):
+                        pool.append({"t": r["title"], "by": f["firm"], "why": f["why"], "u": r["url"]})
+    except Exception:
+        pass
+    if not pool:
+        return None
+    pool.sort(key=lambda r: r["t"].lower())
+    return pool[now.isocalendar()[1] % len(pool)]
+
+
+def write_newsletter_page(merged, submit_url):
+    """site/newsletter/index.html: the sign-up page for the Monday email (wherehealthtech.com/newsletter)."""
+    import html as _html, collections, os
+    try:
+        tpl = open("site/newsletter_template.html", encoding="utf-8").read()
+    except Exception:
+        return
+    names = {"San Francisco Bay Area": "SF Bay Area", "Virtual": "Online only"}
+    count = collections.Counter(e.get("m") for e in merged if e.get("m") and e.get("m") not in ("Other", "Virtual"))
+    cities = sorted(count, key=lambda c: c.lower())
+    opts = '<option value="">Pick your city</option>' + "".join(
+        f'<option value="{_html.escape(c)}">{_html.escape(names.get(c, c))}</option>' for c in cities) + \
+        '<option value="Virtual">Online events only</option>'
+    os.makedirs("site/newsletter", exist_ok=True)
+    out = tpl.replace("__CITY_OPTIONS__", opts).replace("__SUBMIT_URL__", json.dumps(submit_url))
+    open("site/newsletter/index.html", "w", encoding="utf-8").write(out)
 
 
 if __name__ == "__main__":
