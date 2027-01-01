@@ -243,7 +243,7 @@ def write_week(merged):
             "id": evid(e), "t": e["t"], "day": st.strftime("%a, %b ") + str(st.day), "w": e.get("w", ""),
             "v": e.get("v", ""), "p": e.get("p", ""), "y": first_sentence(e.get("y", "")), "u": e.get("u", ""),
             "pick": bool(e.get("r"))})
-    json.dump({"built": now.isoformat(timespec="minutes"), "cities": week, "news": week_news(now), "read": newsletter_pick(now)},
+    json.dump({"built": now.isoformat(timespec="minutes"), "cities": week, "news": week_news(now), "read": newsletter_pick(now), "post": substack_post(now)},
               open("site/week.json", "w"), ensure_ascii=False)
 
 
@@ -275,6 +275,37 @@ def week_news(now, n=4):
         if len(picked) == n:
             break
     return [{k: v for k, v in p.items() if k != "_w"} for p in picked]
+
+
+def substack_post(now):
+    """Simrat's newest Substack post from the last 8 days (set her Substack address in data/newsletter_config.json)."""
+    import re as _re, urllib.request, html as _html
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    from datetime import timedelta as _td
+    try:
+        url = json.load(open("data/newsletter_config.json")).get("substack", "").strip().rstrip("/")
+    except Exception:
+        url = ""
+    if not url:
+        return None
+    if not url.startswith("http"):
+        url = "https://" + url
+    try:
+        xml = urllib.request.urlopen(urllib.request.Request(url + "/feed", headers={"User-Agent": "wherehealthtech"}), timeout=30).read()
+        item = ET.fromstring(xml).find("channel/item")
+        if item is None:
+            return None
+        when = parsedate_to_datetime(item.findtext("pubDate"))
+        if when < now - _td(days=8):
+            return None
+        body = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or item.findtext("description") or ""
+        paras = [_html.unescape(_re.sub(r"<[^>]+>", "", p)).strip() for p in _re.findall(r"<p[^>]*>(.*?)</p>", body, _re.S)]
+        paras = [p for p in paras if len(p) > 40]
+        return {"t": item.findtext("title", "").strip(), "u": item.findtext("link", "").strip(),
+                "sub": (item.findtext("description") or "").strip()[:200], "x": " ".join(paras[:2])[:600]}
+    except Exception as x:
+        print("  substack: skipped", str(x)[:100]); return None
 
 
 def newsletter_pick(now):
