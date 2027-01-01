@@ -211,14 +211,14 @@ function online_(list) {
   return list.length ? '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">Also online</h2>' + list.map(eventHtml_).join("") : "";
 }
 
-const LETTER_HEAD = ["Week of (the Monday)", "Subject line (optional)", "Your letter", "Events", "News", "Newsletter pick"];
+const LETTER_HEAD = ["Week of (the Monday)", "Subject line (optional)", "Your note", "Events", "News", "Newsletter pick"];
 
-/** The "Monday letter" tab: one row per week, written by Simrat. Creates the tab the first time. */
+/** The "Monday note" tab: one row per week, written by Simrat. Creates the tab the first time. */
 function letterTab_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  let t = ss.getSheetByName("Monday letter");
+  let t = ss.getSheetByName("Monday note");
   if (!t) {
-    t = ss.insertSheet("Monday letter");
+    t = ss.insertSheet("Monday note");
     t.appendRow(LETTER_HEAD); t.setFrozenRows(1);
     t.setColumnWidth(1, 150); t.setColumnWidth(2, 260); t.setColumnWidth(3, 620);
     t.getRange("C:C").setWrap(true); t.getRange("A:A").setNumberFormat("ddd, mmm d");
@@ -322,14 +322,14 @@ function weekendDraft() {
   const wk = res.getResponseCode() === 200 ? JSON.parse(res.getContentText()) : { cities: {} };
   const nyc = (wk.cities || {})["New York City"] || [];
   const link = SpreadsheetApp.getActiveSpreadsheet().getUrl() + "#gid=" + t.getSheetId();
-  const inner = h1_("Your Monday letter") +
-    '<p style="margin:0 0 14px">Write it in the <b>Monday letter</b> tab, in the row for ' + Utilities.formatDate(mon, "America/New_York", "EEE, MMM d") +
+  const inner = h1_("Your Monday note") +
+    '<p style="margin:0 0 14px">Write it in the <b>Monday note</b> tab, in the row for ' + Utilities.formatDate(mon, "America/New_York", "EEE, MMM d") +
     '. A blank line starts a new paragraph, and a line starting with ## becomes a heading. Untick Events, News or Newsletter pick to leave that part out this week.</p>' +
-    button_(link, "Open the Monday letter tab") +
-    '<p style="margin:22px 0 0;color:' + MUTED + '">If you leave the letter empty, Monday\'s email goes out with just the events, news and pick. You\'ll get a preview on Sunday evening.</p>' +
+    button_(link, "Open the Monday note tab") +
+    '<p style="margin:22px 0 0;color:' + MUTED + '">If you leave the note empty, Monday\'s email goes out with just the events, news and pick. You\'ll get a preview on Sunday evening.</p>' +
     (nyc.length ? '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">New York this week</h2>' + nyc.map(eventHtml_).join("") : "") +
     newsHtml_(wk.news) + readHtml_(wk.read);
-  MailApp.sendEmail({ to: OWNER, subject: "Write this week's Monday email", htmlBody: shell_(inner, OWNER, "week"), name: "wherehealthtech" });
+  MailApp.sendEmail({ to: OWNER, subject: "Write this week's Monday note", htmlBody: shell_(inner, OWNER, "week"), name: "wherehealthtech" });
 }
 
 function sendWeekly() {
