@@ -279,12 +279,8 @@ function weekInner_(city, here, online, preview, extra) {
   const L = extra.letter || { events: true, news: true, read: true };
   const count = here.length ? here.length + " event" + (here.length > 1 ? "s" : "") + " in " + h_(name) : "A quiet week in " + h_(name);
   let html = "";
-  const post = extra.post;
-  if (post && post.u && !L.text) {
-    html += h1_((preview ? "Preview: " : "") + "This week from Simrat") + postHtml_(post);
-    if (L.events) html += '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">' + count + ' this week</h2>';
-  } else if (L.text) {
-    html += h1_((preview ? "Preview: " : "") + h_(L.subject || "This week in health tech")) + letterHtml_(L.text) + postHtml_(post);
+  if (L.text) {
+    html += h1_((preview ? "Preview: " : "") + h_(L.subject || "This week in health tech")) + letterHtml_(L.text);
     if (L.events) html += '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">' + count + ' this week</h2>';
   } else {
     html += h1_((preview ? "Preview: " : "") + count) + '<p style="margin:0 0 6px;color:' + MUTED + '">Tap any event for the full note on why it\'s worth going.</p>';
@@ -295,18 +291,8 @@ function weekInner_(city, here, online, preview, extra) {
   return html + '<p style="margin:28px 0 0;font-size:14px;color:' + MUTED + '">Know someone who\'d like this? Send them <a href="' + SITE + '/newsletter/?s=fwd" style="color:' + INK + '">wherehealthtech.com/newsletter</a>.</p>';
 }
 
-function postHtml_(post) {
-  if (!post || !post.u) return "";
-  return '<div style="margin:14px 0 8px">' +
-    '<a href="' + h_(post.u) + '" style="display:block;font:400 24px/1.2 ' + SERIF + ';color:' + INK + ';text-decoration:none">' + h_(post.t) + '</a>' +
-    (post.sub && post.sub !== post.t ? '<p style="margin:6px 0 0;font:italic 16px/1.5 ' + SERIF + ';color:' + MUTED + '">' + h_(post.sub) + '</p>' : "") +
-    (post.x ? '<p style="margin:12px 0 0;font:17px/1.6 ' + SERIF + ';color:' + INK + '">' + h_(post.x) + '</p>' : "") +
-    button_(post.u, "Read the rest on Substack") + '</div>';
-}
-
-function subject_(L, here, name, post) {
+function subject_(L, here, name) {
   if (L.text && L.subject) return L.subject;
-  if (post && post.t) return post.t;
   return here.length ? here.length + " health tech event" + (here.length > 1 ? "s" : "") + " in " + name + " this week" : "This week in health tech";
 }
 
@@ -340,7 +326,7 @@ function sendWeekly() {
   const res = UrlFetchApp.fetch(SITE + "/week.json?t=" + Date.now(), { muteHttpExceptions: true });
   if (res.getResponseCode() !== 200) throw new Error("week.json: HTTP " + res.getResponseCode());
   const wk = JSON.parse(res.getContentText()), cities = wk.cities || {};
-  const extra = { letter: letter_(), news: wk.news || [], read: wk.read || null, post: wk.post || null };
+  const extra = { letter: letter_(), news: wk.news || [], read: wk.read || null };
   const today = Utilities.formatDate(new Date(), "America/New_York", "yyyy-MM-dd");
   const rows = sub.getRange(2, 1, sub.getLastRow() - 1, 6).getValues();
   let sent = 0;
@@ -351,10 +337,10 @@ function sendWeekly() {
     if (MailApp.getRemainingDailyQuota() < 2) break;                                                          // pick up the rest next run
     const here = cities[city] || [];
     const online = city === "Virtual" ? [] : (cities["Virtual"] || []).slice(0, 3);
-    if (!here.length && !online.length && !extra.letter.text && !extra.post) continue;                                       // quiet week, no letter: send nothing
+    if (!here.length && !online.length && !extra.letter.text) continue;                                       // quiet week, no letter: send nothing
     const name = cityName_(city);
     const inner = weekInner_(city, here, online, false, extra);
-    const subject = subject_(extra.letter, here, name, extra.post);
+    const subject = subject_(extra.letter, here, name);
     MailApp.sendEmail({ to: email, subject: subject, htmlBody: shell_(inner, email, "week"), name: "wherehealthtech" });
     sub.getRange(i + 2, 6).setValue(new Date());
     sent++;
@@ -378,8 +364,8 @@ function previewWeekly() {
   const me = OWNER;   // preview goes only to the site owner
   const res = UrlFetchApp.fetch(SITE + "/week.json?t=" + Date.now(), { muteHttpExceptions: true });
   const wk = JSON.parse(res.getContentText()), cities = wk.cities || {};
-  const extra = { letter: letter_(), news: wk.news || [], read: wk.read || null, post: wk.post || null };
+  const extra = { letter: letter_(), news: wk.news || [], read: wk.read || null };
   const city = cities["New York City"] ? "New York City" : Object.keys(cities)[0];
   const here = cities[city] || [], online = (cities["Virtual"] || []).slice(0, 3);
-  MailApp.sendEmail({ to: me, subject: "PREVIEW: " + subject_(extra.letter, here, cityName_(city), extra.post), htmlBody: shell_(weekInner_(city, here, online, true, extra), me, "week"), name: "wherehealthtech" });
+  MailApp.sendEmail({ to: me, subject: "PREVIEW: " + subject_(extra.letter, here, cityName_(city)), htmlBody: shell_(weekInner_(city, here, online, true, extra), me, "week"), name: "wherehealthtech" });
 }
