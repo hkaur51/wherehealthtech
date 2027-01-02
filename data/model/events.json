@@ -2295,6 +2295,23 @@
   "ai": true
  },
  {
+  "t": "Startup Pitch & Networking in Boston",
+  "s": "2027-01-06T19:00-05:00",
+  "e": "2027-01-06T22:00-05:00",
+  "w": "7:00 PM to 10:00 PM",
+  "m": "Boston",
+  "v": "The Union Boston, 553 E 2nd St, Boston, MA 02127, USA",
+  "p": "$22+",
+  "y": "🚀 Join our event in Boston!",
+  "u": "https://luma.com/9fvjr68h",
+  "r": 0,
+  "src": "luma",
+  "score": 5,
+  "why": "text: medtech, therapeutics",
+  "cat": "",
+  "ai": false
+ },
+ {
   "t": "Principles of Brain Theory (2027)",
   "s": "2027-01-08T13:00-05:00",
   "e": "2027-01-08T15:00-05:00",
@@ -11288,23 +11305,6 @@
   "ai": true
  },
  {
-  "t": "Learn about CA Government Assistance and Present to HEALTH/Deeptech/AI CVC's/VC's/Angels @City College (Chinatown)",
-  "s": "2027-01-13T12:30-08:00",
-  "e": "2027-01-13T17:30-08:00",
-  "w": "12:30 PM to 5:30 PM",
-  "m": "San Francisco Bay Area",
-  "v": "City College of San Francisco - Chinatown Center, 808 Kearny St, San Francisco, CA 94108, USA",
-  "p": "Free",
-  "y": "In-Person Jan 13th:  Confirmed Address: City College Chinatown 808 Kearney Street, San Francisco This leading event bringing HealthTech (LifeScience, BioTech...",
-  "u": "https://luma.com/drv13yi3",
-  "r": 0,
-  "src": "luma",
-  "score": 7,
-  "why": "text: biotech, healthtech, medtech",
-  "cat": "",
-  "ai": false
- },
- {
   "t": "Cross-Border Biomedical R&D Two-Way Cooperation Closed-Door Meeting",
   "s": "2027-01-13T14:00",
   "e": "2027-01-13T17:30",
@@ -12356,6 +12356,23 @@
   "score": 19,
   "why": "Event co-hosted by Strand Life Sciences and Myriad Genetics; Badri Padukasahasram: Vice President - Data Science, Strand Life Sciences; Dr. Radhakrishna (RK) Bettadapura: Vice President, Research Informatics, Strand Life Sciences; Amrita Pati: Executive Director at Amgen; Topic focuses on genomics, bioinformatics, clinical diagnostics, and AI in pharmaceutical research",
   "cat": "life sciences",
+  "ai": true
+ },
+ {
+  "t": "Landing Party: First Encounters with AI",
+  "s": "2027-01-28T18:30-08:00",
+  "e": "2027-01-28T21:00-08:00",
+  "w": "6:30 PM to 9:00 PM",
+  "m": "San Francisco Bay Area",
+  "v": "Gray Area / Grand Theater, 2665 Mission St, San Francisco, CA 94110, USA",
+  "p": "$20+",
+  "y": "Hear Nina Beguš, researcher at the Center for Science, Technology, Medicine & Society, UC Berkeley, discuss her work on AI and humanities alongside pairings of writers and artists exploring human-machine interaction. This evening suits researchers, writers, and technologists curious about the cultural and philosophical dimensions of artificial intelligence. It offers a creative perspective on how we communicate and build meaning alongside computational systems.",
+  "u": "https://luma.com/avvsji4w",
+  "r": 0,
+  "src": "luma",
+  "score": 4,
+  "why": "Nina Beguš: Researcher at the Center for Science, Technology, Medicine & Society, UC Berkeley, and editor of First Encounters with AI",
+  "cat": "tech x health",
   "ai": true
  },
  {
