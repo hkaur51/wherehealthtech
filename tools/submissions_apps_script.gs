@@ -11,6 +11,7 @@ const GOING_HEADERS = ["Received", "Event id", "Event name", "Role", "LinkedIn"]
 const ROLES = ["Clinician", "Founder", "Investor", "Engineer", "Public health", "Operator", "Researcher", "Student", "Patient advocate", "Other"];
 
 function doPost(e) {
+  if (e && e.parameter && e.parameter.kind === "unsub") { unsubscribe_(e.parameter.e, e.parameter.t); return out({ ok: true }); }   // one-click unsubscribe from the inbox
   let d = {};
   try { d = JSON.parse(e.postData.contents); } catch (err) { return out({ ok: false }); }
   const clip = (s, n) => String(s || "").slice(0, n);
@@ -188,13 +189,48 @@ function button_(href, label) {
   return '<p style="margin:24px 0 0;text-align:center"><a href="' + href + '" style="display:inline-block;background:' + INK + ';color:#fdf8ef;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px">' + label + '</a></p>';
 }
 
+/* ---------- Sending: Brevo from simrat@wherehealthtech.com when set up, Gmail otherwise ---------- */
+const FROM_EMAIL = "simrat@wherehealthtech.com", FROM_NAME = "Simrat at wherehealthtech";
+// The Brevo key lives only in Project Settings > Script Properties as BREVO_KEY (never in this file or the repo).
+function brevoKey_() { return PropertiesService.getScriptProperties().getProperty("BREVO_KEY") || ""; }
+
+/** Sends one email. Through Brevo if BREVO_KEY is set (falls back to Gmail if Brevo refuses), else through Gmail. */
+function send_(to, subject, html, unsub) {
+  const key = brevoKey_();
+  if (key) {
+    const body = { sender: { name: FROM_NAME, email: FROM_EMAIL }, to: [{ email: to }], replyTo: { email: FROM_EMAIL, name: "Simrat" },
+      subject: subject, htmlContent: html };
+    if (unsub) body.headers = { "List-Unsubscribe": "<" + unsub + ">", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" };
+    const r = UrlFetchApp.fetch("https://api.brevo.com/v3/smtp/email", { method: "post", contentType: "application/json",
+      headers: { "api-key": key, accept: "application/json" }, payload: JSON.stringify(body), muteHttpExceptions: true });
+    if (r.getResponseCode() < 300) return "brevo";
+    console.warn("Brevo refused (" + r.getResponseCode() + "): " + r.getContentText().slice(0, 300) + " — sending through Gmail instead");
+  }
+  MailApp.sendEmail({ to: to, subject: subject, htmlBody: html, name: "wherehealthtech" });
+  return "gmail";
+}
+
+/** How many more emails we can send today: Brevo's free plan allows 300 a day, Gmail about 100. */
+function roomToday_() {
+  if (!brevoKey_()) return MailApp.getRemainingDailyQuota();
+  const p = PropertiesService.getScriptProperties(), day = Utilities.formatDate(new Date(), "UTC", "yyyy-MM-dd");
+  const used = p.getProperty("BREVO_DAY") === day ? +p.getProperty("BREVO_USED") || 0 : 0;
+  return 290 - used;
+}
+function countSend_() {
+  if (!brevoKey_()) return;
+  const p = PropertiesService.getScriptProperties(), day = Utilities.formatDate(new Date(), "UTC", "yyyy-MM-dd");
+  const used = p.getProperty("BREVO_DAY") === day ? +p.getProperty("BREVO_USED") || 0 : 0;
+  p.setProperties({ BREVO_DAY: day, BREVO_USED: String(used + 1) });
+}
+
 function welcome_(email, city) {
-  if (MailApp.getRemainingDailyQuota() < 5) return;
+  if (roomToday_() < 5) return;
   const link = SITE + "/?s=email#" + citySlug_(city);
   const inner = h1_("You\'re on the list") +
     '<p style="margin:12px 0 0">Every Monday at 7 AM you\'ll get the health tech events happening in ' + h_(cityName_(city)) +
     ' that week, picked for clinicians, builders, operators and investors, plus the week in health tech news and one newsletter worth reading.</p>' + button_(link, "See what\'s on now");
-  MailApp.sendEmail({ to: email, subject: "You're on the list for " + cityName_(city) + " health tech events", htmlBody: shell_(inner, email, "welcome"), name: "wherehealthtech" });
+  send_(email, "You're on the list for " + cityName_(city) + " health tech events", shell_(inner, email, "welcome"), unsubUrl_(email)); countSend_();
 }
 
 function eventHtml_(e, i) {
@@ -315,7 +351,7 @@ function weekendDraft() {
     '<p style="margin:22px 0 0;color:' + MUTED + '">If you leave the note empty, Monday\'s email goes out with just the events, news and pick. You\'ll get a preview on Sunday evening.</p>' +
     (nyc.length ? '<h2 style="font:400 20px/1.2 ' + SERIF + ';text-transform:uppercase;margin:32px 0 0;color:' + INK + '">New York this week</h2>' + nyc.map(eventHtml_).join("") : "") +
     newsHtml_(wk.news) + readHtml_(wk.read);
-  MailApp.sendEmail({ to: OWNER, subject: "Write this week's Monday note", htmlBody: shell_(inner, OWNER, "week"), name: "wherehealthtech" });
+  send_(OWNER, "Write this week's Monday note", shell_(inner, OWNER, "week")); countSend_();
 }
 
 function sendWeekly() {
@@ -334,14 +370,14 @@ function sendWeekly() {
     const [, email, city, , unsub, last] = rows[i];
     if (!email || unsub) continue;
     if (last && Utilities.formatDate(new Date(last), "America/New_York", "yyyy-MM-dd") === today) continue;   // already sent today
-    if (MailApp.getRemainingDailyQuota() < 2) break;                                                          // pick up the rest next run
+    if (roomToday_() < 2) break;                                                          // pick up the rest next run
     const here = cities[city] || [];
     const online = city === "Virtual" ? [] : (cities["Virtual"] || []).slice(0, 3);
     if (!here.length && !online.length && !extra.letter.text) continue;                                       // quiet week, no letter: send nothing
     const name = cityName_(city);
     const inner = weekInner_(city, here, online, false, extra);
     const subject = subject_(extra.letter, here, name);
-    MailApp.sendEmail({ to: email, subject: subject, htmlBody: shell_(inner, email, "week"), name: "wherehealthtech" });
+    send_(email, subject, shell_(inner, email, "week"), unsubUrl_(email)); countSend_();
     sub.getRange(i + 2, 6).setValue(new Date());
     sent++;
   }
@@ -367,5 +403,5 @@ function previewWeekly() {
   const extra = { letter: letter_(), news: wk.news || [], read: wk.read || null };
   const city = cities["New York City"] ? "New York City" : Object.keys(cities)[0];
   const here = cities[city] || [], online = (cities["Virtual"] || []).slice(0, 3);
-  MailApp.sendEmail({ to: me, subject: "PREVIEW: " + subject_(extra.letter, here, cityName_(city)), htmlBody: shell_(weekInner_(city, here, online, true, extra), me, "week"), name: "wherehealthtech" });
+  send_(me, "PREVIEW: " + subject_(extra.letter, here, cityName_(city)), shell_(weekInner_(city, here, online, true, extra), me, "week")); countSend_();
 }
